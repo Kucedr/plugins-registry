@@ -32,21 +32,6 @@
       ]
     },
     {
-      "id": "cline",
-      "name": "Cline",
-      "description": "Run the Cline coding agent with an account you sign in to from Settings > Coding.",
-      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
-      "path": "plugins/cline",
-      "ref": "cline-v1.1.0",
-      "author": {
-        "name": "Harald Bregu"
-      },
-      "homepage": "https://cline.bot",
-      "tags": [
-        "coding"
-      ]
-    },
-    {
       "id": "cloudflare",
       "name": "Cloudflare",
       "description": "Cloudflare R2 object storage for files.",
@@ -108,21 +93,6 @@
         "audio",
         "tts",
         "stt"
-      ]
-    },
-    {
-      "id": "factory",
-      "name": "Factory Droid",
-      "description": "Run Factory Droid with your Factory account. The Droid CLI comes with the plugin.",
-      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
-      "path": "plugins/factory",
-      "ref": "factory-v1.2.0",
-      "author": {
-        "name": "Harald Bregu"
-      },
-      "homepage": "https://factory.ai",
-      "tags": [
-        "coding"
       ]
     },
     {
@@ -342,21 +312,6 @@
       ]
     },
     {
-      "id": "opencode",
-      "name": "OpenCode",
-      "description": "Run OpenCode, installed on this machine, over the Agent Client Protocol.",
-      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
-      "path": "plugins/opencode",
-      "ref": "opencode-v1.0.0",
-      "author": {
-        "name": "Harald Bregu"
-      },
-      "homepage": "https://opencode.ai",
-      "tags": [
-        "coding"
-      ]
-    },
-    {
       "id": "openrouter",
       "name": "OpenRouter",
       "description": "Hundreds of models from every major provider through one API.",
@@ -369,21 +324,6 @@
       "homepage": "https://openrouter.ai",
       "tags": [
         "llm"
-      ]
-    },
-    {
-      "id": "pi",
-      "name": "Pi",
-      "description": "Run the Pi coding agent with subscription accounts or provider API keys you add in Settings > Coding.",
-      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
-      "path": "plugins/pi",
-      "ref": "pi-v1.1.0",
-      "author": {
-        "name": "Harald Bregu"
-      },
-      "homepage": "https://www.npmjs.com/package/@earendil-works/pi-coding-agent",
-      "tags": [
-        "coding"
       ]
     },
     {
