@@ -1,0 +1,15 @@
+{
+  "$schema": "../plugin.schema.json",
+  "name": "Cline",
+  "description": "Run the Cline coding agent with an account you sign in to from Settings > Coding.",
+  "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+  "path": "plugins/cline",
+  "ref": "cline-v1.1.0",
+  "author": {
+    "name": "Harald Bregu"
+  },
+  "homepage": "https://cline.bot",
+  "tags": [
+    "coding"
+  ]
+}

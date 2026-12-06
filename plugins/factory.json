@@ -1,0 +1,15 @@
+{
+  "$schema": "../plugin.schema.json",
+  "name": "Factory Droid",
+  "description": "Run Factory Droid with your Factory account. The Droid CLI comes with the plugin.",
+  "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+  "path": "plugins/factory",
+  "ref": "factory-v1.2.0",
+  "author": {
+    "name": "Harald Bregu"
+  },
+  "homepage": "https://factory.ai",
+  "tags": [
+    "coding"
+  ]
+}

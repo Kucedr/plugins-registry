@@ -1,0 +1,15 @@
+{
+  "$schema": "../plugin.schema.json",
+  "name": "OpenCode",
+  "description": "Run OpenCode, installed on this machine, over the Agent Client Protocol.",
+  "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+  "path": "plugins/opencode",
+  "ref": "opencode-v1.0.0",
+  "author": {
+    "name": "Harald Bregu"
+  },
+  "homepage": "https://opencode.ai",
+  "tags": [
+    "coding"
+  ]
+}

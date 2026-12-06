@@ -1,10 +1,10 @@
 {
   "$schema": "../plugin.schema.json",
   "name": "OpenAI",
-  "description": "GPT models for chat, images, speech, realtime voice, and embeddings.",
+  "description": "GPT models for chat, images, speech, realtime voice, and embeddings, and the Codex coding agent.",
   "repository": "https://github.com/Kucedr/kucedr-plugins.git",
   "path": "plugins/openai",
-  "ref": "openai-v1.2.2",
+  "ref": "openai-v1.3.0",
   "author": {
     "name": "Harald Bregu"
   },

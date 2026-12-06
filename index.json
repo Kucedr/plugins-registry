@@ -4,10 +4,10 @@
     {
       "id": "anthropic",
       "name": "Anthropic",
-      "description": "Claude chat models for writing, coding, and analysis.",
+      "description": "Claude chat models for writing, coding, and analysis, and the Claude Agent for coding.",
       "repository": "https://github.com/Kucedr/kucedr-plugins.git",
       "path": "plugins/anthropic",
-      "ref": "anthropic-v1.1.1",
+      "ref": "anthropic-v1.2.0",
       "author": {
         "name": "Harald Bregu"
       },
@@ -29,6 +29,21 @@
       "homepage": "https://brave.com/search/",
       "tags": [
         "search"
+      ]
+    },
+    {
+      "id": "cline",
+      "name": "Cline",
+      "description": "Run the Cline coding agent with an account you sign in to from Settings > Coding.",
+      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "path": "plugins/cline",
+      "ref": "cline-v1.1.0",
+      "author": {
+        "name": "Harald Bregu"
+      },
+      "homepage": "https://cline.bot",
+      "tags": [
+        "coding"
       ]
     },
     {
@@ -93,6 +108,21 @@
         "audio",
         "tts",
         "stt"
+      ]
+    },
+    {
+      "id": "factory",
+      "name": "Factory Droid",
+      "description": "Run Factory Droid with your Factory account. The Droid CLI comes with the plugin.",
+      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "path": "plugins/factory",
+      "ref": "factory-v1.2.0",
+      "author": {
+        "name": "Harald Bregu"
+      },
+      "homepage": "https://factory.ai",
+      "tags": [
+        "coding"
       ]
     },
     {
@@ -294,10 +324,10 @@
     {
       "id": "openai",
       "name": "OpenAI",
-      "description": "GPT models for chat, images, speech, realtime voice, and embeddings.",
+      "description": "GPT models for chat, images, speech, realtime voice, and embeddings, and the Codex coding agent.",
       "repository": "https://github.com/Kucedr/kucedr-plugins.git",
       "path": "plugins/openai",
-      "ref": "openai-v1.2.2",
+      "ref": "openai-v1.3.0",
       "author": {
         "name": "Harald Bregu"
       },
@@ -309,6 +339,21 @@
         "stt",
         "realtime",
         "embedding"
+      ]
+    },
+    {
+      "id": "opencode",
+      "name": "OpenCode",
+      "description": "Run OpenCode, installed on this machine, over the Agent Client Protocol.",
+      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "path": "plugins/opencode",
+      "ref": "opencode-v1.0.0",
+      "author": {
+        "name": "Harald Bregu"
+      },
+      "homepage": "https://opencode.ai",
+      "tags": [
+        "coding"
       ]
     },
     {
@@ -324,6 +369,21 @@
       "homepage": "https://openrouter.ai",
       "tags": [
         "llm"
+      ]
+    },
+    {
+      "id": "pi",
+      "name": "Pi",
+      "description": "Run the Pi coding agent with subscription accounts or provider API keys you add in Settings > Coding.",
+      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "path": "plugins/pi",
+      "ref": "pi-v1.1.0",
+      "author": {
+        "name": "Harald Bregu"
+      },
+      "homepage": "https://www.npmjs.com/package/@earendil-works/pi-coding-agent",
+      "tags": [
+        "coding"
       ]
     },
     {

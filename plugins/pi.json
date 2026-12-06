@@ -1,0 +1,15 @@
+{
+  "$schema": "../plugin.schema.json",
+  "name": "Pi",
+  "description": "Run the Pi coding agent with subscription accounts or provider API keys you add in Settings > Coding.",
+  "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+  "path": "plugins/pi",
+  "ref": "pi-v1.1.0",
+  "author": {
+    "name": "Harald Bregu"
+  },
+  "homepage": "https://www.npmjs.com/package/@earendil-works/pi-coding-agent",
+  "tags": [
+    "coding"
+  ]
+}
