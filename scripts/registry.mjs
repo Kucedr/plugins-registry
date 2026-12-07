@@ -1,9 +1,11 @@
 #!/usr/bin/env node
-// Validates plugins/*.json and (with --build) writes index.json.
+// Validates plugins/*.json and (with --build) writes index.json, pinning the SHA-512 of each
+// GitHub-hosted plugin's release asset so the app refuses an asset that changed afterwards.
 // Usage: node scripts/registry.mjs [--check-remote] [--build]
 // ponytail: hand-rolled checks mirror plugin.schema.json, swap for ajv if the schema grows.
 import { readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
+import { createHash } from 'node:crypto';
 
 const dir = new URL('../plugins/', import.meta.url);
 const args = process.argv.slice(2);
@@ -34,6 +36,24 @@ export function validate(id, p) {
   return e;
 }
 
+const GITHUB = /^https:\/\/github\.com\/([\w.-]+)\/([\w.-]+?)(?:\.git)?\/?$/;
+
+// The archive URL the app downloads (plugins_catalog.ts in the app): the release asset
+// <id>-<version>.tgz at the entry's ref, with the version read from manifest.json at that ref.
+export async function integrity(id, p) {
+  const match = GITHUB.exec(p.repository);
+  if (!match || !p.ref) return undefined;
+  const [, owner, repo] = match;
+  const ref = encodeURIComponent(p.ref);
+  const base = `https://raw.githubusercontent.com/${owner}/${repo}/${ref}/${p.path ? `${p.path}/` : ''}`;
+  const manifest = await fetch(`${base}manifest.json`);
+  if (!manifest.ok) throw new Error(`manifest.json not found at ${p.ref} (HTTP ${manifest.status})`);
+  const { version } = await manifest.json();
+  const asset = await fetch(`https://github.com/${owner}/${repo}/releases/download/${ref}/${id}-${version}.tgz`);
+  if (!asset.ok) throw new Error(`release asset ${id}-${version}.tgz not found at ${p.ref} (HTTP ${asset.status})`);
+  return `sha512-${createHash('sha512').update(Buffer.from(await asset.arrayBuffer())).digest('base64')}`;
+}
+
 function remoteOk(url, ref) {
   try {
     execFileSync('git', ['ls-remote', '--exit-code', url, ...(ref ? [ref] : ['HEAD'])], {
@@ -62,7 +82,12 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     if (errors.length) { failed = true; console.error(`✗ plugins/${file}\n  - ${errors.join('\n  - ')}`); continue; }
     console.log(`✓ plugins/${file}`);
     const { $schema, ...entry } = p;
-    plugins.push({ id, ...entry });
+    let pinned;
+    if (args.includes('--build')) {
+      try { pinned = await integrity(id, p); }
+      catch (err) { console.error(`  ! ${id}: ${err.message}; listed without a checksum, the app will not install it`); }
+    }
+    plugins.push({ id, ...entry, ...(pinned && { integrity: pinned }) });
   }
   if (failed) process.exit(1);
   if (args.includes('--build')) {
