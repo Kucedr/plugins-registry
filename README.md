@@ -5,7 +5,7 @@ own git repository, owned by its own developer, on any host (GitHub, GitLab, Bit
 
 ## Consuming the registry
 
-Fetch the generated index (rebuilt by CI on every merge to `main`):
+Fetch the generated index:
 
 ```
 https://raw.githubusercontent.com/Kucedr/plugins-register/main/index.json
@@ -56,7 +56,7 @@ subfolder if set (otherwise the repository root).
 
    Each repository + `path` pair can be registered only once. The names `bootstrap` and `multivac` are reserved and are rejected as an id or `name`.
 3. Run `node scripts/registry.mjs --check-remote` locally (Node 20+, no install needed).
-4. Open a pull request. CI validates the entry and checks the repository is reachable.
+4. Open a pull request.
 
 One file per plugin means developers never conflict with each other's PRs.
 To update or remove your plugin, open a PR editing or deleting your file.
