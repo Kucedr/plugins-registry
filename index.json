@@ -357,6 +357,21 @@
       ]
     },
     {
+      "id": "venice",
+      "name": "Venice",
+      "description": "Private, uncensored open models through the Venice API.",
+      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "path": "plugins/venice",
+      "ref": "venice-v1.0.0",
+      "author": {
+        "name": "Harald Bregu"
+      },
+      "homepage": "https://venice.ai",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
       "id": "xai",
       "name": "xAI",
       "description": "Grok models for chat, images, video, and voice.",
