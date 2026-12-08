@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 // Validates plugins/*.json and (with --build) writes index.json, pinning the SHA-512 of each
-// GitHub-hosted plugin's release asset so the app refuses an asset that changed afterwards.
+// GitHub-hosted plugin's release asset so the app refuses an asset that changed afterwards, and
+// listing the kinds of contribution the asset holds so the app can show them before installing.
 // Usage: node scripts/registry.mjs [--check-remote] [--build]
 // ponytail: hand-rolled checks mirror plugin.schema.json, swap for ajv if the schema grows.
 import { readdirSync, readFileSync, writeFileSync } from 'node:fs';
@@ -38,9 +39,28 @@ export function validate(id, p) {
 
 const GITHUB = /^https:\/\/github\.com\/([\w.-]+)\/([\w.-]+?)(?:\.git)?\/?$/;
 
+// The kinds of contribution an archive holds, in the app's order (PLUGIN_KINDS in the app). A kind
+// counts when its folder has an entry; providers come from models, services, remote MCP servers or
+// provider fields in the manifest (pluginProvider in the app).
+const KINDS = ['apps', 'mcp', 'providers', 'skills', 'scripts', 'modes', 'themes'];
+const STANDARD = new Set(['$schema', 'schemaVersion', 'id', 'title', 'version', 'description', 'categories', 'author', 'website', 'minAppVersion', 'icon', 'iconDark', 'iconFullBleed', 'order', 'settings']);
+
+export function contains(paths, manifest) {
+  const top = new Set(paths.map((p) => p.split('/')[0]));
+  const root = paths.includes('manifest.json') || top.size !== 1 ? '' : `${[...top][0]}/`;
+  const files = paths.filter((p) => p.startsWith(root)).map((p) => p.slice(root.length));
+  const has = (kind) => files.some((p) => {
+    const [folder, child, ...rest] = p.split('/');
+    return folder === kind && child && !child.startsWith('.') && child !== 'README.md' && (rest.length > 0 || (kind === 'mcp' && child === 'servers.json'));
+  });
+  const provider = Object.keys(manifest).some((key) => !STANDARD.has(key)) ||
+    files.some((p) => /^(?:models|services|mcp)\/[^./][^/]*\/manifest\.json$/.test(p));
+  return KINDS.filter((kind) => (kind === 'providers' ? provider : has(kind)));
+}
+
 // The archive URL the app downloads (plugins_catalog.ts in the app): the release asset
 // <id>-<version>.tgz at the entry's ref, with the version read from manifest.json at that ref.
-export async function integrity(id, p) {
+export async function pin(id, p) {
   const match = GITHUB.exec(p.repository);
   if (!match || !p.ref) return undefined;
   const [, owner, repo] = match;
@@ -48,10 +68,16 @@ export async function integrity(id, p) {
   const base = `https://raw.githubusercontent.com/${owner}/${repo}/${ref}/${p.path ? `${p.path}/` : ''}`;
   const manifest = await fetch(`${base}manifest.json`);
   if (!manifest.ok) throw new Error(`manifest.json not found at ${p.ref} (HTTP ${manifest.status})`);
-  const { version } = await manifest.json();
-  const asset = await fetch(`https://github.com/${owner}/${repo}/releases/download/${ref}/${id}-${version}.tgz`);
-  if (!asset.ok) throw new Error(`release asset ${id}-${version}.tgz not found at ${p.ref} (HTTP ${asset.status})`);
-  return `sha512-${createHash('sha512').update(Buffer.from(await asset.arrayBuffer())).digest('base64')}`;
+  const fields = await manifest.json();
+  const asset = await fetch(`https://github.com/${owner}/${repo}/releases/download/${ref}/${id}-${fields.version}.tgz`);
+  if (!asset.ok) throw new Error(`release asset ${id}-${fields.version}.tgz not found at ${p.ref} (HTTP ${asset.status})`);
+  const archive = Buffer.from(await asset.arrayBuffer());
+  const paths = execFileSync('tar', ['-tzf', '-'], { input: archive, maxBuffer: 64 * 1024 * 1024 })
+    .toString('utf8').split('\n').filter(Boolean).map((path) => path.replace(/^\.\//, ''));
+  return {
+    integrity: `sha512-${createHash('sha512').update(archive).digest('base64')}`,
+    contains: contains(paths, fields),
+  };
 }
 
 function remoteOk(url, ref) {
@@ -84,10 +110,10 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     const { $schema, ...entry } = p;
     let pinned;
     if (args.includes('--build')) {
-      try { pinned = await integrity(id, p); }
+      try { pinned = await pin(id, p); }
       catch (err) { console.error(`  ! ${id}: ${err.message}; listed without a checksum, the app will not install it`); }
     }
-    plugins.push({ id, ...entry, ...(pinned && { integrity: pinned }) });
+    plugins.push({ id, ...entry, ...pinned });
   }
   if (failed) process.exit(1);
   if (args.includes('--build')) {

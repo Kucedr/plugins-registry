@@ -15,7 +15,10 @@
       "tags": [
         "llm"
       ],
-      "integrity": "sha512-vF7c2D2hdqqh1uMlRpF9YvE+x24SRi43vn2sWV3/G5F60sJ+A8BvTyDn+LfY0Yy/Cd9nQ5swaxp9VevhSjpXCQ=="
+      "integrity": "sha512-vF7c2D2hdqqh1uMlRpF9YvE+x24SRi43vn2sWV3/G5F60sJ+A8BvTyDn+LfY0Yy/Cd9nQ5swaxp9VevhSjpXCQ==",
+      "contains": [
+        "providers"
+      ]
     },
     {
       "id": "brave",
@@ -31,7 +34,10 @@
       "tags": [
         "search"
       ],
-      "integrity": "sha512-9Wb687FhicjOQLyQvuJYyjSePUwHEEfVQWZP3ieDjVUDIabGwsnOb3/efuCJNj4xv4VLN6JMkgc3ScE2SO/aEw=="
+      "integrity": "sha512-9Wb687FhicjOQLyQvuJYyjSePUwHEEfVQWZP3ieDjVUDIabGwsnOb3/efuCJNj4xv4VLN6JMkgc3ScE2SO/aEw==",
+      "contains": [
+        "providers"
+      ]
     },
     {
       "id": "cloudflare",
@@ -47,7 +53,10 @@
       "tags": [
         "storage"
       ],
-      "integrity": "sha512-TIQdZU1f1xdAmP2QHPvUQQaKYbhkPut0s4UzC7v7yyV/2/RZBe2V01EKTVvneHID3Hn+8qYPF46QQNpjh21uJQ=="
+      "integrity": "sha512-TIQdZU1f1xdAmP2QHPvUQQaKYbhkPut0s4UzC7v7yyV/2/RZBe2V01EKTVvneHID3Hn+8qYPF46QQNpjh21uJQ==",
+      "contains": [
+        "providers"
+      ]
     },
     {
       "id": "deepgram",
@@ -65,7 +74,10 @@
         "stt",
         "realtime"
       ],
-      "integrity": "sha512-Z1wiylu6WFjNOhaRXAS8qBzOpb+WzDd7DX3XQ+rp0j9afE6B1wbgb04+kvngCNFqxmhXH3MqsiY661aQVaNFQA=="
+      "integrity": "sha512-Z1wiylu6WFjNOhaRXAS8qBzOpb+WzDd7DX3XQ+rp0j9afE6B1wbgb04+kvngCNFqxmhXH3MqsiY661aQVaNFQA==",
+      "contains": [
+        "providers"
+      ]
     },
     {
       "id": "deepseek",
@@ -81,7 +93,10 @@
       "tags": [
         "llm"
       ],
-      "integrity": "sha512-EZZI7P2dgDtUBaqH+J4p9kpDA1YRZdxwUmD690Yg3YYpZr46kBmwdFbmvSxEbLHwTQ5F8xJs1VX+rYmce1iIOw=="
+      "integrity": "sha512-EZZI7P2dgDtUBaqH+J4p9kpDA1YRZdxwUmD690Yg3YYpZr46kBmwdFbmvSxEbLHwTQ5F8xJs1VX+rYmce1iIOw==",
+      "contains": [
+        "providers"
+      ]
     },
     {
       "id": "elevenlabs",
@@ -99,7 +114,10 @@
         "tts",
         "stt"
       ],
-      "integrity": "sha512-f1L+yDSote+lHdYJKsMcykR8bC0JziGhARtMg+F7fxSAdTi3ZO/FMpQEgrQOZWEGZZzKJ0aPEW5TEhqSSmXXaw=="
+      "integrity": "sha512-f1L+yDSote+lHdYJKsMcykR8bC0JziGhARtMg+F7fxSAdTi3ZO/FMpQEgrQOZWEGZZzKJ0aPEW5TEhqSSmXXaw==",
+      "contains": [
+        "providers"
+      ]
     },
     {
       "id": "github",
@@ -115,7 +133,11 @@
       "tags": [
         "mcp"
       ],
-      "integrity": "sha512-gJSzeKlMYye9IyVmeJExNedrCG0zF3G6bhhG3FBzQZlWKFT5GedZkW95R1283bG3q//nAwszehl8BZweL02URw=="
+      "integrity": "sha512-gJSzeKlMYye9IyVmeJExNedrCG0zF3G6bhhG3FBzQZlWKFT5GedZkW95R1283bG3q//nAwszehl8BZweL02URw==",
+      "contains": [
+        "mcp",
+        "providers"
+      ]
     },
     {
       "id": "gitlab",
@@ -131,7 +153,11 @@
       "tags": [
         "mcp"
       ],
-      "integrity": "sha512-zTTtZZ9wudQjn0BDQCDJOMJrbhFmOdJIEIwiejW9xlNWMs2pIBpbXyZSzcpYlR0+QQxTsg4Jo1E0Vs3ankg1ng=="
+      "integrity": "sha512-zTTtZZ9wudQjn0BDQCDJOMJrbhFmOdJIEIwiejW9xlNWMs2pIBpbXyZSzcpYlR0+QQxTsg4Jo1E0Vs3ankg1ng==",
+      "contains": [
+        "mcp",
+        "providers"
+      ]
     },
     {
       "id": "google",
@@ -155,7 +181,11 @@
         "embedding",
         "mcp"
       ],
-      "integrity": "sha512-VpVXmSEpGhXfP7PE51XTvOvxOuuJ9M2lnmUljS5sKzXMTMZI4f4PZDEC31/ux3GPovXykj/x4p65wxYNKmSMOA=="
+      "integrity": "sha512-VpVXmSEpGhXfP7PE51XTvOvxOuuJ9M2lnmUljS5sKzXMTMZI4f4PZDEC31/ux3GPovXykj/x4p65wxYNKmSMOA==",
+      "contains": [
+        "mcp",
+        "providers"
+      ]
     },
     {
       "id": "huggingface",
@@ -171,7 +201,10 @@
       "tags": [
         "llm"
       ],
-      "integrity": "sha512-2ooX8LzuyOnu3um8v3YC5bPPjLjkTSe+D91ms16jezMzGOC4wfOrU5l8lPpQYBxe4FuJiuTpvj4y261gdTjWPA=="
+      "integrity": "sha512-2ooX8LzuyOnu3um8v3YC5bPPjLjkTSe+D91ms16jezMzGOC4wfOrU5l8lPpQYBxe4FuJiuTpvj4y261gdTjWPA==",
+      "contains": [
+        "providers"
+      ]
     },
     {
       "id": "inception",
@@ -187,7 +220,10 @@
       "tags": [
         "llm"
       ],
-      "integrity": "sha512-+62nScPWTytYvYJH216bravDENzoicJmC7r7XIvBVxlksE8v2vDOJplxC4I30IHfL5stUYnMuNhe7gEN63X4dA=="
+      "integrity": "sha512-+62nScPWTytYvYJH216bravDENzoicJmC7r7XIvBVxlksE8v2vDOJplxC4I30IHfL5stUYnMuNhe7gEN63X4dA==",
+      "contains": [
+        "providers"
+      ]
     },
     {
       "id": "iteracompute",
@@ -203,7 +239,10 @@
       "tags": [
         "llm"
       ],
-      "integrity": "sha512-UJp+UX1LhyYrA13CkLGIl7PGu6b8WRBDMzEvIoHnJW6khEUQO8MNF66tsUbEAkORb8ZTmVGhid7Htaog1ovO1A=="
+      "integrity": "sha512-UJp+UX1LhyYrA13CkLGIl7PGu6b8WRBDMzEvIoHnJW6khEUQO8MNF66tsUbEAkORb8ZTmVGhid7Htaog1ovO1A==",
+      "contains": [
+        "providers"
+      ]
     },
     {
       "id": "kimi",
@@ -219,7 +258,10 @@
       "tags": [
         "llm"
       ],
-      "integrity": "sha512-L5imzOT8xCEppUuFAfwcacGNmgS3hh1aWnVugTGFyJaU6S/BHH/54ujcV577JbziRr/LxO/klbM3ysUeCmiZrg=="
+      "integrity": "sha512-L5imzOT8xCEppUuFAfwcacGNmgS3hh1aWnVugTGFyJaU6S/BHH/54ujcV577JbziRr/LxO/klbM3ysUeCmiZrg==",
+      "contains": [
+        "providers"
+      ]
     },
     {
       "id": "microsoft",
@@ -235,7 +277,11 @@
       "tags": [
         "mcp"
       ],
-      "integrity": "sha512-5NwyinPq283ISP99WyenMb1bORsB9wW5WrwR5hsLLAcunmZ596iP0oYHeVi57XTUB0XbosAl2iWT8RQde6Ysxw=="
+      "integrity": "sha512-5NwyinPq283ISP99WyenMb1bORsB9wW5WrwR5hsLLAcunmZ596iP0oYHeVi57XTUB0XbosAl2iWT8RQde6Ysxw==",
+      "contains": [
+        "mcp",
+        "providers"
+      ]
     },
     {
       "id": "minimax",
@@ -256,7 +302,10 @@
         "tts",
         "stt"
       ],
-      "integrity": "sha512-+1Vs3phGeK7nqK9+a7MTNyDttQz45Ee0QvbLHa9cW6nTanbzML3sentEW/q2tAP6/1vXmEhToOld72lsZ/hXKw=="
+      "integrity": "sha512-+1Vs3phGeK7nqK9+a7MTNyDttQz45Ee0QvbLHa9cW6nTanbzML3sentEW/q2tAP6/1vXmEhToOld72lsZ/hXKw==",
+      "contains": [
+        "providers"
+      ]
     },
     {
       "id": "mistral",
@@ -275,7 +324,10 @@
         "stt",
         "embedding"
       ],
-      "integrity": "sha512-jpdhaktsI0QyJX9OOzWDIw4Cx5GfebgfaFoSaLhk3aUd1V/P8WH2SGJt7ayaGD7iDM6Q/89ppNhtctKp8AYwKg=="
+      "integrity": "sha512-jpdhaktsI0QyJX9OOzWDIw4Cx5GfebgfaFoSaLhk3aUd1V/P8WH2SGJt7ayaGD7iDM6Q/89ppNhtctKp8AYwKg==",
+      "contains": [
+        "providers"
+      ]
     },
     {
       "id": "notion",
@@ -291,7 +343,11 @@
       "tags": [
         "mcp"
       ],
-      "integrity": "sha512-/baAKMR2ocPGZoiU4PvpBJVG6IRUnhyXYNEbl6YGK0kEeEj0bvS+QuKVgLX1B1tHjH2y6U3euL6j6aQkWojfYw=="
+      "integrity": "sha512-/baAKMR2ocPGZoiU4PvpBJVG6IRUnhyXYNEbl6YGK0kEeEj0bvS+QuKVgLX1B1tHjH2y6U3euL6j6aQkWojfYw==",
+      "contains": [
+        "mcp",
+        "providers"
+      ]
     },
     {
       "id": "ollama",
@@ -307,7 +363,10 @@
       "tags": [
         "llm"
       ],
-      "integrity": "sha512-Ds8pOlaR/CUW2izp1rEpDwrtbhb9nIGCkRNQvoKuW538q2evmf+dQJk/3NPffwZDLqQRLvI6wsD5j4JAXLXSqQ=="
+      "integrity": "sha512-Ds8pOlaR/CUW2izp1rEpDwrtbhb9nIGCkRNQvoKuW538q2evmf+dQJk/3NPffwZDLqQRLvI6wsD5j4JAXLXSqQ==",
+      "contains": [
+        "providers"
+      ]
     },
     {
       "id": "openai",
@@ -328,7 +387,10 @@
         "realtime",
         "embedding"
       ],
-      "integrity": "sha512-HXyda7wgSKT8YaQtG3ADujmzMmNbb1UvN/hW0L8nIcxjuESMNxNeAAiTMY12D/Y6YsioTK2BvkCstBkO/kFMHA=="
+      "integrity": "sha512-HXyda7wgSKT8YaQtG3ADujmzMmNbb1UvN/hW0L8nIcxjuESMNxNeAAiTMY12D/Y6YsioTK2BvkCstBkO/kFMHA==",
+      "contains": [
+        "providers"
+      ]
     },
     {
       "id": "openrouter",
@@ -344,7 +406,10 @@
       "tags": [
         "llm"
       ],
-      "integrity": "sha512-kLt9sj0ZvxijfaHu47Mq5XxpCd5lRPSJTNZ9m+n/ETUfUMfBMJALReAlqbHbY+hFRWpa7I1EQv738z/RsGHd7A=="
+      "integrity": "sha512-kLt9sj0ZvxijfaHu47Mq5XxpCd5lRPSJTNZ9m+n/ETUfUMfBMJALReAlqbHbY+hFRWpa7I1EQv738z/RsGHd7A==",
+      "contains": [
+        "providers"
+      ]
     },
     {
       "id": "pinecone",
@@ -360,7 +425,10 @@
       "tags": [
         "database"
       ],
-      "integrity": "sha512-QscZGUfROAqYTudfAA9+VcXSrPndgJuxbYEtJiRsr3agM0CMgaaycdZ/KrpZNSZScFxlU4Klu81nB1wvjInXBA=="
+      "integrity": "sha512-QscZGUfROAqYTudfAA9+VcXSrPndgJuxbYEtJiRsr3agM0CMgaaycdZ/KrpZNSZScFxlU4Klu81nB1wvjInXBA==",
+      "contains": [
+        "providers"
+      ]
     },
     {
       "id": "tavily",
@@ -376,7 +444,11 @@
       "tags": [
         "search"
       ],
-      "integrity": "sha512-k8/wgOnCesYGqXaVqBuNb48+AAfqYElC54whKpY+p2I5cQwQdSJ2lybmOFkP2SCaQzOIlhe/2wO9Fq1tBpug4A=="
+      "integrity": "sha512-k8/wgOnCesYGqXaVqBuNb48+AAfqYElC54whKpY+p2I5cQwQdSJ2lybmOFkP2SCaQzOIlhe/2wO9Fq1tBpug4A==",
+      "contains": [
+        "mcp",
+        "providers"
+      ]
     },
     {
       "id": "venice",
@@ -392,7 +464,10 @@
       "tags": [
         "llm"
       ],
-      "integrity": "sha512-dT7B5VYb3z1XhmexNN8zsmvuaB/jvqLfrauvoZuyUg9UiPivZ9tQhPAwrpqvZ6TUUVuzCQpYCNYABC4fSN4FIQ=="
+      "integrity": "sha512-dT7B5VYb3z1XhmexNN8zsmvuaB/jvqLfrauvoZuyUg9UiPivZ9tQhPAwrpqvZ6TUUVuzCQpYCNYABC4fSN4FIQ==",
+      "contains": [
+        "providers"
+      ]
     },
     {
       "id": "xai",
@@ -413,7 +488,10 @@
         "stt",
         "realtime"
       ],
-      "integrity": "sha512-orj9juuduOK3Jg8ckwf8vOsVnCOpofI/g+TfQOQydg3VhkWUwF9gefRuFgiQNDErlYRKZ4qrsw8lc3xBSd0D5w=="
+      "integrity": "sha512-orj9juuduOK3Jg8ckwf8vOsVnCOpofI/g+TfQOQydg3VhkWUwF9gefRuFgiQNDErlYRKZ4qrsw8lc3xBSd0D5w==",
+      "contains": [
+        "providers"
+      ]
     }
   ]
 }
