@@ -59,6 +59,26 @@
       ]
     },
     {
+      "id": "composio",
+      "name": "Composio",
+      "description": "Composio MCP server for Gmail, Google Calendar, LinkedIn, X and 1,000+ other apps, with one sign-in.",
+      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "path": "plugins/composio",
+      "ref": "composio-v1.0.0",
+      "author": {
+        "name": "Harald Bregu"
+      },
+      "homepage": "https://composio.dev",
+      "tags": [
+        "mcp"
+      ],
+      "integrity": "sha512-roA0p7UM+z+7JZ9smPnAq0RdFWs46CFNAKdkXfx8CqaRWNXSyPbVLMEAVMd2IMC90CVhus+XSEOY+6Ad1HnwDw==",
+      "contains": [
+        "mcp",
+        "providers"
+      ]
+    },
+    {
       "id": "deepgram",
       "name": "Deepgram",
       "description": "Fast speech-to-text transcription and text-to-speech.",
