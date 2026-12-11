@@ -4,7 +4,7 @@
   "description": "GPT models for chat, images, speech, realtime voice, and embeddings, and the Codex coding agent.",
   "repository": "https://github.com/Kucedr/kucedr-plugins.git",
   "path": "plugins/openai",
-  "ref": "openai-v1.3.0",
+  "ref": "openai-v1.4.1",
   "author": {
     "name": "Harald Bregu"
   },

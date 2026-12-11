@@ -4,7 +4,7 @@
   "description": "Lifelike voices, transcription, music, and sound effects.",
   "repository": "https://github.com/Kucedr/kucedr-plugins.git",
   "path": "plugins/elevenlabs",
-  "ref": "elevenlabs-v1.2.1",
+  "ref": "elevenlabs-v1.2.2",
   "author": {
     "name": "Harald Bregu"
   },

@@ -4,7 +4,7 @@
   "description": "Hundreds of models from every major provider through one API.",
   "repository": "https://github.com/Kucedr/kucedr-plugins.git",
   "path": "plugins/openrouter",
-  "ref": "openrouter-v1.1.1",
+  "ref": "openrouter-v1.1.2",
   "author": {
     "name": "Harald Bregu"
   },

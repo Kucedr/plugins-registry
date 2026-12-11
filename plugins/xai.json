@@ -4,7 +4,7 @@
   "description": "Grok models for chat, images, video, and voice.",
   "repository": "https://github.com/Kucedr/kucedr-plugins.git",
   "path": "plugins/xai",
-  "ref": "xai-v1.2.2",
+  "ref": "xai-v1.3.1",
   "author": {
     "name": "Harald Bregu"
   },

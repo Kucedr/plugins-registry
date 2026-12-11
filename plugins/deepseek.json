@@ -4,7 +4,7 @@
   "description": "DeepSeek chat and reasoning models.",
   "repository": "https://github.com/Kucedr/kucedr-plugins.git",
   "path": "plugins/deepseek",
-  "ref": "deepseek-v1.2.1",
+  "ref": "deepseek-v1.3.0",
   "author": {
     "name": "Harald Bregu"
   },

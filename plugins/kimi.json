@@ -4,7 +4,7 @@
   "description": "Kimi chat models with long context.",
   "repository": "https://github.com/Kucedr/kucedr-plugins.git",
   "path": "plugins/kimi",
-  "ref": "kimi-v1.1.1",
+  "ref": "kimi-v1.2.0",
   "author": {
     "name": "Harald Bregu"
   },

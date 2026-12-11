@@ -4,7 +4,7 @@
   "description": "Claude chat models for writing, coding, and analysis, and the Claude Agent for coding.",
   "repository": "https://github.com/Kucedr/kucedr-plugins.git",
   "path": "plugins/anthropic",
-  "ref": "anthropic-v1.2.0",
+  "ref": "anthropic-v1.3.0",
   "author": {
     "name": "Harald Bregu"
   },
