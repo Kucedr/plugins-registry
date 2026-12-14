@@ -91,6 +91,16 @@ const McpServer = z
     .passthrough()
     .refine((m) => !m.url !== !m.command, 'needs exactly one of url (remote) or command (local)');
 
+// mcp/<id>/mcp.json: a local stdio server, as Kucedr reads bundled and installed plugins.
+const LocalMcpServer = z
+    .object({
+        command: text,
+        args: z.array(z.string()).optional(),
+        env: z.record(z.string(), z.string()).optional(),
+        require_approval: z.enum(['always', 'never']).optional(),
+    })
+    .passthrough();
+
 // models/<id>/manifest.json: one model the provider offers.
 const Model = z.object({ id: text, name: text }).passthrough();
 
@@ -257,7 +267,17 @@ function checkPlugin(id) {
             else if (folderOf(m.id) !== id) errors.push(`${p}: id "${m.id}" must match the folder name "${id}"`);
         }
     };
-    checkEntries('mcp', mcpDirs, McpServer);
+    const isLocal = (id) => existsSync(join(dir, 'mcp', id, 'mcp.json'));
+    checkEntries('mcp', mcpDirs.filter((id) => !isLocal(id)), McpServer);
+    for (const id of mcpDirs.filter(isLocal)) {
+        const p = `mcp/${id}/mcp.json`;
+        try {
+            const r = LocalMcpServer.safeParse(readJson(join(dir, p)));
+            if (!r.success) errors.push(...zodErrors(`${p}: `, r.error));
+        } catch {
+            errors.push(`${p} is not valid JSON`);
+        }
+    }
     checkEntries('models', models, Model, (id) => id.split('/').pop());
     const hasModels = models.length > 0;
 
