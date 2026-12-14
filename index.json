@@ -124,7 +124,7 @@
       "description": "DeepSeek chat and reasoning models.",
       "repository": "https://github.com/Kucedr/kucedr-plugins.git",
       "path": "plugins/deepseek",
-      "ref": "deepseek-v1.3.0",
+      "ref": "deepseek-v1.3.1",
       "author": {
         "name": "Harald Bregu"
       },
@@ -132,7 +132,7 @@
       "tags": [
         "llm"
       ],
-      "integrity": "sha512-lHqSngxwmB4fNXOEssg0eK1ZMUl+cBahuHhWqJlSPKTo2XhViBXNCo8QB32e46Xyu6b3LmfFB7Ys/7lYwiyGuA==",
+      "integrity": "sha512-jEHXOx+xKyiC8LmIFP0VX28lGMmkUGR4OVc/xEvTeGoxX6jAVrwIoTmHMLbShPJH5INbiwCPFvXDC71K7cyDNw==",
       "contains": [
         "providers"
       ]
