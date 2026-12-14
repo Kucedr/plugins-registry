@@ -494,7 +494,7 @@
       "description": "Discover new products, launches, and makers through the Product Hunt MCP server.",
       "repository": "https://github.com/Kucedr/kucedr-plugins.git",
       "path": "plugins/producthunt",
-      "ref": "producthunt-v1.0.0",
+      "ref": "producthunt-v1.0.1",
       "author": {
         "name": "Harald Bregu"
       },
@@ -502,7 +502,7 @@
       "tags": [
         "mcp"
       ],
-      "integrity": "sha512-KkAYjjsrj5yc3MMCSWVGBV8AMIFFnWPX/zaOD5G2d2KXfY9Prn91am7iS2JAZaCnzw62xd0nTjDHbxDC/u94LA==",
+      "integrity": "sha512-EZfS5ir5ohjsAEcJJuPiuUwZ1h/9pWmRgA/gNqGUIKJv9AR22+lS1mLZyW4ORzHkLEvwBu1JHTsI/Xwqil0ooQ==",
       "contains": [
         "mcp",
         "providers"
