@@ -489,6 +489,26 @@
       ]
     },
     {
+      "id": "producthunt",
+      "name": "Product Hunt",
+      "description": "Discover new products, launches, and makers through the Product Hunt MCP server.",
+      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "path": "plugins/producthunt",
+      "ref": "producthunt-v1.0.0",
+      "author": {
+        "name": "Harald Bregu"
+      },
+      "homepage": "https://producthunt.com",
+      "tags": [
+        "mcp"
+      ],
+      "integrity": "sha512-KkAYjjsrj5yc3MMCSWVGBV8AMIFFnWPX/zaOD5G2d2KXfY9Prn91am7iS2JAZaCnzw62xd0nTjDHbxDC/u94LA==",
+      "contains": [
+        "mcp",
+        "providers"
+      ]
+    },
+    {
       "id": "tavily",
       "name": "Tavily",
       "description": "Tavily web search built for AI agents.",
