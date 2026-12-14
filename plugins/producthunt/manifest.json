@@ -2,7 +2,7 @@
 	"schemaVersion": 5,
 	"id": "producthunt",
 	"title": "Product Hunt",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"description": "Discover new products, launches, and makers through the Product Hunt MCP server.",
 	"categories": [
 		"MCP"
