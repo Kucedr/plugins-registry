@@ -1,6 +1,6 @@
 {
 	"id": "deepseek-flash",
-	"name": "DeepSeek V4.1 Flash",
+	"name": "DeepSeek V4.1 Flash 1214",
 	"type": "large-language-model",
 	"authentication": "api-key",
 	"url": "https://api.deepseek.com",
@@ -40,7 +40,7 @@
 				"maxTotalBytes": 37748736
 			}
 		],
-		"documentationUrl": "https://api-docs.deepseek.com/news/news260910/",
+		"documentationUrl": "https://api-docs.deepseek.com/news/news261214/",
 		"documentationStatus": "verified",
 		"contextWindow": 1048576,
 		"defaultOutputTokens": 32768,
