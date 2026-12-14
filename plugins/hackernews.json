@@ -1,0 +1,15 @@
+{
+  "$schema": "../plugin.schema.json",
+  "name": "Hacker News",
+  "description": "Read and search Hacker News posts, comments, jobs and user activity through a local MCP server.",
+  "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+  "path": "plugins/hackernews",
+  "ref": "hackernews-v1.0.0",
+  "author": {
+    "name": "Harald Bregu"
+  },
+  "homepage": "https://hnrss.github.io",
+  "tags": [
+    "news"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "$schema": "../plugin.schema.json",
+  "name": "Antirez",
+  "description": "Read the latest news from Macchina Zero through a local MCP server.",
+  "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+  "path": "plugins/antirez",
+  "ref": "antirez-v1.0.0",
+  "author": {
+    "name": "Harald Bregu"
+  },
+  "homepage": "https://macchinazero.com",
+  "tags": [
+    "news"
+  ]
+}
