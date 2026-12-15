@@ -1,0 +1,15 @@
+{
+  "$schema": "../plugin.schema.json",
+  "name": "FreeAI",
+  "description": "Free coding models through one OpenAI-compatible API.",
+  "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+  "path": "plugins/freeai",
+  "ref": "freeai-v1.0.0",
+  "author": {
+    "name": "Harald Bregu"
+  },
+  "homepage": "https://www.freeai.com",
+  "tags": [
+    "llm"
+  ]
+}

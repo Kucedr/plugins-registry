@@ -159,6 +159,25 @@
       ]
     },
     {
+      "id": "freeai",
+      "name": "FreeAI",
+      "description": "Free coding models through one OpenAI-compatible API.",
+      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "path": "plugins/freeai",
+      "ref": "freeai-v1.0.0",
+      "author": {
+        "name": "Harald Bregu"
+      },
+      "homepage": "https://www.freeai.com",
+      "tags": [
+        "llm"
+      ],
+      "integrity": "sha512-PRnEBT4iDtFiPxnMtulwH4N8Shbv73Upsm15zA4VmpRzOqs4UNfV7QbzRiwB5TYjk54Y4vCs8k0Jh6ARLcgXEQ==",
+      "contains": [
+        "providers"
+      ]
+    },
+    {
       "id": "github",
       "name": "GitHub",
       "description": "GitHub MCP server for repositories, issues, and pull requests.",
