@@ -1,0 +1,23 @@
+{
+	"id": "auto/coding:free",
+	"name": "Free",
+	"type": "large-language-model",
+	"authentication": "api-key",
+	"url": "https://www.freeai.com/api/v1",
+	"apiKeyUrl": "https://www.freeai.com/settings/api",
+	"baseUrl": "https://www.freeai.com/api/v1",
+	"metadata": {
+		"pricing": {
+			"date": "2026-12-15",
+			"url": "https://www.freeai.com/#how-its-free",
+			"input": 0,
+			"output": 0
+		},
+		"protocol": "chat-completions",
+		"promptAttachments": [],
+		"documentationUrl": "https://www.freeai.com/#api",
+		"documentationStatus": "unverified",
+		"inputs": {}
+	},
+	"location": "remote"
+}

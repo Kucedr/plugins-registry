@@ -278,7 +278,7 @@ function checkPlugin(id) {
             errors.push(`${p} is not valid JSON`);
         }
     }
-    checkEntries('models', models, Model, (id) => id.split('/').pop());
+    checkEntries('models', models, Model, (id) => id.split(/[/:]/).pop());
     const hasModels = models.length > 0;
 
     for (const a of apps) checkApp(join(dir, 'apps', a), a, errors);
