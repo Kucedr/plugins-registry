@@ -2,7 +2,7 @@
 	"schemaVersion": 5,
 	"id": "genesis",
 	"title": "EU",
-	"version": "1.0.3",
+	"version": "1.0.4",
 	"description": "JRC Genesis coding models through an OpenAI-compatible API, signed in with EU Login, plus European Commission and European Union themes.",
 	"categories": [
 		"LLM"

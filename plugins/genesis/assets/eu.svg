@@ -1,11 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg id="Calque_1" data-name="Calque 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 294.94 200.41">
+<svg id="Calque_1" data-name="Calque 1" xmlns="http://www.w3.org/2000/svg" viewBox="5.67 5.67 283.6 189.07">
   <defs>
     <style>
-      .cls-1 {
-        fill: #fff;
-      }
-
       .cls-2 {
         fill: #039;
       }
@@ -15,9 +11,8 @@
       }
     </style>
   </defs>
-  <rect class="cls-1" x="0" width="294.95" height="200.41"/>
   <g>
-    <rect class="cls-2" x="5.67" y="5.67" width="283.6" height="189.07"/>
+    <rect class="cls-2" x="5.67" y="5.67" width="283.6" height="189.07" rx="18"/>
     <g>
       <polygon class="cls-3" points="141.53 46.86 147.51 42.5 153.5 46.86 151.22 39.8 157.3 35.44 149.8 35.44 147.51 28.29 145.22 35.44 137.73 35.44 143.8 39.8 141.53 46.86"/>
       <polygon class="cls-3" points="110.56 55.19 116.54 50.82 122.52 55.19 120.25 48.12 126.32 43.76 118.83 43.76 116.54 36.6 114.25 43.76 106.76 43.76 112.83 48.12 110.56 55.19"/>
