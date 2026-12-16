@@ -1,10 +1,10 @@
 {
   "$schema": "../plugin.schema.json",
-  "name": "Genesis (EU Login)",
+  "name": "EU",
   "description": "JRC Genesis coding models through an OpenAI-compatible API, signed in with EU Login.",
   "repository": "https://github.com/Kucedr/kucedr-plugins.git",
   "path": "plugins/genesis",
-  "ref": "genesis-v1.0.1",
+  "ref": "genesis-v1.0.2",
   "author": {
     "name": "Harald Bregu"
   },
