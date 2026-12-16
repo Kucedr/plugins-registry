@@ -180,10 +180,10 @@
     {
       "id": "genesis",
       "name": "EU",
-      "description": "JRC Genesis coding models through an OpenAI-compatible API, signed in with EU Login.",
+      "description": "JRC Genesis coding models through an OpenAI-compatible API, signed in with EU Login, plus European Commission and European Union themes.",
       "repository": "https://github.com/Kucedr/kucedr-plugins.git",
       "path": "plugins/genesis",
-      "ref": "genesis-v1.0.2",
+      "ref": "genesis-v1.0.3",
       "author": {
         "name": "Harald Bregu"
       },
@@ -191,9 +191,10 @@
       "tags": [
         "llm"
       ],
-      "integrity": "sha512-KF5SCXexyy4rze34VQ1kJ16g3VT4b2+YDsoYkEq7r4R+6XAJAsxTevqyPQXwfyKI0CUkiACMXIG7F5iacubbfw==",
+      "integrity": "sha512-BCsVgtfE9BmR9E6zSAE6GOysY5/z7HCBH1F5riDZ4iRMDbMc+wKCN+6/mg1boiXFPGogRQRagX+pnrD8POuAzg==",
       "contains": [
-        "providers"
+        "providers",
+        "themes"
       ]
     },
     {
