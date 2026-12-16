@@ -1,0 +1,24 @@
+{
+	"id": "music-cover",
+	"name": "Music Cover",
+	"type": "text-to-audio-model",
+	"authentication": "api-key",
+	"url": "https://api.minimax.io/v1",
+	"metadata": {
+		"documentationUrl": "https://platform.minimax.io/docs/guides/models-intro",
+		"documentationStatus": "verified",
+		"inputs": {
+			"reference_audio": {
+				"type": "string"
+			},
+			"lyrics": {
+				"type": "string"
+			},
+			"output_format": {
+				"type": "string",
+				"default": "hex"
+			}
+		}
+	},
+	"location": "remote"
+}

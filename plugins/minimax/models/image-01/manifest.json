@@ -1,0 +1,46 @@
+{
+	"id": "image-01",
+	"name": "MiniMax Image 01",
+	"type": "text-to-image-model",
+	"authentication": "api-key",
+	"url": "https://api.minimax.io/v1",
+	"metadata": {
+		"pricing": {
+			"date": "2026-12-10",
+			"url": "https://platform.minimax.io/docs/pricing/overview#models/image",
+			"image": 0.0035
+		},
+		"documentationUrl": "https://platform.minimax.io/docs/api-reference/image-generation-t2i",
+		"documentationStatus": "verified",
+		"inputs": {
+			"aspect_ratio": {
+				"type": "string",
+				"enum": [
+					"1:1",
+					"16:9",
+					"4:3",
+					"3:2",
+					"2:3",
+					"3:4",
+					"9:16",
+					"21:9"
+				],
+				"default": "1:1"
+			},
+			"prompt_optimizer": {
+				"type": "boolean",
+				"default": true
+			},
+			"seed": {
+				"type": "integer"
+			},
+			"n": {
+				"type": "integer",
+				"minimum": 1,
+				"maximum": 9,
+				"default": 1
+			}
+		}
+	},
+	"location": "remote"
+}

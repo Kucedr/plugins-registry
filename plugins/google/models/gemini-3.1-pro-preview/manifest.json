@@ -1,0 +1,68 @@
+{
+	"id": "gemini-3.1-pro-preview",
+	"name": "Gemini 3.1 Pro Preview",
+	"type": "large-language-model",
+	"authentication": "api-key",
+	"url": "https://generativelanguage.googleapis.com/v1beta/openai",
+	"metadata": {
+		"pricing": {
+			"date": "2026-12-09",
+			"url": "https://aistudio.google.com/docs/pricing#gemini-3.1-pro-preview",
+			"input": 2,
+			"cachedInput": 0.2,
+			"output": 12,
+			"above": {
+				"inputTokens": 200000,
+				"input": 4,
+				"cachedInput": 0.4,
+				"output": 18
+			}
+		},
+		"promptAttachments": [
+			{
+				"kind": "image",
+				"mimeTypes": [
+					"image/jpeg",
+					"image/png",
+					"image/webp"
+				],
+				"extensions": [
+					".jpg",
+					".jpeg",
+					".png",
+					".webp"
+				]
+			}
+		],
+		"documentationUrl": "https://ai.google.dev/gemini-api/docs/openai",
+		"documentationStatus": "verified",
+		"inputs": {
+			"reasoning_effort": {
+				"type": "string",
+				"enum": [
+					"minimal",
+					"low",
+					"medium",
+					"high"
+				]
+			},
+			"temperature": {
+				"type": "number",
+				"minimum": 0,
+				"maximum": 2
+			},
+			"top_p": {
+				"type": "number",
+				"minimum": 0,
+				"maximum": 1
+			},
+			"response_format": {
+				"type": "object"
+			}
+		},
+		"contextWindow": 1048576,
+		"maxInputTokens": 1048576,
+		"contextWindowDocumentationUrl": "https://ai.google.dev/gemini-api/docs/models/gemini-3.1-pro-preview"
+	},
+	"location": "remote"
+}

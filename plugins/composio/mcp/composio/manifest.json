@@ -1,0 +1,27 @@
+{
+	"id": "composio",
+	"name": "Composio",
+	"description": "Use Gmail, Google Calendar, LinkedIn, X, Slack, Google Drive and 1,000+ other apps. Each app asks you to connect it the first time it is used.",
+	"authentication": "api-key",
+	"url": "https://connect.composio.dev/mcp",
+	"scopes": [],
+	"settings": {
+		"inputSchema": {
+			"type": "object",
+			"properties": {
+				"apiKey": {
+					"type": "string",
+					"title": "API key",
+					"description": "Your Composio API key, sent in the x-consumer-api-key header.",
+					"format": "password"
+				}
+			},
+			"required": [
+				"apiKey"
+			]
+		}
+	},
+	"headers": {
+		"x-consumer-api-key": "{apiKey}"
+	}
+}

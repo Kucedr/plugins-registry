@@ -1,0 +1,39 @@
+{
+	"id": "gemini-3.8-live-extended-thinking",
+	"name": "Gemini 3.8 Live Extended Thinking",
+	"type": "realtime-voice-model",
+	"authentication": "api-key",
+	"url": "https://generativelanguage.googleapis.com/v1beta",
+	"location": "remote",
+	"sampleRate": 24000,
+	"metadata": {
+		"pricing": {
+			"date": "2026-12-10",
+			"url": "https://aistudio.google.com/docs/pricing#gemini-3.8-live",
+			"input": 0.75,
+			"audioInput": 3,
+			"imageInput": 1,
+			"output": 4.5,
+			"audioOutput": 12
+		},
+		"documentationUrl": "https://ai.google.dev/gemini-api/docs/models/gemini-3.8-live-extended-thinking",
+		"documentationStatus": "verified",
+		"maxInputTokens": 131072,
+		"inputs": {
+			"voice": {
+				"type": "string",
+				"default": "Kore",
+				"enum": [
+					"Kore",
+					"Puck",
+					"Charon",
+					"Fenrir",
+					"Aoede",
+					"Leda",
+					"Orus",
+					"Zephyr"
+				]
+			}
+		}
+	}
+}

@@ -1,0 +1,22 @@
+name: validate
+
+on:
+    pull_request:
+        branches: [main]
+
+jobs:
+    validate:
+        runs-on: ubuntu-latest
+        steps:
+            - uses: actions/checkout@v4
+              with:
+                  fetch-depth: 0
+            - uses: actions/setup-node@v4
+              with:
+                  node-version: 22
+                  cache: npm
+            - run: npm ci
+            - run: npm test
+            - run: node scripts/validate.mjs --base origin/main
+            - run: node scripts/registry.test.mjs
+            - run: node scripts/registry.mjs

@@ -1,0 +1,41 @@
+{
+	"id": "music-2.6",
+	"name": "Music 2.6",
+	"type": "text-to-audio-model",
+	"authentication": "api-key",
+	"url": "https://api.minimax.io/v1",
+	"metadata": {
+		"pricing": {
+			"date": "2026-12-10",
+			"url": "https://platform.minimax.io/docs/pricing/overview#guides/faq",
+			"request": 0.15
+		},
+		"documentationUrl": "https://platform.minimax.io/docs/guides/models-intro",
+		"documentationStatus": "verified",
+		"inputs": {
+			"lyrics": {
+				"type": "string"
+			},
+			"is_instrumental": {
+				"type": "boolean",
+				"default": false
+			},
+			"lyrics_optimizer": {
+				"type": "boolean",
+				"default": false
+			},
+			"stream": {
+				"type": "boolean",
+				"default": false
+			},
+			"output_format": {
+				"type": "string",
+				"default": "hex"
+			},
+			"audio_setting": {
+				"type": "object"
+			}
+		}
+	},
+	"location": "remote"
+}

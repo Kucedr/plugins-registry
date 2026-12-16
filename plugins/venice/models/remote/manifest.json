@@ -1,0 +1,42 @@
+{
+	"id": "remote",
+	"name": "Remote",
+	"type": "large-language-model",
+	"authentication": "api-key",
+	"url": "https://api.venice.ai/api/v1",
+	"apiKeyUrl": "https://venice.ai/settings/api",
+	"baseUrl": "https://api.venice.ai/api/v1",
+	"modelsUrl": "https://api.venice.ai/api/v1/models",
+	"location": "remote",
+	"discoveryOnly": true,
+	"metadata": {
+		"protocol": "chat-completions",
+		"promptAttachments": [],
+		"inputs": {},
+		"discoveryInputs": {
+			"temperature": {
+				"type": "number",
+				"minimum": 0,
+				"maximum": 2
+			},
+			"top_p": {
+				"type": "number",
+				"minimum": 0,
+				"maximum": 1
+			},
+			"frequency_penalty": {
+				"type": "number",
+				"minimum": -2,
+				"maximum": 2
+			},
+			"presence_penalty": {
+				"type": "number",
+				"minimum": -2,
+				"maximum": 2
+			},
+			"seed": {
+				"type": "integer"
+			}
+		}
+	}
+}

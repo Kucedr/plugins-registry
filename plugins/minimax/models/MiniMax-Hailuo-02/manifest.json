@@ -1,0 +1,52 @@
+{
+	"id": "MiniMax-Hailuo-02",
+	"name": "Hailuo 02",
+	"type": "text-to-video-model",
+	"authentication": "api-key",
+	"url": "https://api.minimax.io/v1",
+	"metadata": {
+		"pricing": {
+			"date": "2026-12-10",
+			"url": "https://platform.minimax.io/docs/pricing/overview#models/video",
+			"request": 0.28
+		},
+		"documentationUrl": "https://platform.minimax.io/docs/guides/models-intro",
+		"documentationStatus": "verified",
+		"inputs": {
+			"duration": {
+				"type": "integer",
+				"default": 6,
+				"enum": [
+					6,
+					10
+				]
+			},
+			"resolution": {
+				"type": "string",
+				"default": "768P",
+				"enum": [
+					"768P",
+					"1080P"
+				]
+			},
+			"prompt_optimizer": {
+				"type": "boolean",
+				"default": true
+			},
+			"fast_pretreatment": {
+				"type": "boolean",
+				"default": false
+			},
+			"first_frame_image": {
+				"type": "string"
+			},
+			"last_frame_image": {
+				"type": "string"
+			},
+			"callback_url": {
+				"type": "string"
+			}
+		}
+	},
+	"location": "remote"
+}

@@ -1,0 +1,19 @@
+{
+	"schemaVersion": 5,
+	"id": "gitlab",
+	"title": "GitLab",
+	"version": "1.1.1",
+	"description": "GitLab MCP server for projects, issues, and merge requests.",
+	"categories": [
+		"MCP"
+	],
+	"author": "Harald Bregu",
+	"website": "https://about.gitlab.com",
+	"icon": "gitlab.svg",
+	"settings": {
+		"inputSchema": {
+			"type": "object",
+			"properties": {}
+		}
+	}
+}

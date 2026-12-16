@@ -1,0 +1,45 @@
+name: release
+
+on:
+    push:
+        branches: [main]
+    workflow_dispatch:
+
+permissions:
+    contents: write
+
+concurrency:
+    group: release
+    cancel-in-progress: false
+
+jobs:
+    release:
+        runs-on: ubuntu-latest
+        env:
+            GH_TOKEN: ${{ github.token }}
+        steps:
+            - uses: actions/checkout@v4
+            - uses: actions/setup-node@v4
+              with:
+                  node-version: 22
+                  cache: npm
+            - run: npm ci
+            - run: node scripts/validate.mjs
+
+            - name: Release new plugin versions
+              run: |
+                  mkdir -p dist
+                  for dir in plugins/*/; do
+                      id=$(basename "$dir")
+                      version=$(node -p "require('./plugins/$id/manifest.json').version")
+                      tag="$id-v$version"
+                      if gh release view "$tag" >/dev/null 2>&1; then
+                          echo "$tag exists, skipping"
+                          continue
+                      fi
+                      tgz="dist/$id-$version.tgz"
+                      tar -czf "$tgz" --exclude='.*' --exclude=node_modules -C plugins "$id"
+                      gh release create "$tag" "$tgz" \
+                          --title "$(node -p "require('./plugins/$id/manifest.json').title") $version" \
+                          --notes "$(node -p "require('./plugins/$id/manifest.json').description")"
+                  done

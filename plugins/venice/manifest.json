@@ -1,0 +1,24 @@
+{
+	"schemaVersion": 5,
+	"id": "venice",
+	"title": "Venice",
+	"version": "1.0.0",
+	"description": "Private, uncensored open models through the Venice API.",
+	"categories": [
+		"LLM"
+	],
+	"author": "Harald Bregu",
+	"website": "https://venice.ai",
+	"icon": "venice-light.svg",
+	"iconDark": "venice-dark.svg",
+	"authentication": "api-key",
+	"settings": {
+		"inputSchema": {
+			"type": "object",
+			"properties": {
+				"apiKey": { "type": "string", "title": "API key", "format": "password" }
+			},
+			"required": ["apiKey"]
+		}
+	}
+}

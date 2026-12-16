@@ -1,0 +1,35 @@
+{
+	"id": "gemini-3-pro-image-preview",
+	"name": "Gemini 3 Pro Image Preview",
+	"type": "text-to-image-model",
+	"authentication": "api-key",
+	"url": "https://generativelanguage.googleapis.com/v1beta/openai",
+	"metadata": {
+		"pricing": {
+			"date": "2026-05-01",
+			"url": "http://web.archive.org/web/20260501160638/https://ai.google.dev/gemini-api/docs/pricing",
+			"input": 2,
+			"output": 12,
+			"imageOutput": 120,
+			"image": 0.134
+		},
+		"documentationUrl": "https://ai.google.dev/gemini-api/docs",
+		"documentationStatus": "verified",
+		"inputs": {
+			"aspectRatio": {
+				"type": "string",
+				"default": "1:1"
+			},
+			"imageSize": {
+				"type": "string",
+				"default": "1K",
+				"enum": [
+					"1K",
+					"2K",
+					"4K"
+				]
+			}
+		}
+	},
+	"location": "remote"
+}

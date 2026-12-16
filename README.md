@@ -1,32 +1,34 @@
-# Plugins Register
+# Plugins Registry
 
-A registry of plugins. This repo stores **only metadata** — every plugin lives in its
-own git repository, owned by its own developer, on any host (GitHub, GitLab, Bitbucket, self-hosted).
+The plugin registry for [Kucedr](https://github.com/Kucedr), plus the source of Kucedr's own plugins.
+
+- `registry/<id>.json` — one entry per plugin: its git repository, folder (`path`) and release `ref`.
+  Plugins can live in their own repository on any host, or in `plugins/` here.
+- `plugins/<id>/` — Kucedr's own plugins. See [CONTRIBUTING.md](CONTRIBUTING.md) to add one.
+- `index.json` — every entry with the checksum of its release asset. Kucedr and kucedr.com read it.
 
 ## Consuming the registry
 
-Fetch the generated index:
-
 ```
-https://raw.githubusercontent.com/Kucedr/plugins-register/main/index.json
+https://raw.githubusercontent.com/Kucedr/plugins-registry/main/index.json
 ```
 
 ```json
 {
   "version": 1,
   "plugins": [
-    { "id": "example-plugin", "name": "...", "repository": "https://github.com/...git", "author": { "name": "..." } }
+    { "id": "example-plugin", "name": "...", "repository": "https://github.com/...git", "path": "...", "ref": "...", "integrity": "sha512-...", "contains": ["providers"] }
   ]
 }
 ```
 
-Install a plugin by cloning its `repository` (at `ref` if set) and using the `path`
-subfolder if set (otherwise the repository root).
+Kucedr reads `manifest.json` from the entry's `repository` at `ref` (in `path` if set) and installs the
+release asset `<id>-<version>.tgz` of that tag, refusing it unless it matches `integrity`.
 
-## Registering a plugin
+## Registering a plugin from your own repository
 
 1. Fork this repo.
-2. Add **one file** `plugins/<your-plugin-id>.json` (kebab-case id, must be unique):
+2. Add **one file** `registry/<your-plugin-id>.json` (kebab-case id, must be unique):
 
    ```json
    {
@@ -48,9 +50,9 @@ subfolder if set (otherwise the repository root).
    `path` to the plugin's folder inside the repo:
 
    ```json
-   // plugins/acme-lint.json
+   // registry/acme-lint.json
    { "name": "Acme Lint", "repository": "https://github.com/acme/plugins.git", "path": "lint", ... }
-   // plugins/acme-format.json
+   // registry/acme-format.json
    { "name": "Acme Format", "repository": "https://github.com/acme/plugins.git", "path": "format", ... }
    ```
 
@@ -61,8 +63,22 @@ subfolder if set (otherwise the repository root).
 One file per plugin means developers never conflict with each other's PRs.
 To update or remove your plugin, open a PR editing or deleting your file.
 
+## How releases work
+
+- Pull requests run `node scripts/validate.mjs --base origin/main`, which applies the same checks
+  Kucedr runs at install and requires a version bump for changed plugins, and check `registry/`.
+- Merges to `main` release each plugin version in `plugins/` that has no release yet: a GitHub Release
+  tagged `<id>-v<version>` with `<id>-<version>.tgz` attached. Existing releases are never overwritten.
+- After a release, point the entries at the new tags and rebuild the index, then push:
+
+  ```
+  node scripts/register.mjs registry
+  node scripts/registry.mjs --check-remote --build
+  ```
+
 ## Maintainers
 
-- `node scripts/registry.mjs` — validate all entries
+- `node scripts/validate.mjs` — validate the plugins in `plugins/` (`npm ci` first)
+- `node scripts/registry.mjs` — validate all entries in `registry/`
 - `node scripts/registry.mjs --check-remote --build` — also ping each repo and write `index.json`
-- `node scripts/registry.test.mjs` — validator self-check
+- `npm test` and `node scripts/registry.test.mjs` — validator self-checks

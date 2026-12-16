@@ -1,0 +1,64 @@
+{
+	"id": "veo-3.1-lite-generate-preview",
+	"name": "Veo 3.1 Lite Preview",
+	"type": "text-to-video-model",
+	"authentication": "api-key",
+	"url": "https://generativelanguage.googleapis.com/v1beta",
+	"metadata": {
+		"pricing": {
+			"date": "2026-10-01",
+			"url": "http://web.archive.org/web/20261001035256/https://ai.google.dev/gemini-api/docs/pricing",
+			"second": 0.05
+		},
+		"documentationUrl": "https://ai.google.dev/gemini-api/docs/models/veo-3.1-lite-generate-preview",
+		"documentationStatus": "verified",
+		"inputs": {
+			"aspectRatio": {
+				"type": "string",
+				"default": "16:9",
+				"enum": [
+					"16:9",
+					"9:16"
+				]
+			},
+			"durationSeconds": {
+				"type": "integer",
+				"enum": [
+					4,
+					6,
+					8
+				]
+			},
+			"resolution": {
+				"type": "string",
+				"default": "720p"
+			},
+			"negativePrompt": {
+				"type": "string"
+			},
+			"personGeneration": {
+				"type": "string"
+			},
+			"generateAudio": {
+				"type": "boolean"
+			},
+			"seed": {
+				"type": "integer"
+			},
+			"numberOfVideos": {
+				"type": "integer",
+				"default": 1,
+				"enum": [
+					1
+				]
+			},
+			"image": {
+				"type": "object"
+			},
+			"lastFrame": {
+				"type": "object"
+			}
+		}
+	},
+	"location": "remote"
+}

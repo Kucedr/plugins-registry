@@ -1,0 +1,47 @@
+{
+	"id": "gemini-omni-1.1-flash",
+	"name": "Gemini Omni Flash",
+	"type": "text-to-video-model",
+	"authentication": "api-key",
+	"url": "https://generativelanguage.googleapis.com/v1beta",
+	"metadata": {
+		"pricing": {
+			"date": "2026-12-10",
+			"url": "https://aistudio.google.com/docs/pricing#gemini-omni-1.2-flash",
+			"input": 1.5,
+			"output": 9,
+			"second": 0.07
+		},
+		"documentationUrl": "https://ai.google.dev/gemini-api/docs/omni",
+		"documentationStatus": "verified",
+		"inputs": {
+			"media": {
+				"type": "array",
+				"items": {
+					"type": "object"
+				}
+			},
+			"generation_config": {
+				"type": "object",
+				"properties": {
+					"video_config": {
+						"type": "object",
+						"properties": {
+							"task": {
+								"type": "string",
+								"enum": [
+									"text_to_video",
+									"image_to_video",
+									"reference_to_video",
+									"edit",
+									"extend"
+								]
+							}
+						}
+					}
+				}
+			}
+		}
+	},
+	"location": "remote"
+}

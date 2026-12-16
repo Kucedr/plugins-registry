@@ -1,0 +1,24 @@
+{
+	"id": "xai-stt-streaming",
+	"name": "xAI STT Streaming",
+	"apiTypes": [
+		"stream"
+	],
+	"realtime": true,
+	"authentication": "api-key",
+	"type": "speech-to-text-model",
+	"url": "https://api.x.ai/v1",
+	"sampleRate": 24000,
+	"metadata": {
+		"pricing": {
+			"date": "2026-12-10",
+			"url": "https://docs.x.ai/developers/pricing#voice-api-pricing",
+			"minute": 0.003333
+		},
+		"protocol": "stt",
+		"documentationUrl": "https://docs.x.ai/developers/models",
+		"documentationStatus": "unverified",
+		"inputs": {}
+	},
+	"location": "remote"
+}

@@ -1,0 +1,23 @@
+{
+	"schemaVersion": 5,
+	"id": "microsoft",
+	"title": "Microsoft",
+	"version": "1.1.1",
+	"description": "Microsoft 365 MCP servers for Outlook, Teams, OneDrive, SharePoint, Word, and Learn.",
+	"categories": [
+		"MCP"
+	],
+	"author": "Harald Bregu",
+	"website": "https://www.microsoft.com",
+	"icon": "microsoft.svg",
+	"settings": {
+		"inputSchema": {
+			"type": "object",
+			"properties": {
+				"tenant_id": { "type": "string", "title": "Tenant ID" },
+				"client_id": { "type": "string", "title": "Client ID" }
+			},
+			"required": ["tenant_id", "client_id"]
+		}
+	}
+}

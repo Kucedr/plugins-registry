@@ -1,0 +1,28 @@
+{
+	"id": "gemini-3-pro-image",
+	"name": "Nano Banana Pro",
+	"type": "text-to-image-model",
+	"authentication": "api-key",
+	"url": "https://generativelanguage.googleapis.com/v1beta",
+	"metadata": {
+		"pricing": {
+			"date": "2026-12-10",
+			"url": "https://aistudio.google.com/docs/pricing#gemini-3-pro-image",
+			"input": 2,
+			"output": 12,
+			"imageOutput": 120,
+			"image": 0.134
+		},
+		"documentationUrl": "https://ai.google.dev/gemini-api/docs/models/gemini-3-pro-image",
+		"documentationStatus": "verified",
+		"inputs": {
+			"aspectRatio": {
+				"type": "string"
+			},
+			"imageSize": {
+				"type": "string"
+			}
+		}
+	},
+	"location": "remote"
+}

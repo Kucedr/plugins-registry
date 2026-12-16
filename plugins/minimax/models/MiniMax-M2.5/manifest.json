@@ -1,0 +1,49 @@
+{
+	"id": "MiniMax-M2.5",
+	"name": "MiniMax M2.5",
+	"type": "large-language-model",
+	"authentication": "api-key",
+	"url": "https://api.minimax.io/v1",
+	"metadata": {
+		"pricing": {
+			"date": "2026-10-02",
+			"url": "http://web.archive.org/web/20261002101511/https://platform.minimax.io/docs/pricing/overview",
+			"input": 0.3,
+			"cachedInput": 0.03,
+			"cacheWrite": 0.375,
+			"output": 1.2
+		},
+		"promptAttachments": [],
+		"documentationUrl": "https://platform.minimax.io/docs/api-reference/text-openai-api",
+		"documentationStatus": "verified",
+		"inputs": {
+			"max_tokens": {
+				"type": "integer"
+			},
+			"temperature": {
+				"type": "number"
+			},
+			"top_p": {
+				"type": "number"
+			},
+			"top_k": {
+				"type": "integer"
+			},
+			"stop_sequences": {
+				"type": "array"
+			},
+			"reasoning_split": {
+				"type": "boolean"
+			},
+			"tools": {
+				"type": "array"
+			},
+			"tool_choice": {
+				"type": "object"
+			}
+		},
+		"contextWindow": 204800,
+		"contextWindowDocumentationUrl": "https://platform.minimax.io/docs/guides/text-generation"
+	},
+	"location": "remote"
+}

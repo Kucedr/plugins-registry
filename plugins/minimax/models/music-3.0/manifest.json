@@ -1,0 +1,38 @@
+{
+	"id": "music-3.0",
+	"name": "Music 3.0",
+	"type": "text-to-audio-model",
+	"authentication": "api-key",
+	"url": "https://api.minimax.io/v1",
+	"metadata": {
+		"pricing": {
+			"date": "2026-12-10",
+			"url": "https://platform.minimax.io/docs/pricing/overview#guides/faq",
+			"request": 0.15
+		},
+		"documentationUrl": "https://platform.minimax.io/docs/api-reference/music-generation",
+		"documentationStatus": "verified",
+		"inputs": {
+			"lyrics": {
+				"type": "string"
+			},
+			"is_instrumental": {
+				"type": "boolean",
+				"default": false
+			},
+			"lyrics_optimizer": {
+				"type": "boolean",
+				"default": false
+			},
+			"output_format": {
+				"type": "string",
+				"default": "hex"
+			},
+			"audio_setting": {
+				"type": "object"
+			}
+		},
+		"availability": "Existing paying users only; unavailable to new users since 2026-08-20."
+	},
+	"location": "remote"
+}

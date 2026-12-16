@@ -1,0 +1,47 @@
+{
+	"id": "gemini-3.8-flash-lite-tts",
+	"name": "Gemini 3.8 Flash Lite TTS",
+	"type": "text-to-speech-model",
+	"authentication": "api-key",
+	"url": "https://generativelanguage.googleapis.com/v1beta",
+	"metadata": {
+		"pricing": {
+			"date": "2026-12-10",
+			"url": "https://aistudio.google.com/docs/pricing#gemini-3.8-flash-lite-tts",
+			"input": 0.5,
+			"audioOutput": 6
+		},
+		"documentationUrl": "https://ai.google.dev/gemini-api/docs/generate-content/speech-generation",
+		"documentationStatus": "verified",
+		"inputs": {
+			"voiceName": {
+				"type": "string",
+				"default": "Kore"
+			},
+			"speechMetadata": {
+				"type": "object",
+				"properties": {
+					"style": {
+						"type": "string"
+					},
+					"speaker": {
+						"type": "string"
+					}
+				}
+			},
+			"multiSpeakerVoiceConfig": {
+				"type": "object",
+				"title": "Multi-speaker voices",
+				"properties": {
+					"speakerVoiceConfigs": {
+						"type": "array",
+						"items": {
+							"type": "object"
+						}
+					}
+				}
+			}
+		}
+	},
+	"location": "remote"
+}

@@ -1,0 +1,28 @@
+{
+	"id": "gemini-3.1-flash-lite-image",
+	"name": "Nano Banana 2 Lite",
+	"type": "text-to-image-model",
+	"authentication": "api-key",
+	"url": "https://generativelanguage.googleapis.com/v1beta",
+	"metadata": {
+		"pricing": {
+			"date": "2026-12-10",
+			"url": "https://aistudio.google.com/docs/pricing#gemini-3.1-flash-lite-image",
+			"input": 0.25,
+			"output": 1.5,
+			"imageOutput": 30,
+			"image": 0.0336
+		},
+		"documentationUrl": "https://ai.google.dev/gemini-api/docs/models/gemini-3.1-flash-lite-image",
+		"documentationStatus": "verified",
+		"inputs": {
+			"aspectRatio": {
+				"type": "string"
+			},
+			"imageSize": {
+				"type": "string"
+			}
+		}
+	},
+	"location": "remote"
+}

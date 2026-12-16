@@ -1,0 +1,62 @@
+{
+	"id": "gemini-3.8-flash",
+	"name": "Gemini 3.8 Flash",
+	"type": "large-language-model",
+	"authentication": "api-key",
+	"url": "https://generativelanguage.googleapis.com/v1beta/openai",
+	"metadata": {
+		"pricing": {
+			"date": "2026-12-09",
+			"url": "https://aistudio.google.com/docs/pricing#gemini-3.8-flash",
+			"input": 0.75,
+			"cachedInput": 0.075,
+			"output": 3.75
+		},
+		"promptAttachments": [
+			{
+				"kind": "image",
+				"mimeTypes": [
+					"image/jpeg",
+					"image/png",
+					"image/webp"
+				],
+				"extensions": [
+					".jpg",
+					".jpeg",
+					".png",
+					".webp"
+				]
+			}
+		],
+		"documentationUrl": "https://ai.google.dev/gemini-api/docs/models/gemini-3.8-flash",
+		"documentationStatus": "verified",
+		"inputs": {
+			"reasoning_effort": {
+				"type": "string",
+				"enum": [
+					"low",
+					"medium",
+					"high"
+				]
+			},
+			"temperature": {
+				"type": "number",
+				"minimum": 0,
+				"maximum": 2
+			},
+			"top_p": {
+				"type": "number",
+				"minimum": 0,
+				"maximum": 1
+			},
+			"response_format": {
+				"type": "object"
+			}
+		},
+		"contextWindow": 1048576,
+		"maxInputTokens": 1048576,
+		"contextWindowDocumentationUrl": "https://ai.google.dev/gemini-api/docs/models/gemini-3.8-flash",
+		"maxOutputTokens": 65536
+	},
+	"location": "remote"
+}

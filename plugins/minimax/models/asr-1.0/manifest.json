@@ -1,0 +1,21 @@
+{
+	"id": "asr-1.0",
+	"name": "MiniMax ASR 1.0",
+	"type": "speech-to-text-model",
+	"authentication": "api-key",
+	"url": "https://api.minimax.io/v1",
+	"metadata": {
+		"pricing": {
+			"date": "2026-12-10",
+			"url": "https://platform.minimax.io/docs/pricing/overview#models/speech",
+			"minute": 0.006333
+		},
+		"documentationUrl": "https://platform.minimax.io/docs/api-reference/speech-to-text",
+		"documentationStatus": "verified",
+		"inputs": {}
+	},
+	"location": "remote",
+	"apiTypes": [
+		"batch"
+	]
+}

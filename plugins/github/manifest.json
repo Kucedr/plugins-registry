@@ -1,0 +1,20 @@
+{
+	"schemaVersion": 5,
+	"id": "github",
+	"title": "GitHub",
+	"version": "1.1.1",
+	"description": "GitHub MCP server for repositories, issues, and pull requests.",
+	"categories": [
+		"MCP"
+	],
+	"author": "Harald Bregu",
+	"website": "https://github.com",
+	"icon": "github-light.svg",
+	"iconDark": "github-dark.svg",
+	"settings": {
+		"inputSchema": {
+			"type": "object",
+			"properties": {}
+		}
+	}
+}

@@ -1,0 +1,19 @@
+{
+	"id": "gemini-embedding-001",
+	"name": "Gemini Embedding 001",
+	"type": "embedding-model",
+	"location": "remote",
+	"authentication": "api-key",
+	"url": "https://generativelanguage.googleapis.com/v1beta",
+	"metadata": {
+		"pricing": {
+			"date": "2026-12-10",
+			"url": "https://aistudio.google.com/docs/pricing#gemini-embedding",
+			"input": 0.15
+		},
+		"documentationUrl": "https://ai.google.dev/gemini-api/docs/embeddings",
+		"documentationStatus": "verified",
+		"contextWindow": 2048,
+		"maxInputTokens": 2048
+	}
+}

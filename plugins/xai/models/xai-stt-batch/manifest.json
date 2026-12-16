@@ -1,0 +1,23 @@
+{
+	"id": "xai-stt-batch",
+	"name": "xAI STT Batch",
+	"apiTypes": [
+		"batch"
+	],
+	"authentication": "api-key",
+	"type": "speech-to-text-model",
+	"url": "https://api.x.ai/v1",
+	"sampleRate": 24000,
+	"metadata": {
+		"pricing": {
+			"date": "2026-12-10",
+			"url": "https://docs.x.ai/developers/pricing#voice-api-pricing",
+			"minute": 0.001667
+		},
+		"protocol": "stt",
+		"documentationUrl": "https://docs.x.ai/developers/models",
+		"documentationStatus": "unverified",
+		"inputs": {}
+	},
+	"location": "remote"
+}

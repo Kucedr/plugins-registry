@@ -1,0 +1,28 @@
+{
+	"schemaVersion": 5,
+	"id": "minimax",
+	"title": "MiniMax",
+	"version": "1.2.1",
+	"description": "MiniMax chat, video, image, speech, and music models.",
+	"categories": [
+		"LLM",
+		"IMAGE",
+		"VIDEO",
+		"AUDIO",
+		"TTS",
+		"STT"
+	],
+	"author": "Harald Bregu",
+	"website": "https://www.minimax.io",
+	"icon": "minimax.svg",
+	"apiKeyUrl": "https://platform.minimax.io/user-center/basic-information/interface-key",
+	"settings": {
+		"inputSchema": {
+			"type": "object",
+			"properties": {
+				"apiKey": { "type": "string", "title": "API key", "format": "password" }
+			},
+			"required": ["apiKey"]
+		}
+	}
+}
