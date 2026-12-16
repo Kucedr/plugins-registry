@@ -1,0 +1,18 @@
+{
+	"id": "remote",
+	"name": "Remote",
+	"type": "large-language-model",
+	"authentication": "eulogin",
+	"url": "https://api-gpt.jrc.ec.europa.eu/v1/coding",
+	"baseUrl": "https://api-gpt.jrc.ec.europa.eu/v1/coding",
+	"modelsUrl": "https://api-gpt.jrc.ec.europa.eu/v1/coding/models",
+	"authorizeUrl": "https://api-gpt.jrc.ec.europa.eu/v1/auth/cli/authorize",
+	"tokenUrl": "https://api-gpt.jrc.ec.europa.eu/v1/auth/cli/token",
+	"location": "remote",
+	"discoveryOnly": true,
+	"metadata": {
+		"protocol": "chat-completions",
+		"promptAttachments": [],
+		"inputs": {}
+	}
+}

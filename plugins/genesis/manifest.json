@@ -1,0 +1,14 @@
+{
+	"schemaVersion": 5,
+	"id": "genesis",
+	"title": "Genesis (EU Login)",
+	"version": "1.0.0",
+	"description": "JRC Genesis coding models through an OpenAI-compatible API, signed in with EU Login.",
+	"categories": [
+		"LLM"
+	],
+	"author": "Harald Bregu",
+	"website": "https://genesis.jrc.ec.europa.eu",
+	"minAppVersion": "1.2.3",
+	"authentication": "eulogin"
+}
