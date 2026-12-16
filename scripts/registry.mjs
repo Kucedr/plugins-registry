@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Validates plugins/*.json and (with --build) writes index.json, pinning the SHA-512 of each
+// Validates registry/*.json and (with --build) writes index.json, pinning the SHA-512 of each
 // GitHub-hosted plugin's release asset so the app refuses an asset that changed afterwards, and
 // listing the kinds of contribution the asset holds so the app can show them before installing.
 // Usage: node scripts/registry.mjs [--check-remote] [--build]
@@ -8,7 +8,7 @@ import { readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 
-const dir = new URL('../plugins/', import.meta.url);
+const dir = new URL('../registry/', import.meta.url);
 const args = process.argv.slice(2);
 const ID = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 const HTTPS = /^https:\/\/\S+$/;
@@ -20,7 +20,7 @@ const KEYS = new Set(['$schema', 'name', 'description', 'repository', 'path', 'r
 export function validate(id, p) {
   const e = [];
   const str = (v) => typeof v === 'string' && v.trim().length > 0;
-  if (!ID.test(id)) e.push('filename must be kebab-case: plugins/<id>.json');
+  if (!ID.test(id)) e.push('filename must be kebab-case: registry/<id>.json');
   if (RESERVED.has(id) || (str(p.name) && RESERVED.has(p.name.trim().toLowerCase()))) e.push(`"${id}": reserved name, not accepted`);
   for (const k of Object.keys(p)) if (!KEYS.has(k)) e.push(`unknown field "${k}"`);
   if (!str(p.name) || p.name.length > 80) e.push('name: required, max 80 chars');
@@ -105,8 +105,8 @@ if (import.meta.url === `file://${process.argv[1]}`) {
       repos.set(key, id);
       if (args.includes('--check-remote') && !remoteOk(p.repository, p.ref)) errors.push(`repository not reachable: ${p.repository}`);
     }
-    if (errors.length) { failed = true; console.error(`✗ plugins/${file}\n  - ${errors.join('\n  - ')}`); continue; }
-    console.log(`✓ plugins/${file}`);
+    if (errors.length) { failed = true; console.error(`✗ registry/${file}\n  - ${errors.join('\n  - ')}`); continue; }
+    console.log(`✓ registry/${file}`);
     const { $schema, ...entry } = p;
     let pinned;
     if (args.includes('--build')) {
