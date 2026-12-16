@@ -2,7 +2,7 @@
   "$schema": "../plugin.schema.json",
   "name": "Mistral AI",
   "description": "Mistral chat models, embeddings, and voice.",
-  "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+  "repository": "https://github.com/Kucedr/plugins-registry.git",
   "path": "plugins/mistral",
   "ref": "mistral-v1.2.1",
   "author": {

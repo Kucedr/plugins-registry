@@ -2,7 +2,7 @@
   "$schema": "../plugin.schema.json",
   "name": "Pinecone",
   "description": "Pinecone vector database for knowledge search.",
-  "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+  "repository": "https://github.com/Kucedr/plugins-registry.git",
   "path": "plugins/pinecone",
   "ref": "pinecone-v1.1.0",
   "author": {

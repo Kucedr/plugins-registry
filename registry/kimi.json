@@ -2,7 +2,7 @@
   "$schema": "../plugin.schema.json",
   "name": "Kimi",
   "description": "Kimi chat models with long context.",
-  "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+  "repository": "https://github.com/Kucedr/plugins-registry.git",
   "path": "plugins/kimi",
   "ref": "kimi-v1.2.0",
   "author": {

@@ -2,7 +2,7 @@
   "$schema": "../plugin.schema.json",
   "name": "Cloudflare",
   "description": "Cloudflare R2 object storage for files.",
-  "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+  "repository": "https://github.com/Kucedr/plugins-registry.git",
   "path": "plugins/cloudflare",
   "ref": "cloudflare-v1.1.0",
   "author": {

@@ -2,7 +2,7 @@
   "$schema": "../plugin.schema.json",
   "name": "xAI",
   "description": "Grok models for chat, images, video, and voice.",
-  "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+  "repository": "https://github.com/Kucedr/plugins-registry.git",
   "path": "plugins/xai",
   "ref": "xai-v1.3.1",
   "author": {

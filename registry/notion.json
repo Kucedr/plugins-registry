@@ -2,7 +2,7 @@
   "$schema": "../plugin.schema.json",
   "name": "Notion",
   "description": "Notion MCP server for pages and databases.",
-  "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+  "repository": "https://github.com/Kucedr/plugins-registry.git",
   "path": "plugins/notion",
   "ref": "notion-v1.1.1",
   "author": {

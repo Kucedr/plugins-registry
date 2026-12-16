@@ -2,7 +2,7 @@
   "$schema": "../plugin.schema.json",
   "name": "Deepgram",
   "description": "Fast speech-to-text transcription and text-to-speech.",
-  "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+  "repository": "https://github.com/Kucedr/plugins-registry.git",
   "path": "plugins/deepgram",
   "ref": "deepgram-v1.1.2",
   "author": {

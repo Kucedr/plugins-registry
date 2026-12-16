@@ -2,7 +2,7 @@
   "$schema": "../plugin.schema.json",
   "name": "Product Hunt",
   "description": "Discover new products, launches, and makers through the Product Hunt MCP server.",
-  "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+  "repository": "https://github.com/Kucedr/plugins-registry.git",
   "path": "plugins/producthunt",
   "ref": "producthunt-v1.0.1",
   "author": {

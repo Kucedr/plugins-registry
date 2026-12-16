@@ -5,7 +5,7 @@
       "id": "anthropic",
       "name": "Anthropic",
       "description": "Claude chat models for writing, coding, and analysis, and the Claude Agent for coding.",
-      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "repository": "https://github.com/Kucedr/plugins-registry.git",
       "path": "plugins/anthropic",
       "ref": "anthropic-v1.3.0",
       "author": {
@@ -15,7 +15,7 @@
       "tags": [
         "llm"
       ],
-      "integrity": "sha512-tZoSfi4prP7Negz1HPZ0t5gddxhEXatuKekHCfQlsNCPBxNxMPIoxZpddnF/DBe+2oW5h3FHnpBpr3n1lv9z2Q==",
+      "integrity": "sha512-IqO8QzJ6H+82NTXsejdu4g+69QHNcpS/F1urZXwnRE3boGBk77mQaDbekC40fBaOPizUyZe6HBwF4avjFvG5gQ==",
       "contains": [
         "providers"
       ]
@@ -24,7 +24,7 @@
       "id": "antirez",
       "name": "Antirez",
       "description": "Read the latest news from Macchina Zero through a local MCP server.",
-      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "repository": "https://github.com/Kucedr/plugins-registry.git",
       "path": "plugins/antirez",
       "ref": "antirez-v1.0.0",
       "author": {
@@ -34,7 +34,7 @@
       "tags": [
         "news"
       ],
-      "integrity": "sha512-CmuFcGyjWiFaNE7W0MaO9lE7xKB0AZZQDd2OMlg4ECyObj4C0YoTMs40gQTZSGEgsQ56pLT99quU+o7paTJaNA==",
+      "integrity": "sha512-y7iiREaX78Y6wRz89uqNuJf78siiHGsDxHlesz8Eg9n6U3q+6h++bbYAqU98ex7Lw/Dbpnr+Ajb/zNTk7Y1T/Q==",
       "contains": [
         "mcp"
       ]
@@ -43,7 +43,7 @@
       "id": "brave",
       "name": "Brave",
       "description": "Brave Search for private, independent web results.",
-      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "repository": "https://github.com/Kucedr/plugins-registry.git",
       "path": "plugins/brave",
       "ref": "brave-v1.0.2",
       "author": {
@@ -53,7 +53,7 @@
       "tags": [
         "search"
       ],
-      "integrity": "sha512-9Wb687FhicjOQLyQvuJYyjSePUwHEEfVQWZP3ieDjVUDIabGwsnOb3/efuCJNj4xv4VLN6JMkgc3ScE2SO/aEw==",
+      "integrity": "sha512-W0MVQZ8txFlIsQG3cS05LDYuY2Q5c/Bw4EYrLwTWBLnKpojuA5ihjSbYYr4my4/iq1Zr/W+iVhDeBPeQv0xIYQ==",
       "contains": [
         "providers"
       ]
@@ -62,7 +62,7 @@
       "id": "cloudflare",
       "name": "Cloudflare",
       "description": "Cloudflare R2 object storage for files.",
-      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "repository": "https://github.com/Kucedr/plugins-registry.git",
       "path": "plugins/cloudflare",
       "ref": "cloudflare-v1.1.0",
       "author": {
@@ -72,7 +72,7 @@
       "tags": [
         "storage"
       ],
-      "integrity": "sha512-TIQdZU1f1xdAmP2QHPvUQQaKYbhkPut0s4UzC7v7yyV/2/RZBe2V01EKTVvneHID3Hn+8qYPF46QQNpjh21uJQ==",
+      "integrity": "sha512-0qHcES8gGzkVZ2ejZOWAT+W6ZBeq8b5jwoXdbiCeVJ1hCyBRlS4HmAXacpPpUI0LG6dTmp11SIkmH3fAl6pFDg==",
       "contains": [
         "providers"
       ]
@@ -81,7 +81,7 @@
       "id": "composio",
       "name": "Composio",
       "description": "Composio MCP server for Gmail, Google Calendar, LinkedIn, X and 1,000+ other apps, with one API key.",
-      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "repository": "https://github.com/Kucedr/plugins-registry.git",
       "path": "plugins/composio",
       "ref": "composio-v1.2.0",
       "author": {
@@ -91,7 +91,7 @@
       "tags": [
         "mcp"
       ],
-      "integrity": "sha512-ysiisaPqLP4XG1p304UO1RMPqei0Y8lIHLzwL9l6JvwLTfy6KoTiBOt86JWzJAYufOHZ6JIN/CaL6OgnyebMnQ==",
+      "integrity": "sha512-6uLgYXhV3R4H7DV5M2DMBPxqxRvQi82S43VdK5EG7qsDCajpzp9eXjFUuqQXG3Hevg2CGc24Hr8+xz0X+A3hiw==",
       "contains": [
         "mcp",
         "providers"
@@ -101,7 +101,7 @@
       "id": "deepgram",
       "name": "Deepgram",
       "description": "Fast speech-to-text transcription and text-to-speech.",
-      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "repository": "https://github.com/Kucedr/plugins-registry.git",
       "path": "plugins/deepgram",
       "ref": "deepgram-v1.1.2",
       "author": {
@@ -113,7 +113,7 @@
         "stt",
         "realtime"
       ],
-      "integrity": "sha512-WonBjTvFQ60FodoOqxuO9MoAsRmiSeYPF4tH+TawVTi9V9D50Sy5HENuSsizxURD/56T8KWsLACNoEVb/ti3Kg==",
+      "integrity": "sha512-g1KJNJNZ7iAJjYRpDy5qTuzQ7fFNOFPmYFlLx9+CZPpXVJhEOY9J1QTTJBoOOyPeh+4SxDASqmXW/UGOdbq9mQ==",
       "contains": [
         "providers"
       ]
@@ -122,7 +122,7 @@
       "id": "deepseek",
       "name": "DeepSeek",
       "description": "DeepSeek chat and reasoning models.",
-      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "repository": "https://github.com/Kucedr/plugins-registry.git",
       "path": "plugins/deepseek",
       "ref": "deepseek-v1.3.1",
       "author": {
@@ -132,7 +132,7 @@
       "tags": [
         "llm"
       ],
-      "integrity": "sha512-jEHXOx+xKyiC8LmIFP0VX28lGMmkUGR4OVc/xEvTeGoxX6jAVrwIoTmHMLbShPJH5INbiwCPFvXDC71K7cyDNw==",
+      "integrity": "sha512-Div1QtrKH8M0HD/14f6QRAsk6obuIWhkERQIvgew1UPhfBpqetjb9P8LrDeLCYm+99Dr6pNsWDnhowmmDazFCg==",
       "contains": [
         "providers"
       ]
@@ -141,7 +141,7 @@
       "id": "elevenlabs",
       "name": "ElevenLabs",
       "description": "Lifelike voices, transcription, music, and sound effects.",
-      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "repository": "https://github.com/Kucedr/plugins-registry.git",
       "path": "plugins/elevenlabs",
       "ref": "elevenlabs-v1.2.2",
       "author": {
@@ -153,7 +153,7 @@
         "tts",
         "stt"
       ],
-      "integrity": "sha512-VLFQfCJtX5i9LDuUZHmPG+PPrQshqCqBP7rHSgsrcLEVmPOyEU9f4h1REGXKWjUcNo6L+84F335NHMtWHaYpZQ==",
+      "integrity": "sha512-nen8RcDI/U+dXrTBwBAggsvRMxg2jXzfk0ixPFmVGk6IJ+s1M6bpU5/lhUn0CPp6lg6CWfyt4fZhFKvLY46h4g==",
       "contains": [
         "providers"
       ]
@@ -162,7 +162,7 @@
       "id": "freeai",
       "name": "FreeAI",
       "description": "Free coding models through one OpenAI-compatible API.",
-      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "repository": "https://github.com/Kucedr/plugins-registry.git",
       "path": "plugins/freeai",
       "ref": "freeai-v1.0.0",
       "author": {
@@ -172,7 +172,7 @@
       "tags": [
         "llm"
       ],
-      "integrity": "sha512-PRnEBT4iDtFiPxnMtulwH4N8Shbv73Upsm15zA4VmpRzOqs4UNfV7QbzRiwB5TYjk54Y4vCs8k0Jh6ARLcgXEQ==",
+      "integrity": "sha512-kFLemjaC7gxjtaLINBatJQ1vjJmEnNmN9ft2mXyrLhQp0e8dRdKVu1Lid6Q8E9TyhhqYTwCSuFQRHj7rR7VzgA==",
       "contains": [
         "providers"
       ]
@@ -181,7 +181,7 @@
       "id": "genesis",
       "name": "EU",
       "description": "JRC Genesis coding models through an OpenAI-compatible API, signed in with EU Login, plus European Commission and European Union themes.",
-      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "repository": "https://github.com/Kucedr/plugins-registry.git",
       "path": "plugins/genesis",
       "ref": "genesis-v1.0.4",
       "author": {
@@ -191,7 +191,7 @@
       "tags": [
         "llm"
       ],
-      "integrity": "sha512-wVFq2acO/IPjchEidgCGMPOdoYblXgqtnVm7BEZImwcodabh4MoBLQ1C8RzeQ+61raEmLyGT5Zm1KkjE32i/MQ==",
+      "integrity": "sha512-uleIV0jRRnRnKbhxUAnr61/Nrkukl8uxSeLpkUum/M2ijYAt16HFlynIkkbX9v9pXX3K17lEk/gwIUy/2r1Bxg==",
       "contains": [
         "providers",
         "themes"
@@ -201,7 +201,7 @@
       "id": "github",
       "name": "GitHub",
       "description": "GitHub MCP server for repositories, issues, and pull requests.",
-      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "repository": "https://github.com/Kucedr/plugins-registry.git",
       "path": "plugins/github",
       "ref": "github-v1.1.1",
       "author": {
@@ -211,7 +211,7 @@
       "tags": [
         "mcp"
       ],
-      "integrity": "sha512-gJSzeKlMYye9IyVmeJExNedrCG0zF3G6bhhG3FBzQZlWKFT5GedZkW95R1283bG3q//nAwszehl8BZweL02URw==",
+      "integrity": "sha512-BQVoEi8s2QMyjNWJ7buOtrylqyCpKjiTos9TrmZV5iQ6NuxqqXvNpmwnCMwj7C/oYMYJKmI9spw+bni88OA1Eg==",
       "contains": [
         "mcp",
         "providers"
@@ -221,7 +221,7 @@
       "id": "gitlab",
       "name": "GitLab",
       "description": "GitLab MCP server for projects, issues, and merge requests.",
-      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "repository": "https://github.com/Kucedr/plugins-registry.git",
       "path": "plugins/gitlab",
       "ref": "gitlab-v1.1.1",
       "author": {
@@ -231,7 +231,7 @@
       "tags": [
         "mcp"
       ],
-      "integrity": "sha512-zTTtZZ9wudQjn0BDQCDJOMJrbhFmOdJIEIwiejW9xlNWMs2pIBpbXyZSzcpYlR0+QQxTsg4Jo1E0Vs3ankg1ng==",
+      "integrity": "sha512-fY7pH8585Y91aNsjjY7w1b2zF/zcn9ftirIV38LS75naQiKIWZz23Ebto6F8k0b5y2mdAyu8ef3f+rlyeLVeEw==",
       "contains": [
         "mcp",
         "providers"
@@ -241,7 +241,7 @@
       "id": "google",
       "name": "Google",
       "description": "Gemini models for chat, images, video, speech, and embeddings, plus Gmail, Calendar, Drive, and Contacts.",
-      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "repository": "https://github.com/Kucedr/plugins-registry.git",
       "path": "plugins/google",
       "ref": "google-v1.3.1",
       "author": {
@@ -259,7 +259,7 @@
         "embedding",
         "mcp"
       ],
-      "integrity": "sha512-KhvGHGrg7XDP2O0vq+/ZjN9YEwra1OkJ1lgmCXnLBp+4LyWzCuZR8wn1uV+JARc1mZeW6vP/UpYaYE1ZT1FMkA==",
+      "integrity": "sha512-lKTUzswn9l9RzRdpLY5FxZ3OOODICQFOlG1wJb4xh49CXu0kOJQ0oBDXov/dyiqBhiOGEkscyev62ltKwd9tqg==",
       "contains": [
         "mcp",
         "providers"
@@ -269,7 +269,7 @@
       "id": "hackernews",
       "name": "Hacker News",
       "description": "Read and search Hacker News posts, comments, jobs and user activity through a local MCP server.",
-      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "repository": "https://github.com/Kucedr/plugins-registry.git",
       "path": "plugins/hackernews",
       "ref": "hackernews-v1.0.0",
       "author": {
@@ -279,7 +279,7 @@
       "tags": [
         "news"
       ],
-      "integrity": "sha512-9S/QlXuheTjfQlL8hqn7HeFYnu4AEi4pukkss6wDxC+DZRjXsb/sta1A5JP9luTD0eh9OyhklvfSZun3nQdCbg==",
+      "integrity": "sha512-vK+xW4IXgxJwGAyI3pB0ophfPmbuv8UD6SGC+Iu2WAYHmhLnqP48+Uix73bVhWB4kaXnkotKBgqAb+ZM4dp7VQ==",
       "contains": [
         "mcp"
       ]
@@ -288,7 +288,7 @@
       "id": "huggingface",
       "name": "Hugging Face",
       "description": "Open models from many inference providers through the Hugging Face router.",
-      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "repository": "https://github.com/Kucedr/plugins-registry.git",
       "path": "plugins/huggingface",
       "ref": "huggingface-v1.0.0",
       "author": {
@@ -298,7 +298,7 @@
       "tags": [
         "llm"
       ],
-      "integrity": "sha512-2ooX8LzuyOnu3um8v3YC5bPPjLjkTSe+D91ms16jezMzGOC4wfOrU5l8lPpQYBxe4FuJiuTpvj4y261gdTjWPA==",
+      "integrity": "sha512-FllWduJVg3kYtngtnF7PSZPVEBHsIjV2eMHE2juR8wOVDD4VNFoBsXGfkv/VYXawxhUZfJx53t1QtOe97fwWpw==",
       "contains": [
         "providers"
       ]
@@ -307,7 +307,7 @@
       "id": "inception",
       "name": "Inception",
       "description": "Mercury diffusion language models for text generation.",
-      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "repository": "https://github.com/Kucedr/plugins-registry.git",
       "path": "plugins/inception",
       "ref": "inception-v1.1.1",
       "author": {
@@ -317,7 +317,7 @@
       "tags": [
         "llm"
       ],
-      "integrity": "sha512-KITOIe4GtKY7TrGLah4cg6dlS4AmgC96+aTJ50ydrKwKJ6JZG0mAPDeOLBgxmTVWNEDeaPlj9rSkQChFLsgc3g==",
+      "integrity": "sha512-WFeKdetTZuCD2COCTrEVG+U2ez3NG3xaXpt7kbCHIc50mOMlZHO+onOa7YYUYPgRCDWAy+0wVp4R+fgkjPY1nQ==",
       "contains": [
         "providers"
       ]
@@ -326,7 +326,7 @@
       "id": "iteracompute",
       "name": "IteraCompute",
       "description": "Open and frontier models through one OpenAI-compatible API.",
-      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "repository": "https://github.com/Kucedr/plugins-registry.git",
       "path": "plugins/iteracompute",
       "ref": "iteracompute-v1.1.2",
       "author": {
@@ -336,7 +336,7 @@
       "tags": [
         "llm"
       ],
-      "integrity": "sha512-ThKmmdu7irZCCWFarajhgsI/a1Dm6W9Etx8tu8fC2sBsSK9XcZvT4TbDT4/nj8K1Tb0xPBX3a8cOQgifpgDq5Q==",
+      "integrity": "sha512-d9OUfSjYFQQkhN8PWfO5WyFsMJQmX88uYmGzYLHkw0DfZlLEBJVXg8+dqRcl+FlQs+ACFWvs0qArxJRSl5bmgA==",
       "contains": [
         "providers"
       ]
@@ -345,7 +345,7 @@
       "id": "kimi",
       "name": "Kimi",
       "description": "Kimi chat models with long context.",
-      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "repository": "https://github.com/Kucedr/plugins-registry.git",
       "path": "plugins/kimi",
       "ref": "kimi-v1.2.0",
       "author": {
@@ -355,7 +355,7 @@
       "tags": [
         "llm"
       ],
-      "integrity": "sha512-dDuLKYzedpm+p0b5LumS6sJHspqHQjlhNMs5D8nuC00YJWsZT1fgitiB+rBq0D5b5NUZ7E43IkcqCt5fP2EyVA==",
+      "integrity": "sha512-bWu2n/pUiGoronkuEIRgJCkIP5pDtnB/dl+0SnFHBjrqrFiP9Ha6F0ZagN3F7JBY053JpG4AX5ZsS+W8vVzOeg==",
       "contains": [
         "providers"
       ]
@@ -364,7 +364,7 @@
       "id": "microsoft",
       "name": "Microsoft",
       "description": "Microsoft 365 MCP servers for Outlook, Teams, OneDrive, SharePoint, Word, and Learn.",
-      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "repository": "https://github.com/Kucedr/plugins-registry.git",
       "path": "plugins/microsoft",
       "ref": "microsoft-v1.1.1",
       "author": {
@@ -374,7 +374,7 @@
       "tags": [
         "mcp"
       ],
-      "integrity": "sha512-5NwyinPq283ISP99WyenMb1bORsB9wW5WrwR5hsLLAcunmZ596iP0oYHeVi57XTUB0XbosAl2iWT8RQde6Ysxw==",
+      "integrity": "sha512-RLGU8lmFBNWNYAro2GAQBvS9ZJ5VwPpHg8PS9rngCJyvl1lJUzTKyRZUamK8sReroOZovk7Uocvz6ZQiYt60vA==",
       "contains": [
         "mcp",
         "providers"
@@ -384,7 +384,7 @@
       "id": "minimax",
       "name": "MiniMax",
       "description": "MiniMax chat, video, image, speech, and music models.",
-      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "repository": "https://github.com/Kucedr/plugins-registry.git",
       "path": "plugins/minimax",
       "ref": "minimax-v1.2.1",
       "author": {
@@ -399,7 +399,7 @@
         "tts",
         "stt"
       ],
-      "integrity": "sha512-peGlRmp8SvPbv4VPsHYcBhM6L9cZXnCxTFQaw+JYOP52Hf4ja38hZwzO4wnDqbH7OBvaG7/EhoykAATO5y9FmA==",
+      "integrity": "sha512-RjrGF46NZI9TzLfM57mAPcvTygBV9Z9KWLqrRp/Y4EPybcrPw4soZuT6sdjhtMTZyi3jQeF5BbznGK/QeSXGGg==",
       "contains": [
         "providers"
       ]
@@ -408,7 +408,7 @@
       "id": "mistral",
       "name": "Mistral AI",
       "description": "Mistral chat models, embeddings, and voice.",
-      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "repository": "https://github.com/Kucedr/plugins-registry.git",
       "path": "plugins/mistral",
       "ref": "mistral-v1.2.1",
       "author": {
@@ -421,7 +421,7 @@
         "stt",
         "embedding"
       ],
-      "integrity": "sha512-rreQVucPR9KnUnutIS7nbjkDO67BZBLwJABKdkWBf53NJ2ZJkRzQJOjwYlS9wZPz0bse5Y+PCOBOvuXj7Ag3RQ==",
+      "integrity": "sha512-EQN3nZamOLVkKBc8G5dail0lhxEpqpujCpSMA8kJVHqRX7CCO3pnHERevQqgDB9rZYQMiTpIB6BJ8UJPLfxFuw==",
       "contains": [
         "providers"
       ]
@@ -430,7 +430,7 @@
       "id": "notion",
       "name": "Notion",
       "description": "Notion MCP server for pages and databases.",
-      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "repository": "https://github.com/Kucedr/plugins-registry.git",
       "path": "plugins/notion",
       "ref": "notion-v1.1.1",
       "author": {
@@ -440,7 +440,7 @@
       "tags": [
         "mcp"
       ],
-      "integrity": "sha512-/baAKMR2ocPGZoiU4PvpBJVG6IRUnhyXYNEbl6YGK0kEeEj0bvS+QuKVgLX1B1tHjH2y6U3euL6j6aQkWojfYw==",
+      "integrity": "sha512-oF814DGzVCd3cxHcdTrv37HEIlzw5DClwKCtSWRUmDHRDqM6KQAwv81sla8axI0T0IFivMQkwzsgg5Fnxg6RJg==",
       "contains": [
         "mcp",
         "providers"
@@ -450,7 +450,7 @@
       "id": "ollama",
       "name": "Ollama",
       "description": "Run open models locally on your machine.",
-      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "repository": "https://github.com/Kucedr/plugins-registry.git",
       "path": "plugins/ollama",
       "ref": "ollama-v1.0.2",
       "author": {
@@ -460,7 +460,7 @@
       "tags": [
         "llm"
       ],
-      "integrity": "sha512-Ds8pOlaR/CUW2izp1rEpDwrtbhb9nIGCkRNQvoKuW538q2evmf+dQJk/3NPffwZDLqQRLvI6wsD5j4JAXLXSqQ==",
+      "integrity": "sha512-gEL09nWsrQnoLDin07z99vkTTNhVeBaaj+ny8iLSN2hzWHsY4ciqfyP/hQGzBzsfO2PnvTEDz2OgLoJp2bp96A==",
       "contains": [
         "providers"
       ]
@@ -469,7 +469,7 @@
       "id": "openai",
       "name": "OpenAI",
       "description": "GPT models for chat, images, speech, realtime voice, and embeddings, and the Codex coding agent.",
-      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "repository": "https://github.com/Kucedr/plugins-registry.git",
       "path": "plugins/openai",
       "ref": "openai-v1.4.1",
       "author": {
@@ -484,7 +484,7 @@
         "realtime",
         "embedding"
       ],
-      "integrity": "sha512-eiKhwtyYC1ikuMdf9bSsEDYBvQ7xRn1rinsQSv+HOPkQim+7pTlQ/GgKQVfR+6kQpcdSjP5pFHpBb7Sb+MRC2g==",
+      "integrity": "sha512-TVSWFSYwieCDMvECdpBw4DR3ylRFiRx4pv3Bp4hbiXil02Jd7qsD9Cc54tdERNsbMhkxOKZvbZ2MQOlaFUFZWg==",
       "contains": [
         "providers"
       ]
@@ -493,7 +493,7 @@
       "id": "openrouter",
       "name": "OpenRouter",
       "description": "Hundreds of models from every major provider through one API.",
-      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "repository": "https://github.com/Kucedr/plugins-registry.git",
       "path": "plugins/openrouter",
       "ref": "openrouter-v1.1.2",
       "author": {
@@ -503,7 +503,7 @@
       "tags": [
         "llm"
       ],
-      "integrity": "sha512-5AuB8qsvGnomsVKS7yPwHykYsE75AxRnYIVJ5ghIx8zORJse89nQfELRoOwfn06hPEKCu9N4NYNioYB9yp89MQ==",
+      "integrity": "sha512-W0Zl3YueFFFuZKOp3R9jg4ifvvi1ZACk5xshsqNkCz8RLNFbKulFiE14elvLhH8nCZB7iCVUzwxLec19mTUC1Q==",
       "contains": [
         "providers"
       ]
@@ -512,7 +512,7 @@
       "id": "pinecone",
       "name": "Pinecone",
       "description": "Pinecone vector database for knowledge search.",
-      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "repository": "https://github.com/Kucedr/plugins-registry.git",
       "path": "plugins/pinecone",
       "ref": "pinecone-v1.1.0",
       "author": {
@@ -522,7 +522,7 @@
       "tags": [
         "database"
       ],
-      "integrity": "sha512-QscZGUfROAqYTudfAA9+VcXSrPndgJuxbYEtJiRsr3agM0CMgaaycdZ/KrpZNSZScFxlU4Klu81nB1wvjInXBA==",
+      "integrity": "sha512-k59QJ0yagW3/PX1fNonDxT1EifylADqobU+HE3i12jaPZgr/gCuvssFXd3sCMcNdz4SximWhiGi+WS2FNDAFlw==",
       "contains": [
         "providers"
       ]
@@ -531,7 +531,7 @@
       "id": "producthunt",
       "name": "Product Hunt",
       "description": "Discover new products, launches, and makers through the Product Hunt MCP server.",
-      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "repository": "https://github.com/Kucedr/plugins-registry.git",
       "path": "plugins/producthunt",
       "ref": "producthunt-v1.0.1",
       "author": {
@@ -541,7 +541,7 @@
       "tags": [
         "mcp"
       ],
-      "integrity": "sha512-EZfS5ir5ohjsAEcJJuPiuUwZ1h/9pWmRgA/gNqGUIKJv9AR22+lS1mLZyW4ORzHkLEvwBu1JHTsI/Xwqil0ooQ==",
+      "integrity": "sha512-Fq+r54QiACN8ykyDbiApmwN7VGA1ad0aeTGeci3e18NjfCJrEYf/sDQX7mkGeim31F6XfdR6GxU1Wfhk6G9iDA==",
       "contains": [
         "mcp",
         "providers"
@@ -551,7 +551,7 @@
       "id": "tavily",
       "name": "Tavily",
       "description": "Tavily web search built for AI agents.",
-      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "repository": "https://github.com/Kucedr/plugins-registry.git",
       "path": "plugins/tavily",
       "ref": "tavily-v1.0.2",
       "author": {
@@ -561,7 +561,7 @@
       "tags": [
         "search"
       ],
-      "integrity": "sha512-k8/wgOnCesYGqXaVqBuNb48+AAfqYElC54whKpY+p2I5cQwQdSJ2lybmOFkP2SCaQzOIlhe/2wO9Fq1tBpug4A==",
+      "integrity": "sha512-rh5Iyg3sksSjXOx6r09V2PQMAlZNJqxeMIRYDfq9jZnwRUzNTpbkNsNlTHTJJLp7jeYIO8gdbvjRC0VmqItM/A==",
       "contains": [
         "mcp",
         "providers"
@@ -571,7 +571,7 @@
       "id": "venice",
       "name": "Venice",
       "description": "Private, uncensored open models through the Venice API.",
-      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "repository": "https://github.com/Kucedr/plugins-registry.git",
       "path": "plugins/venice",
       "ref": "venice-v1.0.0",
       "author": {
@@ -581,7 +581,7 @@
       "tags": [
         "llm"
       ],
-      "integrity": "sha512-dT7B5VYb3z1XhmexNN8zsmvuaB/jvqLfrauvoZuyUg9UiPivZ9tQhPAwrpqvZ6TUUVuzCQpYCNYABC4fSN4FIQ==",
+      "integrity": "sha512-50ATcfZk57Rd5W2Ryg0xg1Gp82DGBWQqSm/pbYOgQrde4cUknugx8+0ze1+VMDUqDCoRB/nZIwcHWLYSQezWaw==",
       "contains": [
         "providers"
       ]
@@ -590,7 +590,7 @@
       "id": "xai",
       "name": "xAI",
       "description": "Grok models for chat, images, video, and voice.",
-      "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+      "repository": "https://github.com/Kucedr/plugins-registry.git",
       "path": "plugins/xai",
       "ref": "xai-v1.3.1",
       "author": {
@@ -605,7 +605,7 @@
         "stt",
         "realtime"
       ],
-      "integrity": "sha512-SrFyw0z17y7LnVsdt2xmKY/01IMQCrP/+mWNBV05ANsw9ldqUZgG/rmBDh8TblnQwQdFMKv2fd9r3oPZ8fd75A==",
+      "integrity": "sha512-8ApK7cgJdl9VCdgWjBQfUkhHlOD2nF7HOuwcIzNDGyDgO7XLW/pSFOAkqi6DkK2zQBDXlQ547g+8UnC/sxINzQ==",
       "contains": [
         "providers"
       ]

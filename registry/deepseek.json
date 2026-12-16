@@ -2,7 +2,7 @@
   "$schema": "../plugin.schema.json",
   "name": "DeepSeek",
   "description": "DeepSeek chat and reasoning models.",
-  "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+  "repository": "https://github.com/Kucedr/plugins-registry.git",
   "path": "plugins/deepseek",
   "ref": "deepseek-v1.3.1",
   "author": {

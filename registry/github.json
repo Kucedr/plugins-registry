@@ -2,7 +2,7 @@
   "$schema": "../plugin.schema.json",
   "name": "GitHub",
   "description": "GitHub MCP server for repositories, issues, and pull requests.",
-  "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+  "repository": "https://github.com/Kucedr/plugins-registry.git",
   "path": "plugins/github",
   "ref": "github-v1.1.1",
   "author": {

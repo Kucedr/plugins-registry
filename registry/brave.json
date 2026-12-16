@@ -2,7 +2,7 @@
   "$schema": "../plugin.schema.json",
   "name": "Brave",
   "description": "Brave Search for private, independent web results.",
-  "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+  "repository": "https://github.com/Kucedr/plugins-registry.git",
   "path": "plugins/brave",
   "ref": "brave-v1.0.2",
   "author": {

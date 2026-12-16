@@ -2,7 +2,7 @@
   "$schema": "../plugin.schema.json",
   "name": "IteraCompute",
   "description": "Open and frontier models through one OpenAI-compatible API.",
-  "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+  "repository": "https://github.com/Kucedr/plugins-registry.git",
   "path": "plugins/iteracompute",
   "ref": "iteracompute-v1.1.2",
   "author": {

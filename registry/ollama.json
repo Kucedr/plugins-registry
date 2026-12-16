@@ -2,7 +2,7 @@
   "$schema": "../plugin.schema.json",
   "name": "Ollama",
   "description": "Run open models locally on your machine.",
-  "repository": "https://github.com/Kucedr/kucedr-plugins.git",
+  "repository": "https://github.com/Kucedr/plugins-registry.git",
   "path": "plugins/ollama",
   "ref": "ollama-v1.0.2",
   "author": {
