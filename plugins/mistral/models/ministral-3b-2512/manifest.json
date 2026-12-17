@@ -11,6 +11,10 @@
 			"input": 0.1,
 			"output": 0.1
 		},
+		"protocol": "chat-completions",
+		"unsupportedOptions": [
+			"stream_options"
+		],
 		"promptAttachments": [
 			{
 				"kind": "image",

@@ -11,6 +11,10 @@
 			"input": 0.4,
 			"output": 2
 		},
+		"protocol": "chat-completions",
+		"unsupportedOptions": [
+			"stream_options"
+		],
 		"promptAttachments": [],
 		"documentationUrl": "https://docs.mistral.ai/api/",
 		"documentationStatus": "verified",

@@ -18,6 +18,7 @@
 				"output": 2.4
 			}
 		},
+		"protocol": "chat-completions",
 		"promptAttachments": [
 			{
 				"kind": "image",

@@ -13,6 +13,7 @@
 			"cacheWrite": 0.375,
 			"output": 1.2
 		},
+		"protocol": "chat-completions",
 		"promptAttachments": [],
 		"documentationUrl": "https://platform.minimax.io/docs/api-reference/text-openai-api",
 		"documentationStatus": "verified",

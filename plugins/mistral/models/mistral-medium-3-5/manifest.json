@@ -12,6 +12,10 @@
 			"cachedInput": 0.15,
 			"output": 7.5
 		},
+		"protocol": "chat-completions",
+		"unsupportedOptions": [
+			"stream_options"
+		],
 		"promptAttachments": [
 			{
 				"kind": "image",
