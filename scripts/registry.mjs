@@ -42,7 +42,7 @@ const GITHUB = /^https:\/\/github\.com\/([\w.-]+)\/([\w.-]+?)(?:\.git)?\/?$/;
 // The kinds of contribution an archive holds, in the app's order (PLUGIN_KINDS in the app). A kind
 // counts when its folder has an entry; providers come from models, services, remote MCP servers or
 // provider fields in the manifest (pluginProvider in the app).
-const KINDS = ['apps', 'mcp', 'providers', 'skills', 'scripts', 'modes', 'themes'];
+const KINDS = ['apps', 'mcp', 'providers', 'skills', 'scripts', 'modes', 'themes', 'channels'];
 const STANDARD = new Set(['$schema', 'schemaVersion', 'id', 'title', 'version', 'description', 'categories', 'author', 'website', 'minAppVersion', 'icon', 'iconDark', 'iconFullBleed', 'order', 'settings']);
 
 export function contains(paths, manifest) {
@@ -51,7 +51,7 @@ export function contains(paths, manifest) {
   const files = paths.filter((p) => p.startsWith(root)).map((p) => p.slice(root.length));
   const has = (kind) => files.some((p) => {
     const [folder, child, ...rest] = p.split('/');
-    return folder === kind && child && !child.startsWith('.') && child !== 'README.md' && (rest.length > 0 || (kind === 'mcp' && child === 'servers.json'));
+    return folder === kind && child && !child.startsWith('.') && child !== 'README.md' && (rest.length > 0 || (kind === 'mcp' && child === 'servers.json') || (kind === 'channels' && child === 'manifest.json'));
   });
   const provider = Object.keys(manifest).some((key) => !STANDARD.has(key)) ||
     files.some((p) => /^(?:models|services|mcp)\/[^./][^/]*\/manifest\.json$/.test(p));

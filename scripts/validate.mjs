@@ -206,6 +206,44 @@ function checkScript(dir, scriptId, errors) {
     }
 }
 
+// channels/manifest.json: the one chat app a plugin connects to the agent. Mirrors src/main/channels/read.ts in the app.
+const Channel = z
+    .object({
+        title: text,
+        description: text.pipe(z.string().max(1024)),
+        version: z.string().regex(SEMVER, 'must be semver'),
+        entry: relPath,
+        hosts: z.array(text).min(1),
+        carries: z.array(z.enum(['text'])).min(1),
+        limits: z.object({ text: z.number().int().min(100).max(100000) }).strict(),
+        setup: z.string().url().startsWith('https://').optional(),
+        settings: z
+            .object({
+                inputSchema: z.object({
+                    type: z.literal('object'),
+                    properties: z.record(z.string(), z.object({ type: z.literal('string'), title: text }).passthrough()),
+                    required: z.array(z.string()).optional(),
+                }),
+            })
+            .strict()
+            .optional(),
+    })
+    .strict();
+
+function checkChannel(dir, errors) {
+    const file = join(dir, 'manifest.json');
+    if (!existsSync(file)) return errors.push('channels/manifest.json is missing');
+    let t;
+    try {
+        t = readJson(file);
+    } catch {
+        return errors.push('channels/manifest.json is not valid JSON');
+    }
+    const r = Channel.safeParse(t);
+    if (!r.success) return errors.push(...zodErrors('channels/manifest.json: ', r.error));
+    if (!existsSync(join(dir, t.entry))) errors.push(`channels/${t.entry} (entry) does not exist`);
+}
+
 function checkPlugin(id) {
     const dir = join(ROOT, id);
     const errors = [];
@@ -284,10 +322,12 @@ function checkPlugin(id) {
     for (const a of apps) checkApp(join(dir, 'apps', a), a, errors);
     for (const s of skills) checkSkill(join(dir, 'skills', s), s, errors);
     for (const s of scripts) checkScript(join(dir, 'scripts', s), s, errors);
+    const channel = existsSync(join(dir, 'channels'));
+    if (channel) checkChannel(join(dir, 'channels'), errors);
 
     const isProvider = hasModels || PROVIDER_KEYS.some((k) => k in m);
-    if (!apps.length && !mcpDirs.length && !skills.length && !scripts.length && !isProvider) {
-        errors.push('must contain at least one app, MCP server, skill, script, or provider field');
+    if (!apps.length && !mcpDirs.length && !skills.length && !scripts.length && !channel && !isProvider) {
+        errors.push('must contain at least one app, MCP server, skill, script, channel, or provider field');
     }
     return errors;
 }

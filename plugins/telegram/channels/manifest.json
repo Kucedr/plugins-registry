@@ -1,0 +1,24 @@
+{
+	"title": "Telegram",
+	"description": "Passes text messages between a Telegram bot you create and your Kucedr agent. Messages travel through Telegram's servers, which can read them.",
+	"version": "1.0.0",
+	"entry": "index.mjs",
+	"hosts": ["api.telegram.org"],
+	"carries": ["text"],
+	"limits": { "text": 4096 },
+	"setup": "https://core.telegram.org/bots/features#botfather",
+	"settings": {
+		"inputSchema": {
+			"type": "object",
+			"properties": {
+				"token": {
+					"type": "string",
+					"title": "Bot token",
+					"description": "In Telegram, write to @BotFather, send /newbot, and paste the token it gives you.",
+					"format": "password"
+				}
+			},
+			"required": ["token"]
+		}
+	}
+}

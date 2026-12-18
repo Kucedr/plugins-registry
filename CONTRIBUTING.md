@@ -18,6 +18,7 @@ and register it with a `registry/<your-plugin-id>.json` entry (see [README](READ
      models/<model-id>/          provider only: manifest.json for one model it offers (id, name, type, ...)
      skills/<skill-id>/          SKILL.md
      scripts/<script-id>/        manifest.json + package.json (build to dist/), a Node script that prints HTML
+     channels/                   manifest.json + its script: one chat app that reaches the agent (see plugins/telegram)
    ```
 
    The folder name must equal `id` in `manifest.json`. See `scripts/fixtures/hello-skill/` for a minimal example.

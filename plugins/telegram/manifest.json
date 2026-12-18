@@ -1,0 +1,14 @@
+{
+	"schemaVersion": 5,
+	"id": "telegram",
+	"title": "Telegram",
+	"version": "1.0.0",
+	"description": "Talk to your Kucedr agent from Telegram, through a Telegram bot of your own.",
+	"categories": [
+		"CHANNELS"
+	],
+	"author": "Harald Bregu",
+	"website": "https://core.telegram.org/bots",
+	"minAppVersion": "1.2.3",
+	"icon": "icon.svg"
+}

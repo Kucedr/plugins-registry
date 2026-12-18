@@ -19,4 +19,5 @@ jobs:
             - run: npm test
             - run: node scripts/validate.mjs --base origin/main
             - run: node scripts/registry.test.mjs
+            - run: node scripts/telegram.test.mjs
             - run: node scripts/registry.mjs
