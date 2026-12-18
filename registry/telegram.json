@@ -1,0 +1,15 @@
+{
+  "$schema": "../plugin.schema.json",
+  "name": "Telegram",
+  "description": "Talk to your Kucedr agent from Telegram, through a Telegram bot of your own.",
+  "repository": "https://github.com/Kucedr/plugins-registry.git",
+  "path": "plugins/telegram",
+  "ref": "telegram-v1.0.0",
+  "author": {
+    "name": "Harald Bregu"
+  },
+  "homepage": "https://core.telegram.org/bots",
+  "tags": [
+    "channels"
+  ]
+}

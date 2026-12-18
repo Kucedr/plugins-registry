@@ -568,6 +568,25 @@
       ]
     },
     {
+      "id": "telegram",
+      "name": "Telegram",
+      "description": "Talk to your Kucedr agent from Telegram, through a Telegram bot of your own.",
+      "repository": "https://github.com/Kucedr/plugins-registry.git",
+      "path": "plugins/telegram",
+      "ref": "telegram-v1.0.0",
+      "author": {
+        "name": "Harald Bregu"
+      },
+      "homepage": "https://core.telegram.org/bots",
+      "tags": [
+        "channels"
+      ],
+      "integrity": "sha512-wUG7pW4BHRI130Tv14Co3+BxCm3RAtP53JTzm/SrSsPxkh1Vbdb8/Up7ajb/rYWQU4Qoobw08WC7H6RG5bIasQ==",
+      "contains": [
+        "channels"
+      ]
+    },
+    {
       "id": "venice",
       "name": "Venice",
       "description": "Private, uncensored open models through the Venice API.",
