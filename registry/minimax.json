@@ -4,7 +4,7 @@
   "description": "MiniMax chat, video, image, speech, and music models.",
   "repository": "https://github.com/Kucedr/plugins-registry.git",
   "path": "plugins/minimax",
-  "ref": "minimax-v1.2.2",
+  "ref": "minimax-v1.2.3",
   "author": {
     "name": "Harald Bregu"
   },

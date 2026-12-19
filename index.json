@@ -7,7 +7,7 @@
       "description": "Claude chat models for writing, coding, and analysis, and the Claude Agent for coding.",
       "repository": "https://github.com/Kucedr/plugins-registry.git",
       "path": "plugins/anthropic",
-      "ref": "anthropic-v1.3.0",
+      "ref": "anthropic-v1.3.1",
       "author": {
         "name": "Harald Bregu"
       },
@@ -15,7 +15,7 @@
       "tags": [
         "llm"
       ],
-      "integrity": "sha512-IqO8QzJ6H+82NTXsejdu4g+69QHNcpS/F1urZXwnRE3boGBk77mQaDbekC40fBaOPizUyZe6HBwF4avjFvG5gQ==",
+      "integrity": "sha512-56EDMuVRr9E8QgGDv+L4JL+mBcA4xpZJX0LeIvJ7DpFXU4JYm8V0uk8UOXrfQRJshC0+YGapDDWIePbzbuKCMA==",
       "contains": [
         "providers"
       ]
@@ -124,7 +124,7 @@
       "description": "DeepSeek chat and reasoning models.",
       "repository": "https://github.com/Kucedr/plugins-registry.git",
       "path": "plugins/deepseek",
-      "ref": "deepseek-v1.3.1",
+      "ref": "deepseek-v1.3.2",
       "author": {
         "name": "Harald Bregu"
       },
@@ -132,7 +132,7 @@
       "tags": [
         "llm"
       ],
-      "integrity": "sha512-Div1QtrKH8M0HD/14f6QRAsk6obuIWhkERQIvgew1UPhfBpqetjb9P8LrDeLCYm+99Dr6pNsWDnhowmmDazFCg==",
+      "integrity": "sha512-WeMmnIp0wwV9G00yI8lH5db0PvgPfIOPtwOOupvU1Zbp/moOCqDTYuhIrucKO2CH+wZa3rIDQmai9WMgHywXBg==",
       "contains": [
         "providers"
       ]
@@ -243,7 +243,7 @@
       "description": "Gemini models for chat, images, video, speech, and embeddings, plus Gmail, Calendar, Drive, and Contacts.",
       "repository": "https://github.com/Kucedr/plugins-registry.git",
       "path": "plugins/google",
-      "ref": "google-v1.3.2",
+      "ref": "google-v1.3.3",
       "author": {
         "name": "Harald Bregu"
       },
@@ -259,7 +259,7 @@
         "embedding",
         "mcp"
       ],
-      "integrity": "sha512-ooeEk6yGDiV7lPzCwDArLvmFhlqjrDMNf0nVmpDAtbTBbslPeGko9VpKMtoeSYmcdSWm4EW/obLaGqfWlmmBcw==",
+      "integrity": "sha512-ZfaKZSigoBossAGx/p3B4Oab42IZmS3P3mDFMaR3XvOKhFGfo1mvqmAbiQCxPi0LRCnpTV2j6pPUDGSkpQ8ekg==",
       "contains": [
         "mcp",
         "providers"
@@ -386,7 +386,7 @@
       "description": "MiniMax chat, video, image, speech, and music models.",
       "repository": "https://github.com/Kucedr/plugins-registry.git",
       "path": "plugins/minimax",
-      "ref": "minimax-v1.2.2",
+      "ref": "minimax-v1.2.3",
       "author": {
         "name": "Harald Bregu"
       },
@@ -399,7 +399,7 @@
         "tts",
         "stt"
       ],
-      "integrity": "sha512-nII0ajeRSeXDzRyfN+NeuPeoTZnWTOh12WRDeG1YSNpClGrsdaHSk6ddEQo5HrmS9IPfJR5FKA46lw2R+Mb3XQ==",
+      "integrity": "sha512-fqKVtJlQTrrPLVdEU/dEzaC7HKFecGR78usiV1J8yK+RAtrof8N/eY4WEOsrTCfQDhebE2EWe9GIe4QWGJ393A==",
       "contains": [
         "providers"
       ]
@@ -410,7 +410,7 @@
       "description": "Mistral chat models, embeddings, and voice.",
       "repository": "https://github.com/Kucedr/plugins-registry.git",
       "path": "plugins/mistral",
-      "ref": "mistral-v1.5.0",
+      "ref": "mistral-v1.5.1",
       "author": {
         "name": "Harald Bregu"
       },
@@ -421,7 +421,7 @@
         "stt",
         "embedding"
       ],
-      "integrity": "sha512-9cMtkjLIespkRT1JB1uDq3ZbyWw4NtJnE5QsSq3YOuf29bp1svWzuWquJreIo5f/5vFijsCkz29KeHcX0VwSgQ==",
+      "integrity": "sha512-uvJBEe1wD3My4lG9mTce6yZGkTd+Cil6W3neqKcxC4ilKIIOT/iWy8YMofuO+xf0SMAVRIZOuw5uGwQMZjpnkw==",
       "contains": [
         "providers"
       ]
@@ -471,7 +471,7 @@
       "description": "GPT models for chat, images, speech, realtime voice, and embeddings, and the Codex coding agent.",
       "repository": "https://github.com/Kucedr/plugins-registry.git",
       "path": "plugins/openai",
-      "ref": "openai-v1.4.1",
+      "ref": "openai-v1.4.2",
       "author": {
         "name": "Harald Bregu"
       },
@@ -484,7 +484,7 @@
         "realtime",
         "embedding"
       ],
-      "integrity": "sha512-TVSWFSYwieCDMvECdpBw4DR3ylRFiRx4pv3Bp4hbiXil02Jd7qsD9Cc54tdERNsbMhkxOKZvbZ2MQOlaFUFZWg==",
+      "integrity": "sha512-oMoZVoQs6NMU8S4urSg0hkpLbBaAU9zmekiwROfyI8bl4zcW253qCMhYkmQgEjaDcYfftWijX2Wb3W9yz2aCqw==",
       "contains": [
         "providers"
       ]
@@ -611,7 +611,7 @@
       "description": "Grok models for chat, images, video, and voice.",
       "repository": "https://github.com/Kucedr/plugins-registry.git",
       "path": "plugins/xai",
-      "ref": "xai-v1.3.1",
+      "ref": "xai-v1.3.2",
       "author": {
         "name": "Harald Bregu"
       },
@@ -624,7 +624,7 @@
         "stt",
         "realtime"
       ],
-      "integrity": "sha512-8ApK7cgJdl9VCdgWjBQfUkhHlOD2nF7HOuwcIzNDGyDgO7XLW/pSFOAkqi6DkK2zQBDXlQ547g+8UnC/sxINzQ==",
+      "integrity": "sha512-BsPAQ+AV56mh1mPMusk0IZ2R3i6BiLHBz4KxNRzmT3glKVPXGUcWNotSNFOXP1yZTNGbaI4pz3JG+X04f1Kj+Q==",
       "contains": [
         "providers"
       ]
