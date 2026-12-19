@@ -41,7 +41,6 @@
 			"reasoning_effort": {
 				"type": "string",
 				"enum": [
-					"minimal",
 					"low",
 					"medium",
 					"high"

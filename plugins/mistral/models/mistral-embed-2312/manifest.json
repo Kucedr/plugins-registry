@@ -10,6 +10,7 @@
 			"url": "https://docs.mistral.ai/models/mistral-embed-23-12",
 			"input": 0.1
 		},
+		"protocol": "embeddings",
 		"documentationUrl": "https://docs.mistral.ai/models/mistral-embed-23-12",
 		"documentationStatus": "verified",
 		"inputs": {},

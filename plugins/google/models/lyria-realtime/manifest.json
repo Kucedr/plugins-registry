@@ -3,7 +3,7 @@
 	"name": "Lyria Realtime",
 	"type": "text-to-audio-model",
 	"authentication": "api-key",
-	"url": "https://generativelanguage.googleapis.com/v1beta/openai",
+	"url": "https://generativelanguage.googleapis.com/v1beta",
 	"metadata": {
 		"documentationUrl": "https://ai.google.dev/gemini-api/docs",
 		"documentationStatus": "verified",

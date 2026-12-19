@@ -5,6 +5,7 @@
 	"authentication": "api-key",
 	"url": "https://generativelanguage.googleapis.com/v1beta",
 	"metadata": {
+		"protocol": "generate-content",
 		"pricing": {
 			"date": "2026-12-10",
 			"url": "https://aistudio.google.com/docs/pricing#gemini-3.1-flash-lite-image",
@@ -20,7 +21,10 @@
 				"type": "string"
 			},
 			"imageSize": {
-				"type": "string"
+				"type": "string",
+				"enum": [
+					"1K"
+				]
 			}
 		}
 	},

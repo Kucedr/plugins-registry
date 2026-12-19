@@ -14,6 +14,7 @@
 			"url": "https://docs.mistral.ai/models/voxtral-mini-transcribe-26-02",
 			"minute": 0.003
 		},
+		"protocol": "transcriptions-form",
 		"documentationUrl": "https://docs.mistral.ai/api/",
 		"documentationStatus": "verified",
 		"inputs": {

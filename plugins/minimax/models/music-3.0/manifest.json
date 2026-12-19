@@ -10,6 +10,7 @@
 			"url": "https://platform.minimax.io/docs/pricing/overview#guides/faq",
 			"request": 0.15
 		},
+		"protocol": "music-generation",
 		"documentationUrl": "https://platform.minimax.io/docs/api-reference/music-generation",
 		"documentationStatus": "verified",
 		"inputs": {
@@ -26,10 +27,42 @@
 			},
 			"output_format": {
 				"type": "string",
-				"default": "hex"
+				"default": "hex",
+				"enum": [
+					"hex",
+					"url"
+				]
 			},
 			"audio_setting": {
-				"type": "object"
+				"type": "object",
+				"properties": {
+					"sample_rate": {
+						"type": "integer",
+						"enum": [
+							16000,
+							24000,
+							32000,
+							44100
+						]
+					},
+					"bitrate": {
+						"type": "integer",
+						"enum": [
+							32000,
+							64000,
+							128000,
+							256000
+						]
+					},
+					"format": {
+						"type": "string",
+						"enum": [
+							"mp3",
+							"wav",
+							"pcm"
+						]
+					}
+				}
 			}
 		},
 		"availability": "Existing paying users only; unavailable to new users since 2026-08-20."

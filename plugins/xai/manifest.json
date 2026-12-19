@@ -2,7 +2,7 @@
 	"schemaVersion": 5,
 	"id": "xai",
 	"title": "xAI",
-	"version": "1.3.1",
+	"version": "1.3.2",
 	"description": "Grok models for chat, images, video, and voice.",
 	"categories": [
 		"LLM",

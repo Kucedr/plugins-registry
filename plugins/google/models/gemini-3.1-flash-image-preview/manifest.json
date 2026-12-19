@@ -3,8 +3,9 @@
 	"name": "Gemini 3.1 Flash Image Preview",
 	"type": "text-to-image-model",
 	"authentication": "api-key",
-	"url": "https://generativelanguage.googleapis.com/v1beta/openai",
+	"url": "https://generativelanguage.googleapis.com/v1beta",
 	"metadata": {
+		"protocol": "generate-content",
 		"pricing": {
 			"date": "2026-05-01",
 			"url": "http://web.archive.org/web/20260501160638/https://ai.google.dev/gemini-api/docs/pricing",

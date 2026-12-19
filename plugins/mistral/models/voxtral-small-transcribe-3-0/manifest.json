@@ -14,6 +14,7 @@
 			"url": "https://docs.mistral.ai/inference/pricing",
 			"minute": 0.004
 		},
+		"protocol": "transcriptions-form",
 		"documentationUrl": "https://docs.mistral.ai/models/voxtral-small-transcribe-3-0",
 		"documentationStatus": "verified",
 		"inputs": {
@@ -21,7 +22,13 @@
 				"type": "string"
 			},
 			"timestamp_granularities": {
-				"type": "array"
+				"type": "array",
+				"items": {
+					"type": "string",
+					"enum": [
+						"segment"
+					]
+				}
 			},
 			"diarize": {
 				"type": "boolean"

@@ -55,21 +55,6 @@
 			"max_completion_tokens": {
 				"type": "integer"
 			},
-			"temperature": {
-				"type": "number",
-				"minimum": 0,
-				"maximum": 2,
-				"default": 1
-			},
-			"top_p": {
-				"type": "number",
-				"minimum": 0,
-				"maximum": 1,
-				"default": 0.95
-			},
-			"reasoning_split": {
-				"type": "boolean"
-			},
 			"service_tier": {
 				"type": "string",
 				"enum": [

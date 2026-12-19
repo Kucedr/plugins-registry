@@ -6,6 +6,11 @@
 	"authentication": "api-key",
 	"url": "https://generativelanguage.googleapis.com/v1beta",
 	"metadata": {
+		"protocol": "batch-embed-contents",
+		"inputTemplates": {
+			"query": "task: search result | query: {text}",
+			"document": "title: none | text: {text}"
+		},
 		"pricing": {
 			"date": "2026-12-10",
 			"url": "https://aistudio.google.com/docs/pricing#gemini-embedding-2",

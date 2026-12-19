@@ -7,6 +7,11 @@
 	"location": "remote",
 	"sampleRate": 24000,
 	"metadata": {
+		"protocol": "bidi",
+		"socketUrl": "wss://generativelanguage.googleapis.com/ws/google.ai.generativelanguage.v1beta.GenerativeService.BidiGenerateContent",
+		"requestDefaults": {
+			"thinking_level": "low"
+		},
 		"pricing": {
 			"date": "2026-12-10",
 			"url": "https://aistudio.google.com/docs/pricing#gemini-3.8-live",

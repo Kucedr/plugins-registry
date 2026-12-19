@@ -80,8 +80,7 @@
 					"type": {
 						"type": "string",
 						"enum": [
-							"adaptive",
-							"disabled"
+							"adaptive"
 						]
 					}
 				}

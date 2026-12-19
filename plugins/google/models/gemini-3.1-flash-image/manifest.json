@@ -2,9 +2,11 @@
 	"id": "gemini-3.1-flash-image",
 	"name": "Nano Banana 2",
 	"type": "text-to-image-model",
+	"default": true,
 	"authentication": "api-key",
 	"url": "https://generativelanguage.googleapis.com/v1beta",
 	"metadata": {
+		"protocol": "generate-content",
 		"pricing": {
 			"date": "2026-12-10",
 			"url": "https://aistudio.google.com/docs/pricing#gemini-3.1-flash-image",
@@ -17,10 +19,32 @@
 		"documentationStatus": "verified",
 		"inputs": {
 			"aspectRatio": {
-				"type": "string"
+				"type": "string",
+				"enum": [
+					"1:1",
+					"1:4",
+					"1:8",
+					"2:3",
+					"3:2",
+					"3:4",
+					"4:1",
+					"4:3",
+					"4:5",
+					"5:4",
+					"8:1",
+					"9:16",
+					"16:9",
+					"21:9"
+				]
 			},
 			"imageSize": {
-				"type": "string"
+				"type": "string",
+				"enum": [
+					"512",
+					"1K",
+					"2K",
+					"4K"
+				]
 			}
 		}
 	},

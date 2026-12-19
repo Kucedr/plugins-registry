@@ -3,13 +3,15 @@
 	"name": "MiniMax H3 Max",
 	"type": "text-to-video-model",
 	"authentication": "api-key",
-	"url": "https://api.minimax.io/v1",
+	"url": "https://api.minimax.io/v2",
+	"baseUrl": "https://api.minimax.io/v1",
 	"metadata": {
 		"pricing": {
 			"date": "2026-12-10",
 			"url": "https://platform.minimax.io/docs/pricing/overview#models/video",
 			"second": 0.08
 		},
+		"protocol": "video-generation-content",
 		"documentationUrl": "https://platform.minimax.io/docs/api-reference/video-generation-v2-create",
 		"documentationStatus": "verified",
 		"inputs": {

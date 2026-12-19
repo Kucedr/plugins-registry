@@ -2,7 +2,7 @@
 	"schemaVersion": 5,
 	"id": "minimax",
 	"title": "MiniMax",
-	"version": "1.2.2",
+	"version": "1.2.3",
 	"description": "MiniMax chat, video, image, speech, and music models.",
 	"categories": [
 		"LLM",

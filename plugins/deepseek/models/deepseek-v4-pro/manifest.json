@@ -62,15 +62,6 @@
 				"type": "number",
 				"maximum": 1
 			},
-			"top_k": {
-				"type": "integer"
-			},
-			"frequency_penalty": {
-				"type": "number"
-			},
-			"presence_penalty": {
-				"type": "number"
-			},
 			"stop": {
 				"type": "array"
 			},
@@ -80,20 +71,13 @@
 			"tools": {
 				"type": "array"
 			},
-			"tool_choice": {
-				"type": "object"
-			},
-			"stream": {
-				"type": "boolean"
-			},
-			"stream_options": {
-				"type": "object"
-			},
 			"logprobs": {
 				"type": "boolean"
 			},
 			"top_logprobs": {
-				"type": "integer"
+				"type": "integer",
+				"minimum": 0,
+				"maximum": 20
 			},
 			"user_id": {
 				"type": "string"

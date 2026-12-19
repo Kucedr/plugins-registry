@@ -10,23 +10,38 @@
 			"url": "https://platform.minimax.io/docs/pricing/overview#models/video",
 			"request": 0.28
 		},
+		"protocol": "video-generation",
 		"documentationUrl": "https://platform.minimax.io/docs/guides/models-intro",
 		"documentationStatus": "verified",
 		"inputs": {
 			"duration": {
 				"type": "integer",
 				"default": 6,
-				"enum": [
-					6,
-					10
+				"oneOf": [
+					{
+						"const": 6
+					},
+					{
+						"const": 10,
+						"conflicts": [
+							"resolution"
+						]
+					}
 				]
 			},
 			"resolution": {
 				"type": "string",
 				"default": "768P",
-				"enum": [
-					"768P",
-					"1080P"
+				"oneOf": [
+					{
+						"const": "768P"
+					},
+					{
+						"const": "1080P",
+						"conflicts": [
+							"duration"
+						]
+					}
 				]
 			},
 			"prompt_optimizer": {
@@ -38,9 +53,6 @@
 				"default": false
 			},
 			"first_frame_image": {
-				"type": "string"
-			},
-			"last_frame_image": {
 				"type": "string"
 			},
 			"callback_url": {

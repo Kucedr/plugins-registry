@@ -10,6 +10,7 @@
 			"url": "https://docs.mistral.ai/models/codestral-embed-25-05",
 			"input": 0.15
 		},
+		"protocol": "embeddings",
 		"documentationUrl": "https://docs.mistral.ai/models/codestral-embed-25-05",
 		"documentationStatus": "verified",
 		"inputs": {},

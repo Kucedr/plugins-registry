@@ -5,6 +5,7 @@
 	"authentication": "api-key",
 	"url": "https://generativelanguage.googleapis.com/v1beta",
 	"metadata": {
+		"protocol": "long-running",
 		"pricing": {
 			"date": "2026-10-01",
 			"url": "http://web.archive.org/web/20261001035256/https://ai.google.dev/gemini-api/docs/pricing",

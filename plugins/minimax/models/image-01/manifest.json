@@ -10,6 +10,7 @@
 			"url": "https://platform.minimax.io/docs/pricing/overview#models/image",
 			"image": 0.0035
 		},
+		"protocol": "image-generation",
 		"documentationUrl": "https://platform.minimax.io/docs/api-reference/image-generation-t2i",
 		"documentationStatus": "verified",
 		"inputs": {
@@ -29,7 +30,7 @@
 			},
 			"prompt_optimizer": {
 				"type": "boolean",
-				"default": true
+				"default": false
 			},
 			"seed": {
 				"type": "integer"

@@ -10,6 +10,7 @@
 			"url": "https://platform.minimax.io/docs/pricing/overview#models/speech",
 			"minute": 0.006333
 		},
+		"protocol": "speech-to-text-header",
 		"documentationUrl": "https://platform.minimax.io/docs/api-reference/speech-to-text",
 		"documentationStatus": "verified",
 		"inputs": {}

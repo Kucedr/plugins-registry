@@ -57,7 +57,8 @@
 			"max_tokens": {
 				"type": "integer",
 				"minimum": 1,
-				"required": true
+				"required": true,
+				"maximum": 64000
 			},
 			"temperature": {
 				"type": "number",

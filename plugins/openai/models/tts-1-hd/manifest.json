@@ -21,17 +21,13 @@
 				"oneOf": [
 					{ "const": "alloy", "title": "Alloy" },
 					{ "const": "ash", "title": "Ash" },
-					{ "const": "ballad", "title": "Ballad" },
 					{ "const": "coral", "title": "Coral" },
 					{ "const": "echo", "title": "Echo" },
 					{ "const": "fable", "title": "Fable" },
 					{ "const": "onyx", "title": "Onyx" },
 					{ "const": "nova", "title": "Nova" },
 					{ "const": "sage", "title": "Sage" },
-					{ "const": "shimmer", "title": "Shimmer" },
-					{ "const": "verse", "title": "Verse" },
-					{ "const": "marin", "title": "Marin" },
-					{ "const": "cedar", "title": "Cedar" }
+					{ "const": "shimmer", "title": "Shimmer" }
 				]
 			},
 			"custom_voice_id": {

@@ -5,6 +5,7 @@
 	"authentication": "api-key",
 	"url": "https://api.minimax.io/v1",
 	"metadata": {
+		"protocol": "music-generation",
 		"documentationUrl": "https://platform.minimax.io/docs/guides/models-intro",
 		"documentationStatus": "verified",
 		"inputs": {
@@ -16,7 +17,11 @@
 			},
 			"output_format": {
 				"type": "string",
-				"default": "hex"
+				"default": "hex",
+				"enum": [
+					"hex",
+					"url"
+				]
 			}
 		}
 	},

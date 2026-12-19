@@ -3,8 +3,9 @@
 	"name": "Lyria 3 Clip Preview",
 	"type": "text-to-audio-model",
 	"authentication": "api-key",
-	"url": "https://generativelanguage.googleapis.com/v1beta/openai",
+	"url": "https://generativelanguage.googleapis.com/v1beta",
 	"metadata": {
+		"protocol": "interactions",
 		"pricing": {
 			"date": "2026-12-10",
 			"url": "https://aistudio.google.com/docs/pricing#lyria-3",

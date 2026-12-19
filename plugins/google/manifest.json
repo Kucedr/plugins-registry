@@ -2,7 +2,7 @@
 	"schemaVersion": 5,
 	"id": "google",
 	"title": "Google",
-	"version": "1.3.2",
+	"version": "1.3.3",
 	"description": "Gemini models for chat, images, video, speech, and embeddings, plus Gmail, Calendar, Drive, and Contacts.",
 	"categories": [
 		"LLM",
