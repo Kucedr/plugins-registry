@@ -1,0 +1,72 @@
+{
+	"id": "zai-glm-5-3-flash",
+	"name": "GLM 5.3 Flash",
+	"type": "large-language-model",
+	"authentication": "api-key",
+	"url": "https://api.mistral.ai/v1",
+	"metadata": {
+		"pricing": {
+			"date": "2026-12-19",
+			"url": "https://docs.mistral.ai/inference/pricing",
+			"input": 0.15,
+			"cachedInput": 0.03,
+			"output": 0.5
+		},
+		"protocol": "chat-completions",
+		"unsupportedOptions": [
+			"stream_options"
+		],
+		"promptAttachments": [
+			{
+				"kind": "image",
+				"mimeTypes": [
+					"image/jpeg",
+					"image/png",
+					"image/webp"
+				],
+				"extensions": [
+					".jpg",
+					".jpeg",
+					".png",
+					".webp"
+				]
+			}
+		],
+		"documentationUrl": "https://docs.mistral.ai/models/zai-glm-5-3-flash",
+		"documentationStatus": "verified",
+		"inputs": {
+			"temperature": {
+				"type": "number",
+				"minimum": 0,
+				"maximum": 1
+			},
+			"top_p": {
+				"type": "number"
+			},
+			"max_tokens": {
+				"type": "integer"
+			},
+			"min_tokens": {
+				"type": "integer"
+			},
+			"stop": {
+				"type": "array"
+			},
+			"random_seed": {
+				"type": "integer"
+			},
+			"response_format": {
+				"type": "object"
+			},
+			"tools": {
+				"type": "array"
+			},
+			"tool_choice": {
+				"type": "object"
+			}
+		},
+		"contextWindow": 1000000,
+		"contextWindowDocumentationUrl": "https://docs.mistral.ai/models/zai-glm-5-3-flash"
+	},
+	"location": "remote"
+}
