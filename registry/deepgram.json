@@ -4,7 +4,7 @@
   "description": "Fast speech-to-text transcription and text-to-speech.",
   "repository": "https://github.com/Kucedr/plugins-registry.git",
   "path": "plugins/deepgram",
-  "ref": "deepgram-v1.1.2",
+  "ref": "deepgram-v1.1.3",
   "author": {
     "name": "Harald Bregu"
   },

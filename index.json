@@ -45,7 +45,7 @@
       "description": "Brave Search for private, independent web results.",
       "repository": "https://github.com/Kucedr/plugins-registry.git",
       "path": "plugins/brave",
-      "ref": "brave-v1.0.2",
+      "ref": "brave-v1.0.3",
       "author": {
         "name": "Harald Bregu"
       },
@@ -53,7 +53,7 @@
       "tags": [
         "search"
       ],
-      "integrity": "sha512-W0MVQZ8txFlIsQG3cS05LDYuY2Q5c/Bw4EYrLwTWBLnKpojuA5ihjSbYYr4my4/iq1Zr/W+iVhDeBPeQv0xIYQ==",
+      "integrity": "sha512-LK+KrEPZLg3wHST4j20QJn8NZYpQ/G+3N0xBckSDy/esdMs2yHcm4KMTGsgrxQvBdF0kwKxDsZiqJYeEuFwI4g==",
       "contains": [
         "providers"
       ]
@@ -103,7 +103,7 @@
       "description": "Fast speech-to-text transcription and text-to-speech.",
       "repository": "https://github.com/Kucedr/plugins-registry.git",
       "path": "plugins/deepgram",
-      "ref": "deepgram-v1.1.2",
+      "ref": "deepgram-v1.1.3",
       "author": {
         "name": "Harald Bregu"
       },
@@ -113,7 +113,7 @@
         "stt",
         "realtime"
       ],
-      "integrity": "sha512-g1KJNJNZ7iAJjYRpDy5qTuzQ7fFNOFPmYFlLx9+CZPpXVJhEOY9J1QTTJBoOOyPeh+4SxDASqmXW/UGOdbq9mQ==",
+      "integrity": "sha512-Moz4MTufnPr5TGcoCW0ywwi6WR/cKD0jSF7lx+2bC0pP/UF+cR7s+jsZJS1PDF+jKVcpaVUmDNGE3fI9KooN8g==",
       "contains": [
         "providers"
       ]
@@ -143,7 +143,7 @@
       "description": "Lifelike voices, transcription, music, and sound effects.",
       "repository": "https://github.com/Kucedr/plugins-registry.git",
       "path": "plugins/elevenlabs",
-      "ref": "elevenlabs-v1.2.2",
+      "ref": "elevenlabs-v1.2.3",
       "author": {
         "name": "Harald Bregu"
       },
@@ -153,7 +153,7 @@
         "tts",
         "stt"
       ],
-      "integrity": "sha512-nen8RcDI/U+dXrTBwBAggsvRMxg2jXzfk0ixPFmVGk6IJ+s1M6bpU5/lhUn0CPp6lg6CWfyt4fZhFKvLY46h4g==",
+      "integrity": "sha512-BVMyUAXR79xkEoHa12MjABXJscZNOAXlBiA87iKxbG2MDQLzlVfWNNOJJIFtZkk/S8aM5V1GfuIUfvvrjjpEcQ==",
       "contains": [
         "providers"
       ]
@@ -495,7 +495,7 @@
       "description": "Hundreds of models from every major provider through one API.",
       "repository": "https://github.com/Kucedr/plugins-registry.git",
       "path": "plugins/openrouter",
-      "ref": "openrouter-v1.1.2",
+      "ref": "openrouter-v1.1.3",
       "author": {
         "name": "Harald Bregu"
       },
@@ -503,7 +503,7 @@
       "tags": [
         "llm"
       ],
-      "integrity": "sha512-W0Zl3YueFFFuZKOp3R9jg4ifvvi1ZACk5xshsqNkCz8RLNFbKulFiE14elvLhH8nCZB7iCVUzwxLec19mTUC1Q==",
+      "integrity": "sha512-QUr1uicqptHio8rfch8F+IvCk34peGkpn/Gom16XOpOL9nkoVDEri3cmMWInDdvX4bWlYSvHQ4ga1NBEIn/umg==",
       "contains": [
         "providers"
       ]
@@ -592,7 +592,7 @@
       "description": "Private, uncensored open models through the Venice API.",
       "repository": "https://github.com/Kucedr/plugins-registry.git",
       "path": "plugins/venice",
-      "ref": "venice-v1.0.0",
+      "ref": "venice-v1.0.1",
       "author": {
         "name": "Harald Bregu"
       },
@@ -600,7 +600,7 @@
       "tags": [
         "llm"
       ],
-      "integrity": "sha512-50ATcfZk57Rd5W2Ryg0xg1Gp82DGBWQqSm/pbYOgQrde4cUknugx8+0ze1+VMDUqDCoRB/nZIwcHWLYSQezWaw==",
+      "integrity": "sha512-2qkuN905xzOozpfYD/+X1pGK+/YNPZBRK1COHwZtegTI3+a8StbT2KDNCv9mNpjd2zxBe48wOzvz/5W4jmG9bw==",
       "contains": [
         "providers"
       ]
@@ -611,7 +611,7 @@
       "description": "Grok models for chat, images, video, and voice.",
       "repository": "https://github.com/Kucedr/plugins-registry.git",
       "path": "plugins/xai",
-      "ref": "xai-v1.3.2",
+      "ref": "xai-v1.3.3",
       "author": {
         "name": "Harald Bregu"
       },
@@ -624,7 +624,7 @@
         "stt",
         "realtime"
       ],
-      "integrity": "sha512-BsPAQ+AV56mh1mPMusk0IZ2R3i6BiLHBz4KxNRzmT3glKVPXGUcWNotSNFOXP1yZTNGbaI4pz3JG+X04f1Kj+Q==",
+      "integrity": "sha512-ZeibieQUt9jzWwmad0jomIcNNB2sxvKX2/9kWfQIyeTtloTrUr7m/6sgMrVrQHT8uk8A/9bZuPOZQf7JOjuzKQ==",
       "contains": [
         "providers"
       ]

@@ -4,7 +4,7 @@
   "description": "Private, uncensored open models through the Venice API.",
   "repository": "https://github.com/Kucedr/plugins-registry.git",
   "path": "plugins/venice",
-  "ref": "venice-v1.0.0",
+  "ref": "venice-v1.0.1",
   "author": {
     "name": "Harald Bregu"
   },
