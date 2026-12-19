@@ -389,29 +389,89 @@
 			},
 			"encoding": {
 				"type": "string",
-				"enum": [
-					"linear16",
-					"mulaw",
-					"alaw",
-					"mp3",
-					"opus",
-					"flac",
-					"aac"
+				"oneOf": [
+					{
+						"const": "linear16",
+						"conflicts": [
+							"bit_rate"
+						]
+					},
+					{
+						"const": "mulaw",
+						"conflicts": [
+							"bit_rate"
+						]
+					},
+					{
+						"const": "alaw",
+						"conflicts": [
+							"bit_rate"
+						]
+					},
+					{
+						"const": "mp3",
+						"conflicts": [
+							"container",
+							"sample_rate"
+						]
+					},
+					{
+						"const": "opus",
+						"conflicts": [
+							"container",
+							"sample_rate"
+						]
+					},
+					{
+						"const": "flac",
+						"conflicts": [
+							"container",
+							"bit_rate"
+						]
+					},
+					{
+						"const": "aac",
+						"conflicts": [
+							"container",
+							"sample_rate"
+						]
+					}
 				]
 			},
 			"sample_rate": {
-				"type": "integer"
+				"type": "integer",
+				"enum": [
+					8000,
+					16000,
+					22050,
+					24000,
+					32000,
+					48000
+				],
+				"conflicts": [
+					"bit_rate"
+				]
 			},
 			"container": {
 				"type": "string",
 				"enum": [
 					"none",
-					"wav",
-					"ogg"
+					"wav"
+				],
+				"conflicts": [
+					"bit_rate"
 				]
 			},
 			"bit_rate": {
-				"type": "integer"
+				"type": "integer",
+				"enum": [
+					32000,
+					48000
+				],
+				"conflicts": [
+					"container",
+					"sample_rate"
+				]
 			},
 			"callback": {
 				"type": "string"

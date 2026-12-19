@@ -2,7 +2,7 @@
 	"schemaVersion": 5,
 	"id": "venice",
 	"title": "Venice",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"description": "Private, uncensored open models through the Venice API.",
 	"categories": [
 		"LLM"

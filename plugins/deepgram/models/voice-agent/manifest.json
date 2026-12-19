@@ -436,8 +436,8 @@
 						"title": "Claude Sonnet 4.6 (Anthropic)"
 					},
 					{
-						"const": "google/gemini-2.5-flash",
-						"title": "Gemini 2.5 Flash (Google)"
+						"const": "google/gemini-2.5-flash-lite",
+						"title": "Gemini 2.5 Flash Lite (Google)"
 					},
 					{
 						"const": "google/gemini-3.5-flash",

@@ -35,19 +35,19 @@
 				]
 			},
 			"eot_threshold": {
-				"type": "number"
+				"type": "number",
+				"minimum": 0.5,
+				"maximum": 1
 			},
 			"eot_timeout_ms": {
-				"type": "integer"
+				"type": "integer",
+				"minimum": 500,
+				"maximum": 60000
 			},
 			"eager_eot_threshold": {
-				"type": "number"
-			},
-			"encoding": {
-				"type": "string"
-			},
-			"sample_rate": {
-				"type": "integer"
+				"type": "number",
+				"minimum": 0.3,
+				"maximum": 0.9
 			}
 		}
 	},

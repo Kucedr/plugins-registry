@@ -2,7 +2,7 @@
 	"schemaVersion": 5,
 	"id": "elevenlabs",
 	"title": "ElevenLabs",
-	"version": "1.2.2",
+	"version": "1.2.3",
 	"description": "Lifelike voices, transcription, music, and sound effects.",
 	"categories": [
 		"AUDIO",

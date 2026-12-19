@@ -91,7 +91,9 @@
 				"maximum": 2
 			},
 			"repetition_penalty": {
-				"type": "number"
+				"type": "number",
+				"minimum": 0,
+				"maximum": 2
 			},
 			"seed": {
 				"type": "integer"

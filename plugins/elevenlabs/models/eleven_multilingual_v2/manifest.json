@@ -129,12 +129,6 @@
 						"minimum": 0.7,
 						"maximum": 1.2,
 						"default": 1
-					},
-					"clone_strength": {
-						"type": "number",
-						"minimum": 0,
-						"maximum": 1,
-						"description": "0 is recommended for most use cases."
 					}
 				}
 			},

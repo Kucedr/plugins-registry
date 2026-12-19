@@ -72,7 +72,8 @@
 			},
 			"keyframes": {
 				"type": "array",
-				"description": "Up to 4 keyframes. Each timestamp_s must be between 0 and duration, at least 1/3 s apart.",
+				"description": "Up to 4 keyframes. Each timestamp_s must be strictly between 0 and duration, at least 1/3 s apart.",
+				"maxItems": 4,
 				"items": {
 					"type": "object",
 					"properties": {
@@ -99,6 +100,7 @@
 			"reference_images": {
 				"type": "array",
 				"description": "Up to 14 reference images for subjects, style, or scenes.",
+				"maxItems": 14,
 				"items": {
 					"type": "object",
 					"properties": {
@@ -112,6 +114,7 @@
 			},
 			"reference_audios": {
 				"type": "array",
+				"maxItems": 3,
 				"description": "Up to 3 voice references. Set voice_id to a preset voice such as eve or leo; custom audio url references are limited to trusted partners.",
 				"items": {
 					"type": "object",

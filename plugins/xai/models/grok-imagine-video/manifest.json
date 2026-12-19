@@ -60,7 +60,8 @@
 			},
 			"reference_images": {
 				"type": "array",
-				"description": "Reference images for subjects, style, or scenes.",
+				"description": "Up to 7 reference images for subjects, style, or scenes.",
+				"maxItems": 7,
 				"items": {
 					"type": "object",
 					"properties": {

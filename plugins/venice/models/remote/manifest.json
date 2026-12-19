@@ -35,7 +35,8 @@
 				"maximum": 2
 			},
 			"seed": {
-				"type": "integer"
+				"type": "integer",
+				"minimum": 1
 			}
 		}
 	}

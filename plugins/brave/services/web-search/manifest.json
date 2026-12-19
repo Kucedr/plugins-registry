@@ -13,7 +13,7 @@
 		}
 	],
 	"metadata": {
-		"documentationUrl": "https://api.search.brave.com/app/documentation/web-search/get-started",
+		"documentationUrl": "https://api-dashboard.search.brave.com/documentation/services/web-search",
 		"documentationStatus": "verified",
 		"inputs": {
 			"q": {
