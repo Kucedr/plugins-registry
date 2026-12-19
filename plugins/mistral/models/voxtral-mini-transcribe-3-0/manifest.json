@@ -1,0 +1,35 @@
+{
+	"id": "voxtral-mini-transcribe-3-0",
+	"name": "Voxtral Mini Transcribe 3",
+	"apiTypes": [
+		"batch"
+	],
+	"type": "speech-to-text-model",
+	"authentication": "api-key",
+	"url": "https://api.mistral.ai/v1",
+	"sampleRate": 16000,
+	"metadata": {
+		"pricing": {
+			"date": "2026-12-19",
+			"url": "https://docs.mistral.ai/inference/pricing",
+			"minute": 0.0035
+		},
+		"documentationUrl": "https://docs.mistral.ai/models/voxtral-mini-transcribe-3-0",
+		"documentationStatus": "verified",
+		"inputs": {
+			"language": {
+				"type": "string"
+			},
+			"timestamp_granularities": {
+				"type": "array"
+			},
+			"diarize": {
+				"type": "boolean"
+			},
+			"context_bias": {
+				"type": "array"
+			}
+		}
+	},
+	"location": "remote"
+}

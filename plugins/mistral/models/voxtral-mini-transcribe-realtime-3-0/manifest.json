@@ -1,0 +1,27 @@
+{
+	"id": "voxtral-mini-transcribe-realtime-3-0",
+	"name": "Voxtral Mini Transcribe Realtime 3",
+	"apiTypes": [
+		"stream"
+	],
+	"realtime": true,
+	"type": "speech-to-text-model",
+	"authentication": "api-key",
+	"url": "https://api.mistral.ai/v1",
+	"sampleRate": 16000,
+	"metadata": {
+		"pricing": {
+			"date": "2026-12-19",
+			"url": "https://docs.mistral.ai/inference/pricing",
+			"minute": 0.008
+		},
+		"documentationUrl": "https://docs.mistral.ai/models/voxtral-mini-transcribe-realtime-3-0",
+		"documentationStatus": "verified",
+		"inputs": {
+			"transcription_config": {
+				"type": "object"
+			}
+		}
+	},
+	"location": "remote"
+}
