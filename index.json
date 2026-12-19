@@ -410,7 +410,7 @@
       "description": "Mistral chat models, embeddings, and voice.",
       "repository": "https://github.com/Kucedr/plugins-registry.git",
       "path": "plugins/mistral",
-      "ref": "mistral-v1.3.0",
+      "ref": "mistral-v1.4.0",
       "author": {
         "name": "Harald Bregu"
       },
@@ -421,7 +421,7 @@
         "stt",
         "embedding"
       ],
-      "integrity": "sha512-WJu31wBBQSzXKFUkfPpYzVIgpuBunNK5vTpZEkap8gRtkNeEYDhHVqIkTRqUrS32SHi5SoOlBUVBXMlDFs83GA==",
+      "integrity": "sha512-WUGVsDCYf0G48S2RgYGJZHiC2KT2PTDuz8bQ4Lw6Z6H/5gCISrAfvWO0xrvMF0tjCC/nICXjyWvE6OK83Ddb8A==",
       "contains": [
         "providers"
       ]
