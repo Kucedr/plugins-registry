@@ -2,5 +2,8 @@
 	"name": "Macchina Zero",
 	"command": "node",
 	"args": ["index.mjs"],
-	"require_approval": "never"
+	"env": {
+		"MZ_USERNAME": "",
+		"MZ_ACCESS_KEY": ""
+	}
 }

@@ -2,8 +2,8 @@
 	"schemaVersion": 5,
 	"id": "antirez",
 	"title": "Antirez",
-	"version": "1.0.0",
-	"description": "Read the latest news from Macchina Zero through a local MCP server.",
+	"version": "1.1.0",
+	"description": "Read Macchina Zero news and post stories and comments. To post, open Settings → MCP → Macchina Zero and set MZ_USERNAME and MZ_ACCESS_KEY to your username and access key (mz_...). Posting spends your streetcred.",
 	"categories": [
 		"NEWS"
 	],
