@@ -611,7 +611,7 @@
       "description": "Vercel MCP server for projects, deployments, logs, environment variables, and domains.",
       "repository": "https://github.com/Kucedr/plugins-registry.git",
       "path": "plugins/vercel",
-      "ref": "vercel-v1.0.0",
+      "ref": "vercel-v1.0.1",
       "author": {
         "name": "Harald Bregu"
       },
@@ -619,7 +619,7 @@
       "tags": [
         "mcp"
       ],
-      "integrity": "sha512-6Q+IiIBmkmox+xbnnffrk0I7B4si01CzSduUydhBybTigJCafQgyHXZDtSk+m5XawPA+9VFY9L98GBTT9FkYNg==",
+      "integrity": "sha512-IZah+dSH2J02yBwNdWsu4a33DTGX3+AEPWJxLOD83rjEbYz1YzABnfXV3FVMGxsAx1/bGAEXFcxijkcVqsw/hw==",
       "contains": [
         "mcp",
         "providers"
