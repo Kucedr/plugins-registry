@@ -1,0 +1,8 @@
+{
+	"id": "supabase",
+	"name": "Supabase",
+	"description": "Read and manage your Supabase projects, databases, migrations, edge functions, branches, and logs.",
+	"authentication": "oauth2",
+	"url": "https://mcp.supabase.com/mcp",
+	"scopes": []
+}

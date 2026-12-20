@@ -1,0 +1,19 @@
+{
+	"schemaVersion": 5,
+	"id": "supabase",
+	"title": "Supabase",
+	"version": "1.0.0",
+	"description": "Supabase MCP server for projects, databases, migrations, edge functions, branches, and logs.",
+	"categories": [
+		"MCP"
+	],
+	"author": "Harald Bregu",
+	"website": "https://supabase.com",
+	"icon": "supabase.svg",
+	"settings": {
+		"inputSchema": {
+			"type": "object",
+			"properties": {}
+		}
+	}
+}
