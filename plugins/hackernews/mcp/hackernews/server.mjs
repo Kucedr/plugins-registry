@@ -1,6 +1,5 @@
 // Bundled from https://github.com/LevNyyon/hn-mcp at c1f52ec (MIT, see LICENSE), with annotations: { readOnlyHint: true } added to its six read tools.
 // Build: esbuild server.js --bundle --platform=node --format=esm --target=node18 --legal-comments=inline
-#!/usr/bin/env node
 var __create = Object.create;
 var __defProp = Object.defineProperty;
 var __getOwnPropDesc = Object.getOwnPropertyDescriptor;
