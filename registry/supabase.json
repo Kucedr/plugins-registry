@@ -4,7 +4,7 @@
   "description": "Supabase MCP server for projects, databases, migrations, edge functions, branches, and logs.",
   "repository": "https://github.com/Kucedr/plugins-registry.git",
   "path": "plugins/supabase",
-  "ref": "supabase-v1.0.0",
+  "ref": "supabase-v1.0.1",
   "author": {
     "name": "Harald Bregu"
   },
