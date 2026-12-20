@@ -1,0 +1,20 @@
+{
+	"schemaVersion": 5,
+	"id": "vercel",
+	"title": "Vercel",
+	"version": "1.0.0",
+	"description": "Vercel MCP server for projects, deployments, logs, environment variables, and domains.",
+	"categories": [
+		"MCP"
+	],
+	"author": "Harald Bregu",
+	"website": "https://vercel.com",
+	"icon": "vercel-light.svg",
+	"iconDark": "vercel-dark.svg",
+	"settings": {
+		"inputSchema": {
+			"type": "object",
+			"properties": {}
+		}
+	}
+}
