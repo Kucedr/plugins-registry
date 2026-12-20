@@ -23,10 +23,10 @@
     {
       "id": "antirez",
       "name": "Antirez",
-      "description": "Read the latest news from Macchina Zero through a local MCP server.",
+      "description": "Read Macchina Zero news and post stories and comments. To post, open Settings → MCP → Macchina Zero and set MZ_USERNAME and MZ_ACCESS_KEY to your username and access key (mz_...). Posting spends your streetcred.",
       "repository": "https://github.com/Kucedr/plugins-registry.git",
       "path": "plugins/antirez",
-      "ref": "antirez-v1.0.0",
+      "ref": "antirez-v1.1.0",
       "author": {
         "name": "Harald Bregu"
       },
@@ -34,7 +34,7 @@
       "tags": [
         "news"
       ],
-      "integrity": "sha512-y7iiREaX78Y6wRz89uqNuJf78siiHGsDxHlesz8Eg9n6U3q+6h++bbYAqU98ex7Lw/Dbpnr+Ajb/zNTk7Y1T/Q==",
+      "integrity": "sha512-W7Izdsc5TeNxfMUZNCMF0m0bmMaGBtt/FS1Ej5FLUqZGjlwP8MGup4Pt5dD7Plw9REbJqdDckgzD+JAPfusvWQ==",
       "contains": [
         "mcp"
       ]

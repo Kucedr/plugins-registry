@@ -1,10 +1,10 @@
 {
   "$schema": "../plugin.schema.json",
   "name": "Antirez",
-  "description": "Read the latest news from Macchina Zero through a local MCP server.",
+  "description": "Read Macchina Zero news and post stories and comments. To post, open Settings → MCP → Macchina Zero and set MZ_USERNAME and MZ_ACCESS_KEY to your username and access key (mz_...). Posting spends your streetcred.",
   "repository": "https://github.com/Kucedr/plugins-registry.git",
   "path": "plugins/antirez",
-  "ref": "antirez-v1.0.0",
+  "ref": "antirez-v1.1.0",
   "author": {
     "name": "Harald Bregu"
   },
