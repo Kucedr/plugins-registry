@@ -1,0 +1,15 @@
+{
+  "$schema": "../plugin.schema.json",
+  "name": "Supabase",
+  "description": "Supabase MCP server for projects, databases, migrations, edge functions, branches, and logs.",
+  "repository": "https://github.com/Kucedr/plugins-registry.git",
+  "path": "plugins/supabase",
+  "ref": "supabase-v1.0.0",
+  "author": {
+    "name": "Harald Bregu"
+  },
+  "homepage": "https://supabase.com",
+  "tags": [
+    "mcp"
+  ]
+}

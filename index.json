@@ -548,6 +548,26 @@
       ]
     },
     {
+      "id": "supabase",
+      "name": "Supabase",
+      "description": "Supabase MCP server for projects, databases, migrations, edge functions, branches, and logs.",
+      "repository": "https://github.com/Kucedr/plugins-registry.git",
+      "path": "plugins/supabase",
+      "ref": "supabase-v1.0.0",
+      "author": {
+        "name": "Harald Bregu"
+      },
+      "homepage": "https://supabase.com",
+      "tags": [
+        "mcp"
+      ],
+      "integrity": "sha512-YkpfnVUsy09PujJCNeqpMhBOSFlJba8D/sS/+LqJacfpv9A/YKiKfpDq3AyqIJLXLJD347qMy2oDywUF4iep5w==",
+      "contains": [
+        "mcp",
+        "providers"
+      ]
+    },
+    {
       "id": "tavily",
       "name": "Tavily",
       "description": "Tavily web search built for AI agents.",
