@@ -2,8 +2,8 @@
 	"schemaVersion": 5,
 	"id": "hackernews",
 	"title": "Hacker News",
-	"version": "2.0.2",
-	"description": "Read, search and post to Hacker News through a local MCP server. Posting uses your own HN 'user' cookie, set as HN_AUTH_COOKIE on the server in Settings → MCP.",
+	"version": "2.0.3",
+	"description": "Read, search and post to Hacker News. Reading needs nothing. To post, open Settings → MCP → Hacker News and set HN_AUTH_COOKIE to the value of the user cookie from news.ycombinator.com while you are logged in.",
 	"categories": [
 		"NEWS"
 	],

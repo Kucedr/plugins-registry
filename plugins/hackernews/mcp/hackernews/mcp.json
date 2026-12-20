@@ -1,5 +1,8 @@
 {
 	"name": "Hacker News",
 	"command": "node",
-	"args": ["server.mjs"]
+	"args": ["server.mjs"],
+	"env": {
+		"HN_AUTH_COOKIE": ""
+	}
 }
