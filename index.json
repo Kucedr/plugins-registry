@@ -271,7 +271,7 @@
       "description": "Read, search and post to Hacker News through a local MCP server. Posting uses your own HN 'user' cookie, set as HN_AUTH_COOKIE on the server in Settings → MCP.",
       "repository": "https://github.com/Kucedr/plugins-registry.git",
       "path": "plugins/hackernews",
-      "ref": "hackernews-v2.0.0",
+      "ref": "hackernews-v2.0.1",
       "author": {
         "name": "Harald Bregu"
       },
@@ -279,7 +279,7 @@
       "tags": [
         "news"
       ],
-      "integrity": "sha512-h6DMlHpwXKzjVP9NHMoilcfmHnmEhYh1QCi8espWeKC486e02iuJiZrtjZcn1sMe9zHqf8NVWmoZchbIid5OVw==",
+      "integrity": "sha512-c2HuHu/jhTZwdwK+fsDFePZDZ+XqZlHLgveKBE3R2Fawt4UUgcrxzebwEh8us10c9SqNKpgcBwzXYQtBWcWfSA==",
       "contains": [
         "mcp"
       ]
