@@ -4,5 +4,8 @@
 	"description": "Read and manage your Vercel projects, deployments, logs, environment variables, and domains.",
 	"authentication": "oauth2",
 	"url": "https://mcp.vercel.com",
-	"scopes": []
+	"scopes": [
+		"openid",
+		"offline_access"
+	]
 }
