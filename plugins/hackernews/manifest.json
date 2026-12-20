@@ -2,12 +2,12 @@
 	"schemaVersion": 5,
 	"id": "hackernews",
 	"title": "Hacker News",
-	"version": "1.0.0",
-	"description": "Read and search Hacker News posts, comments, jobs and user activity through a local MCP server.",
+	"version": "2.0.0",
+	"description": "Read, search and post to Hacker News through a local MCP server. Posting uses your own HN 'user' cookie, set as HN_AUTH_COOKIE on the server in Settings → MCP.",
 	"categories": [
 		"NEWS"
 	],
 	"author": "Harald Bregu",
-	"website": "https://hnrss.github.io",
+	"website": "https://github.com/LevNyyon/hn-mcp",
 	"icon": "icon.svg"
 }

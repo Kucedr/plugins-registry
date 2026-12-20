@@ -1,6 +1,5 @@
 {
 	"name": "Hacker News",
 	"command": "node",
-	"args": ["index.mjs"],
-	"require_approval": "never"
+	"args": ["server.mjs"]
 }
