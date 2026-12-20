@@ -2,7 +2,7 @@
 	"schemaVersion": 5,
 	"id": "vercel",
 	"title": "Vercel",
-	"version": "1.0.1",
+	"version": "1.0.2",
 	"description": "Vercel MCP server for projects, deployments, logs, environment variables, and domains.",
 	"categories": [
 		"MCP"

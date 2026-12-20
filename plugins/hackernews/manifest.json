@@ -2,7 +2,7 @@
 	"schemaVersion": 5,
 	"id": "hackernews",
 	"title": "Hacker News",
-	"version": "2.0.1",
+	"version": "2.0.2",
 	"description": "Read, search and post to Hacker News through a local MCP server. Posting uses your own HN 'user' cookie, set as HN_AUTH_COOKIE on the server in Settings → MCP.",
 	"categories": [
 		"NEWS"

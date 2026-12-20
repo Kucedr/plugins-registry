@@ -2,7 +2,7 @@
 	"schemaVersion": 5,
 	"id": "supabase",
 	"title": "Supabase",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"description": "Supabase MCP server for projects, databases, migrations, edge functions, branches, and logs.",
 	"categories": [
 		"MCP"
