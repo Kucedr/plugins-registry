@@ -548,6 +548,25 @@
       ]
     },
     {
+      "id": "sherlock",
+      "name": "Sherlock",
+      "description": "Check where a username is taken on popular sites, such as your own. Each check asks every listed site directly for that username's public page. A match means the name is taken there, not that it is the same person. Uses site data from the Sherlock Project.",
+      "repository": "https://github.com/Kucedr/plugins-registry.git",
+      "path": "plugins/sherlock",
+      "ref": "sherlock-v1.0.0",
+      "author": {
+        "name": "Harald Bregu"
+      },
+      "homepage": "https://github.com/sherlock-project/sherlock",
+      "tags": [
+        "search"
+      ],
+      "integrity": "sha512-Q5aupdsedKberCTE26arED9APwUJN1I4J+zcJCwViJOS/4oq4DiP5t/QSVm9wnW35bPih/GcbndzHCkEhw4L7g==",
+      "contains": [
+        "mcp"
+      ]
+    },
+    {
       "id": "supabase",
       "name": "Supabase",
       "description": "Supabase MCP server for projects, databases, migrations, edge functions, branches, and logs.",

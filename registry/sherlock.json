@@ -1,0 +1,15 @@
+{
+  "$schema": "../plugin.schema.json",
+  "name": "Sherlock",
+  "description": "Check where a username is taken on popular sites, such as your own. Each check asks every listed site directly for that username's public page. A match means the name is taken there, not that it is the same person. Uses site data from the Sherlock Project.",
+  "repository": "https://github.com/Kucedr/plugins-registry.git",
+  "path": "plugins/sherlock",
+  "ref": "sherlock-v1.0.0",
+  "author": {
+    "name": "Harald Bregu"
+  },
+  "homepage": "https://github.com/sherlock-project/sherlock",
+  "tags": [
+    "search"
+  ]
+}
