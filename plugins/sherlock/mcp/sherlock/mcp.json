@@ -1,0 +1,6 @@
+{
+	"name": "Sherlock",
+	"command": "node",
+	"args": ["index.mjs"],
+	"require_approval": "always"
+}

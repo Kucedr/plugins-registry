@@ -1,0 +1,13 @@
+{
+	"schemaVersion": 5,
+	"id": "sherlock",
+	"title": "Sherlock",
+	"version": "1.0.0",
+	"description": "Check where a username is taken on popular sites, such as your own. Each check asks every listed site directly for that username's public page. A match means the name is taken there, not that it is the same person. Uses site data from the Sherlock Project.",
+	"categories": [
+		"SEARCH"
+	],
+	"author": "Harald Bregu",
+	"website": "https://github.com/sherlock-project/sherlock",
+	"icon": "icon.svg"
+}

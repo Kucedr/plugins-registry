@@ -1,0 +1,157 @@
+{
+	"source": "https://github.com/sherlock-project/sherlock at e11fd4e, with changes (MIT, see LICENSE)",
+	"sites": {
+		"Bluesky": {
+			"url": "https://bsky.app/profile/{}.bsky.social",
+			"urlProbe": "https://public.api.bsky.app/xrpc/app.bsky.actor.getProfile?actor={}.bsky.social",
+			"errorCode": 400,
+			"regexCheck": "^[a-zA-Z0-9](?:[a-zA-Z0-9-]*[a-zA-Z0-9])?$"
+		},
+		"Chess.com": {
+			"url": "https://www.chess.com/member/{}",
+			"urlProbe": "https://www.chess.com/callback/user/valid?username={}",
+			"errorMsg": "Username is valid",
+			"regexCheck": "^[a-zA-Z0-9_]{3,25}$"
+		},
+		"DEV Community": {
+			"url": "https://dev.to/{}",
+			"regexCheck": "^[a-zA-Z][a-zA-Z0-9_-]*$"
+		},
+		"Docker Hub": {
+			"url": "https://hub.docker.com/u/{}/",
+			"urlProbe": "https://hub.docker.com/v2/users/{}/",
+			"lowercase": true
+		},
+		"Dribbble": {
+			"url": "https://dribbble.com/{}",
+			"errorMsg": "Whoops, that page is gone.",
+			"regexCheck": "^[a-zA-Z][a-zA-Z0-9_-]*$"
+		},
+		"Flickr": {
+			"url": "https://www.flickr.com/people/{}"
+		},
+		"GitHub": {
+			"url": "https://www.github.com/{}",
+			"regexCheck": "^[a-zA-Z0-9](?:[a-zA-Z0-9]|-(?=[a-zA-Z0-9])){0,38}$"
+		},
+		"GitLab": {
+			"url": "https://gitlab.com/{}",
+			"urlProbe": "https://gitlab.com/users/{}/exists",
+			"errorMsg": "\"exists\":false"
+		},
+		"Goodreads": {
+			"url": "https://www.goodreads.com/{}"
+		},
+		"Hacker News": {
+			"url": "https://news.ycombinator.com/user?id={}",
+			"urlProbe": "https://hacker-news.firebaseio.com/v0/user/{}/created.json",
+			"errorMsg": "null",
+			"regexCheck": "^[a-zA-Z0-9_-]+$"
+		},
+		"Instagram": {
+			"url": "https://www.instagram.com/{}/",
+			"errorMsg": "<title>Instagram</title>\n",
+			"regexCheck": "^[a-zA-Z0-9._]{1,30}$"
+		},
+		"Kaggle": {
+			"url": "https://www.kaggle.com/{}"
+		},
+		"Linktree": {
+			"url": "https://linktr.ee/{}",
+			"errorMsg": "\"statusCode\":404",
+			"regexCheck": "^[\\w\\.]{2,30}$"
+		},
+		"Mastodon (mastodon.social)": {
+			"url": "https://mastodon.social/@{}"
+		},
+		"Medium": {
+			"url": "https://medium.com/@{}",
+			"urlProbe": "https://medium.com/feed/@{}",
+			"errorMsg": "<body"
+		},
+		"Patreon": {
+			"url": "https://www.patreon.com/{}"
+		},
+		"Pinterest": {
+			"url": "https://www.pinterest.com/{}/",
+			"urlProbe": "https://www.pinterest.com/oembed.json?url=https://www.pinterest.com/{}/",
+			"errorCode": 400
+		},
+		"Roblox": {
+			"url": "https://www.roblox.com/user.aspx?username={}"
+		},
+		"Snapchat": {
+			"url": "https://www.snapchat.com/add/{}",
+			"regexCheck": "^[a-zA-Z][a-zA-Z0-9._-]{2,14}$"
+		},
+		"SoundCloud": {
+			"url": "https://soundcloud.com/{}"
+		},
+		"Spotify": {
+			"url": "https://open.spotify.com/user/{}",
+			"lowercase": true
+		},
+		"Steam": {
+			"url": "https://steamcommunity.com/id/{}/",
+			"errorMsg": "The specified profile could not be found"
+		},
+		"Strava": {
+			"url": "https://www.strava.com/athletes/{}",
+			"regexCheck": "^[^.]*?$"
+		},
+		"Substack": {
+			"url": "https://{}.substack.com/",
+			"regexCheck": "^[a-zA-Z0-9][a-zA-Z0-9_-]{1,60}$"
+		},
+		"Telegram": {
+			"url": "https://t.me/{}",
+			"errorMsg": [
+				"<title>Telegram Messenger</title>",
+				"If you have <strong>Telegram</strong>, you can contact <a class=\"tgme_username_link\" href=\"tg://resolve?domain="
+			],
+			"regexCheck": "^[a-zA-Z0-9_]{3,32}[^_]$"
+		},
+		"Threads": {
+			"url": "https://www.threads.net/@{}",
+			"errorMsg": "<title>Threads • Log in</title>",
+			"regexCheck": "^[a-zA-Z0-9._]{1,30}$"
+		},
+		"Trello": {
+			"url": "https://trello.com/{}",
+			"urlProbe": "https://trello.com/1/Members/{}",
+			"errorMsg": "model not found"
+		},
+		"Tumblr": {
+			"url": "https://{}.tumblr.com/",
+			"regexCheck": "^[a-zA-Z0-9-]+$"
+		},
+		"Twitch": {
+			"url": "https://www.twitch.tv/{}",
+			"errorMsg": "<meta name=\"robots\" content=\"noindex\"/>",
+			"unclearMsg": "<meta property='og:title' content='Twitch'>"
+		},
+		"Unsplash": {
+			"url": "https://unsplash.com/@{}",
+			"regexCheck": "^[a-zA-Z0-9_]{1,60}$"
+		},
+		"Vimeo": {
+			"url": "https://vimeo.com/{}"
+		},
+		"Wikipedia": {
+			"url": "https://en.wikipedia.org/wiki/Special:CentralAuth/{}",
+			"urlProbe": "https://en.wikipedia.org/w/api.php?action=query&meta=globaluserinfo&format=json&guiuser={}",
+			"errorMsg": [
+				"\"globaluserinfo\":{\"missing\"",
+				"{\"error\":{\"code\":"
+			]
+		},
+		"X (Twitter)": {
+			"url": "https://x.com/{}",
+			"urlProbe": "https://publish.x.com/oembed?url=https%3A%2F%2Fx.com%2F{}",
+			"regexCheck": "^[a-zA-Z0-9_]{1,15}$"
+		},
+		"YouTube": {
+			"url": "https://www.youtube.com/@{}"
+		}
+	}
+}
