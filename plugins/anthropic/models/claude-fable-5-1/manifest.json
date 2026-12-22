@@ -25,7 +25,8 @@
 		"cache": {
 			"breakpoints": [
 				"system"
-			]
+			],
+			"deferTools": true
 		},
 		"promptAttachments": [
 			{
