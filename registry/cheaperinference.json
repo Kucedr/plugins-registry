@@ -1,0 +1,15 @@
+{
+  "$schema": "../plugin.schema.json",
+  "name": "Cheaper Inference",
+  "description": "Hundreds of models from every major provider at discounted prices through one API.",
+  "repository": "https://github.com/Kucedr/plugins-registry.git",
+  "path": "plugins/cheaperinference",
+  "ref": "cheaperinference-v1.0.0",
+  "author": {
+    "name": "Harald Bregu"
+  },
+  "homepage": "https://www.cheaperinference.com",
+  "tags": [
+    "llm"
+  ]
+}

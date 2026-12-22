@@ -59,6 +59,25 @@
       ]
     },
     {
+      "id": "cheaperinference",
+      "name": "Cheaper Inference",
+      "description": "Hundreds of models from every major provider at discounted prices through one API.",
+      "repository": "https://github.com/Kucedr/plugins-registry.git",
+      "path": "plugins/cheaperinference",
+      "ref": "cheaperinference-v1.0.0",
+      "author": {
+        "name": "Harald Bregu"
+      },
+      "homepage": "https://www.cheaperinference.com",
+      "tags": [
+        "llm"
+      ],
+      "integrity": "sha512-ukMo6akIYb5CVIz69aTittrlWQam2Cr6kFUgkKmfTUibYGhgWSzz2VHUdEOxEltkdwjzG7hMjYAgXRq/YkT6hw==",
+      "contains": [
+        "providers"
+      ]
+    },
+    {
       "id": "cloudflare",
       "name": "Cloudflare",
       "description": "Cloudflare R2 object storage for files.",
