@@ -1,0 +1,24 @@
+{
+	"schemaVersion": 5,
+	"id": "cheaperinference",
+	"title": "Cheaper Inference",
+	"version": "1.0.0",
+	"description": "Hundreds of models from every major provider at discounted prices through one API.",
+	"categories": [
+		"LLM"
+	],
+	"author": "Harald Bregu",
+	"website": "https://www.cheaperinference.com",
+	"icon": "cheaperinference-light.svg",
+	"iconDark": "cheaperinference-dark.svg",
+	"authentication": "api-key",
+	"settings": {
+		"inputSchema": {
+			"type": "object",
+			"properties": {
+				"apiKey": { "type": "string", "title": "API key", "format": "password" }
+			},
+			"required": ["apiKey"]
+		}
+	}
+}

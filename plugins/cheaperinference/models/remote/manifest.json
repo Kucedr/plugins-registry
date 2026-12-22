@@ -1,0 +1,51 @@
+{
+	"id": "remote",
+	"name": "Remote",
+	"type": "large-language-model",
+	"authentication": "api-key",
+	"url": "https://api.cheaperinference.com/v1",
+	"apiKeyUrl": "https://platform.cheaperinference.com/dashboard/keys",
+	"baseUrl": "https://api.cheaperinference.com/v1",
+	"modelsUrl": "https://api.cheaperinference.com/v1/models?type=text&streaming=true",
+	"modelUrl": "https://www.cheaperinference.com/models/{id}",
+	"location": "remote",
+	"discoveryOnly": true,
+	"metadata": {
+		"protocol": "chat-completions",
+		"costUsdPath": "usage.cost",
+		"gateway": true,
+		"cache": {
+			"sessionHeader": "x-ci-prompt-cache-session",
+			"writeTokens": ["usage.prompt_tokens_details.cache_write_tokens"]
+		},
+		"effort": {
+			"path": "reasoning_effort",
+			"unset": ["reasoning"],
+			"strict": true
+		},
+		"families": [
+			{
+				"match": "deepseek",
+				"metadata": {
+					"dsml": true,
+					"reasoningContent": "roundtrip"
+				}
+			},
+			{
+				"match": "claude",
+				"metadata": {
+					"cache": {
+						"sessionHeader": "x-ci-prompt-cache-session",
+						"writeTokens": ["usage.prompt_tokens_details.cache_write_tokens"],
+						"breakpoints": ["system"]
+					},
+					"requestDefaults": {
+						"cache_control": { "type": "ephemeral" }
+					}
+				}
+			}
+		],
+		"promptAttachments": [],
+		"inputs": {}
+	}
+}
