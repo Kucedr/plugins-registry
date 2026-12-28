@@ -1,7 +1,7 @@
 {
 	"title": "Telegram",
 	"description": "Passes text messages between a Telegram bot you create and your Kucedr agent. Messages travel through Telegram's servers, which can read them.",
-	"version": "1.0.0",
+	"version": "1.1.0",
 	"entry": "index.mjs",
 	"hosts": ["api.telegram.org"],
 	"carries": ["text"],

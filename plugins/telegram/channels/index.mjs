@@ -94,8 +94,19 @@ function send(conversation, text) {
 	});
 }
 
+// The commands the app lists for a linked conversation, as that chat's "/" menu; none takes the menu away.
+function menu(conversation, commands) {
+	const scope = { type: 'chat', chat_id: conversation };
+	sending = sending.then(() =>
+		(commands.length ? call('setMyCommands', { commands, scope }) : call('deleteMyCommands', { scope })).catch((error) =>
+			console.warn(`The "/" menu could not be set. ${problem(error)}`)
+		)
+	);
+}
+
 port.on('message', async ({ data }) => {
 	if (data?.type === 'send') send(data.conversation, data.text);
+	else if (data?.type === 'menu' && Array.isArray(data.commands)) menu(data.conversation, data.commands);
 	else if (data?.type === 'stop') {
 		stopped = true;
 		process.exit(0);
