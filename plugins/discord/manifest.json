@@ -1,0 +1,14 @@
+{
+	"schemaVersion": 5,
+	"id": "discord",
+	"title": "Discord",
+	"version": "1.0.0",
+	"description": "Talk to your Kucedr agent from Discord, in direct messages with a Discord bot of your own.",
+	"categories": [
+		"CHANNELS"
+	],
+	"author": "Harald Bregu",
+	"website": "https://discord.com/developers/docs/quick-start/getting-started",
+	"minAppVersion": "1.2.3",
+	"icon": "icon.svg"
+}

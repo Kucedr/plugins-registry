@@ -1,0 +1,24 @@
+{
+	"title": "Discord",
+	"description": "Passes text messages between direct messages to a Discord bot you create and your Kucedr agent. Messages travel through Discord's servers, which can read them. Messages written while Kucedr is closed are not received.",
+	"version": "1.0.0",
+	"entry": "index.mjs",
+	"hosts": ["discord.com", "gateway.discord.gg", "*.discord.gg"],
+	"carries": ["text"],
+	"limits": { "text": 2000 },
+	"setup": "https://discord.com/developers/docs/quick-start/getting-started",
+	"settings": {
+		"inputSchema": {
+			"type": "object",
+			"properties": {
+				"token": {
+					"type": "string",
+					"title": "Bot token",
+					"description": "In the Discord Developer Portal, create an application, open Bot, press Reset Token and paste it here. Then add the bot to a server you are in, so that you can write to it.",
+					"format": "password"
+				}
+			},
+			"required": ["token"]
+		}
+	}
+}
