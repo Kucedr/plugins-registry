@@ -157,6 +157,25 @@
       ]
     },
     {
+      "id": "discord",
+      "name": "Discord",
+      "description": "Talk to your Kucedr agent from Discord, in direct messages with a Discord bot of your own.",
+      "repository": "https://github.com/Kucedr/plugins-registry.git",
+      "path": "plugins/discord",
+      "ref": "discord-v1.0.0",
+      "author": {
+        "name": "Harald Bregu"
+      },
+      "homepage": "https://discord.com/developers/docs/quick-start/getting-started",
+      "tags": [
+        "channels"
+      ],
+      "integrity": "sha512-jI0/qhW2tozsFhd0tQIpMtnH7d+mTfK+zgOtFhhFktKt6HYVRrv4yqv3/cKYRNmsvpKpiWobWhSQIBwWeDI9cQ==",
+      "contains": [
+        "channels"
+      ]
+    },
+    {
       "id": "elevenlabs",
       "name": "ElevenLabs",
       "description": "Lifelike voices, transcription, music, and sound effects.",

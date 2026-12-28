@@ -1,0 +1,15 @@
+{
+  "$schema": "../plugin.schema.json",
+  "name": "Discord",
+  "description": "Talk to your Kucedr agent from Discord, in direct messages with a Discord bot of your own.",
+  "repository": "https://github.com/Kucedr/plugins-registry.git",
+  "path": "plugins/discord",
+  "ref": "discord-v1.0.0",
+  "author": {
+    "name": "Harald Bregu"
+  },
+  "homepage": "https://discord.com/developers/docs/quick-start/getting-started",
+  "tags": [
+    "channels"
+  ]
+}
