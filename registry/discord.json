@@ -4,7 +4,7 @@
   "description": "Talk to your Kucedr agent from Discord through a Discord bot of your own, in direct messages or by mentioning it in your server.",
   "repository": "https://github.com/Kucedr/plugins-registry.git",
   "path": "plugins/discord",
-  "ref": "discord-v1.1.0",
+  "ref": "discord-v1.2.0",
   "author": {
     "name": "Harald Bregu"
   },
