@@ -1,7 +1,7 @@
 {
 	"title": "Discord",
-	"description": "Passes text messages between a Discord bot you create and your Kucedr agent: direct messages, messages that mention the bot in a server channel, and its slash commands. Messages travel through Discord's servers, which can read them. Messages written while Kucedr is closed are not received.",
-	"version": "1.1.0",
+	"description": "Passes text messages between a Discord bot you create and your Kucedr agent: direct messages, messages that mention the bot in a server channel, and its slash commands, and it posts what your agent sends to the server channels the bot may write in. Messages travel through Discord's servers, which can read them. Messages written while Kucedr is closed are not received.",
+	"version": "1.2.0",
 	"entry": "index.mjs",
 	"hosts": ["discord.com", "gateway.discord.gg", "*.discord.gg"],
 	"carries": ["text"],
