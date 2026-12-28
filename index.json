@@ -159,10 +159,10 @@
     {
       "id": "discord",
       "name": "Discord",
-      "description": "Talk to your Kucedr agent from Discord, in direct messages with a Discord bot of your own.",
+      "description": "Talk to your Kucedr agent from Discord through a Discord bot of your own, in direct messages or by mentioning it in your server.",
       "repository": "https://github.com/Kucedr/plugins-registry.git",
       "path": "plugins/discord",
-      "ref": "discord-v1.0.0",
+      "ref": "discord-v1.1.0",
       "author": {
         "name": "Harald Bregu"
       },
@@ -170,7 +170,7 @@
       "tags": [
         "channels"
       ],
-      "integrity": "sha512-jI0/qhW2tozsFhd0tQIpMtnH7d+mTfK+zgOtFhhFktKt6HYVRrv4yqv3/cKYRNmsvpKpiWobWhSQIBwWeDI9cQ==",
+      "integrity": "sha512-UTzKSF9qMaMYc68E3lWmsbt2pqtlt1hlxQDeYrHX4QamnQhJyyxjajnFUSBpaug/8MEj87dNUk1+3Nw7ncS6ag==",
       "contains": [
         "channels"
       ]
@@ -650,7 +650,7 @@
       "description": "Talk to your Kucedr agent from Telegram, through a Telegram bot of your own.",
       "repository": "https://github.com/Kucedr/plugins-registry.git",
       "path": "plugins/telegram",
-      "ref": "telegram-v1.1.0",
+      "ref": "telegram-v1.2.0",
       "author": {
         "name": "Harald Bregu"
       },
@@ -658,7 +658,7 @@
       "tags": [
         "channels"
       ],
-      "integrity": "sha512-1ybl3peDHGHols3JHuPVUVymY0hTpDHRk1i03Z5ePK9qOdffBUHtKVyzch/6E9uvRNmunyCNDKVynqfCKWJ2ow==",
+      "integrity": "sha512-p1qwYeBpvc4Lmpyymx9Z1hc55/aoBcvgzVa7Sx1D8RMcRDcTdhTI/uPJum5j1eYdbNq7wIpHddKiGckIjVB3Ew==",
       "contains": [
         "channels"
       ]
