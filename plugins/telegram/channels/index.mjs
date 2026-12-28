@@ -106,6 +106,8 @@ function menu(conversation, commands) {
 
 port.on('message', async ({ data }) => {
 	if (data?.type === 'send') send(data.conversation, data.text);
+	// Shows "typing" for five seconds, or until the bot writes; the app repeats it while its agent works.
+	else if (data?.type === 'typing') call('sendChatAction', { chat_id: data.conversation, action: 'typing' }).catch(() => {});
 	else if (data?.type === 'menu' && Array.isArray(data.commands)) menu(data.conversation, data.commands);
 	else if (data?.type === 'stop') {
 		stopped = true;

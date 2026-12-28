@@ -1,33 +1,53 @@
-// Discord channel for Kucedr. It only moves text: what people write to the bot in direct messages goes to
-// the app, and what the app answers goes back. The app decides who is answered. This script holds the bot
-// token and nothing else, and contacts discord.com and Discord's gateway only.
+// Discord channel for Kucedr. It only moves text: direct messages to the bot, messages that mention it in a
+// server channel, and its slash commands go to the app, and what the app answers goes back. The app decides who
+// is answered. This script holds the bot token and nothing else, and contacts discord.com and Discord's gateway only.
 const port = process.parentPort;
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
-// Direct messages only; their text comes without Discord's privileged Message Content intent.
-const DIRECT_MESSAGES = 1 << 12;
+// Server and direct messages. Without the privileged Message Content intent Discord gives the text of a server
+// message only when it mentions the bot, which is all this channel reads there.
+const INTENTS = (1 << 9) | (1 << 12);
 // Close codes after which connecting again cannot help: it would only use up the bot's daily logins.
 const FATAL = new Set([4004, 4010, 4011, 4012, 4013, 4014]);
 const REFUSED = 'Discord refused the bot token. Check it and save it again.';
+// What the invite link asks for in a server: see channels, send messages, reply to them, write in threads.
+const PERMISSIONS = 1024 + 2048 + 65536 + 2 ** 38;
+// Nothing an answer says notifies anyone; only the person whose message it answers is told.
+const QUIET = { parse: [], replied_user: true };
+// /link works for anyone; the app's own commands are added once it lists them for a linked conversation.
+const LINK = {
+	name: 'link',
+	description: 'Link your Discord account to Kucedr with the code from its Settings',
+	options: [{ type: 3, name: 'code', description: 'The six-digit code', required: true, min_length: 6, max_length: 6 }],
+};
 
 let api = '';
 let token = '';
 let gateway = '';
 let account;
+let invite;
+let me;
+let app;
+let mention;
 let live = false;
 let troubled = false;
 let failures = 0;
 let sending = Promise.resolve();
+let commands = [LINK];
+let registering;
 // Kept to resume after a dropped connection, so that nothing written meanwhile is lost.
 let session;
 let seq = null;
+// Slash commands waiting for the app's answer, by id: it fills in the reply that only whoever used it sees.
+const interactions = new Map();
 
 async function call(method, path, body) {
 	const response = await fetch(`${api}${path}`, {
 		method,
 		headers: {
-			authorization: `Bot ${token}`,
-			'content-type': 'application/json',
-			'user-agent': 'DiscordBot (https://kucedr.com, 1.0.0)',
+			// An interaction's own token authorizes its answer.
+			...(/^\/(interactions|webhooks)\//.test(path) ? {} : { authorization: `Bot ${token}` }),
+			...(body ? { 'content-type': 'application/json' } : {}),
+			'user-agent': 'DiscordBot (https://kucedr.com, 1.1.0)',
 		},
 		body: body && JSON.stringify(body),
 		signal: AbortSignal.timeout(30_000),
@@ -43,6 +63,24 @@ async function call(method, path, body) {
 // What went wrong, without the token.
 const problem = (error) =>
 	error.status === 401 ? REFUSED : error.status ? `Discord: ${error.message}` : 'No connection to Discord; trying again.';
+
+// One registration for a burst of changes: the app lists its commands for each linked conversation in turn.
+function register() {
+	clearTimeout(registering);
+	registering = setTimeout(() => {
+		const body = commands.map((command) => ({ ...command, type: 1, contexts: [0, 1], integration_types: [0] }));
+		call('PUT', `/applications/${app}/commands`, body).catch((error) => console.warn(`The "/" commands could not be set. ${problem(error)}`));
+	}, 1000);
+}
+
+// Discord's commands are the same for everyone, so an empty list, for a conversation that was unlinked, keeps them.
+function menu(list) {
+	if (!list.length) return;
+	const next = [LINK, ...list.map(({ command, description }) => ({ name: command, description: description.slice(0, 100) }))];
+	if (JSON.stringify(next) === JSON.stringify(commands)) return;
+	commands = next;
+	if (app) register();
+}
 
 function connect() {
 	const socket = new WebSocket(`${session?.url ?? gateway}/?v=10&encoding=json`);
@@ -71,7 +109,7 @@ function connect() {
 			};
 			beat = setTimeout(tick, d.heartbeat_interval * Math.random());
 			if (session) put(6, { token, session_id: session.id, seq });
-			else put(2, { token, intents: DIRECT_MESSAGES, properties: { os: process.platform, browser: 'Kucedr', device: 'Kucedr' } });
+			else put(2, { token, intents: INTENTS, properties: { os: process.platform, browser: 'Kucedr', device: 'Kucedr' } });
 		} else if (op === 11) acked = true;
 		else if (op === 1) put(1, seq);
 		else if (op === 7) again();
@@ -82,19 +120,26 @@ function connect() {
 		} else if (t === 'READY' || t === 'RESUMED') {
 			if (t === 'READY') {
 				session = { id: d.session_id, url: d.resume_gateway_url };
-				account = `@${d.user.username}`;
+				[me, app, account] = [d.user.id, d.application.id, `@${d.user.username}`];
+				mention = new RegExp(`<@!?${me}>`, 'g');
+				invite = `https://discord.com/oauth2/authorize?client_id=${app}&scope=bot+applications.commands&permissions=${PERMISSIONS}`;
+				register();
 			}
-			if (t === 'READY' || troubled) port.postMessage({ type: 'ready', account });
+			if (t === 'READY' || troubled) port.postMessage({ type: 'ready', account, invite });
 			[live, troubled, failures] = [true, false, 0];
-		} else if (t === 'MESSAGE_CREATE' && d.content && !d.author?.bot)
-			port.postMessage({
-				type: 'message',
-				id: d.id,
-				conversation: { id: d.channel_id, kind: d.guild_id ? 'group' : 'direct' },
-				sender: { id: d.author.id, name: d.author.global_name || d.author.username },
-				text: d.content,
-				at: Date.parse(d.timestamp),
-			});
+		} else if (t === 'MESSAGE_CREATE' && !d.author?.bot) {
+			// In a server only what mentions the bot, or answers it with a mention on, which leaves its id out of the text.
+			const text = d.content?.replaceAll(mention, '').trim();
+			if (text && (!d.guild_id || d.mentions?.some((user) => user.id === me)))
+				port.postMessage({
+					type: 'message',
+					id: d.id,
+					conversation: { id: d.channel_id, kind: d.guild_id ? 'group' : 'direct' },
+					sender: { id: d.author.id, name: d.member?.nick || d.author.global_name || d.author.username },
+					text,
+					at: Date.parse(d.timestamp),
+				});
+		} else if (t === 'INTERACTION_CREATE' && d.type === 2) command(d);
 	};
 	socket.onclose = ({ code }) => {
 		clearTimeout(beat);
@@ -111,15 +156,47 @@ function connect() {
 	};
 }
 
-// One message at a time, in order; a busy or failing Discord is tried three times.
-function send(conversation, text) {
+// A slash command goes to the app as the text it stands for, such as "/link 123456". Discord waits three
+// seconds at most for a sign of life, so the reply is begun at once; one the app leaves unanswered, as it
+// does for anyone not linked, says so after ten seconds.
+function command(d) {
+	const user = d.member?.user ?? d.user;
+	const pending = { token: d.token, replies: 0 };
+	pending.started = call('POST', `/interactions/${d.id}/${d.token}/callback`, { type: 5, data: { flags: 64 } }).catch((error) =>
+		console.warn(`A command could not be answered. ${problem(error)}`)
+	);
+	interactions.set(d.id, pending);
+	setTimeout(() => {
+		interactions.delete(d.id);
+		if (!pending.replies) send(d.channel_id, 'No answer.', d.id, pending);
+	}, 10_000);
+	port.postMessage({
+		type: 'message',
+		id: d.id,
+		conversation: { id: d.channel_id, kind: d.guild_id ? 'group' : 'direct' },
+		sender: { id: user.id, name: d.member?.nick || user.global_name || user.username },
+		text: [`/${d.data.name}`, ...(d.data.options ?? []).map((option) => String(option.value))].join(' '),
+	});
+}
+
+// One message at a time, in order; a busy or failing Discord is tried three times. An answer to a slash
+// command fills in its reply, and further pieces follow it, seen by the same person only.
+function send(conversation, text, reply, pending = interactions.get(reply)) {
+	const first = pending && ++pending.replies === 1;
 	sending = sending.then(async () => {
 		for (let attempt = 1; ; attempt += 1) {
 			try {
-				await call('POST', `/channels/${conversation}/messages`, { content: text });
+				if (pending) {
+					await pending.started;
+					const path = `/webhooks/${app}/${pending.token}${first ? '/messages/@original' : ''}`;
+					await call(first ? 'PATCH' : 'POST', path, { content: text, allowed_mentions: QUIET, ...(first ? {} : { flags: 64 }) });
+				} else {
+					const answer = reply ? { message_reference: { message_id: reply, fail_if_not_exists: false } } : {};
+					await call('POST', `/channels/${conversation}/messages`, { content: text, allowed_mentions: QUIET, ...answer });
+				}
 				if (troubled && live) {
 					troubled = false;
-					port.postMessage({ type: 'ready', account });
+					port.postMessage({ type: 'ready', account, invite });
 				}
 				return;
 			} catch (error) {
@@ -135,10 +212,11 @@ function send(conversation, text) {
 	});
 }
 
-// ponytail: `menu` is ignored. Discord's "/" commands are shown to everyone who writes to the bot, not
-// only to linked conversations, so /new, /stop and /help are typed as text instead.
 port.on('message', async ({ data }) => {
-	if (data?.type === 'send') send(data.conversation, data.text);
+	if (data?.type === 'send') send(data.conversation, data.text, data.reply);
+	// Shows "typing" for ten seconds, or until the bot writes; the app repeats it while its agent works.
+	else if (data?.type === 'typing') call('POST', `/channels/${data.conversation}/typing`).catch(() => {});
+	else if (data?.type === 'menu' && Array.isArray(data.commands)) menu(data.commands);
 	else if (data?.type === 'stop') process.exit(0);
 	else if (data?.type === 'start' && !api) {
 		// `api` is only ever set by a check against a stand-in server.
