@@ -631,7 +631,7 @@
       "description": "Talk to your Kucedr agent from Telegram, through a Telegram bot of your own.",
       "repository": "https://github.com/Kucedr/plugins-registry.git",
       "path": "plugins/telegram",
-      "ref": "telegram-v1.0.0",
+      "ref": "telegram-v1.1.0",
       "author": {
         "name": "Harald Bregu"
       },
@@ -639,7 +639,7 @@
       "tags": [
         "channels"
       ],
-      "integrity": "sha512-wUG7pW4BHRI130Tv14Co3+BxCm3RAtP53JTzm/SrSsPxkh1Vbdb8/Up7ajb/rYWQU4Qoobw08WC7H6RG5bIasQ==",
+      "integrity": "sha512-1ybl3peDHGHols3JHuPVUVymY0hTpDHRk1i03Z5ePK9qOdffBUHtKVyzch/6E9uvRNmunyCNDKVynqfCKWJ2ow==",
       "contains": [
         "channels"
       ]
