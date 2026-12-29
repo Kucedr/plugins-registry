@@ -83,3 +83,4 @@ To update or remove your plugin, open a PR editing or deleting your file.
 - `node scripts/registry.mjs --check-remote --build` — also ping each repo and write `index.json`
 - `npm test` and `node scripts/registry.test.mjs` — validator self-checks
 - `node scripts/telegram.test.mjs` — the Telegram channel script against a stand-in Telegram server
+- `node scripts/whatsapp.mjs` — rebuild the bundled WhatsApp library after changing the `baileys` version

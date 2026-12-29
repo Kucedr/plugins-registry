@@ -7,7 +7,10 @@
         "test": "node scripts/test-validate.mjs"
     },
     "devDependencies": {
+        "baileys": "7.3.1",
+        "esbuild": "0.28.2",
         "gray-matter": "^4.0.3",
+        "qrcode": "1.5.4",
         "zod": "^3.25.76"
     }
 }

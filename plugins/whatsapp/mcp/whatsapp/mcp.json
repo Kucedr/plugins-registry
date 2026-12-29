@@ -1,0 +1,6 @@
+{
+	"name": "WhatsApp",
+	"command": "node",
+	"args": ["index.mjs"],
+	"require_approval": "always"
+}
