@@ -1,0 +1,15 @@
+{
+  "$schema": "../plugin.schema.json",
+  "name": "WhatsApp",
+  "description": "Search and read your WhatsApp chats, and send messages, files and voice messages from your own account. Links to your phone like WhatsApp Web, connects only to WhatsApp, and keeps your messages on this computer. Unofficial: not made or approved by WhatsApp.",
+  "repository": "https://github.com/Kucedr/plugins-registry.git",
+  "path": "plugins/whatsapp",
+  "ref": "whatsapp-v1.0.0",
+  "author": {
+    "name": "Harald Bregu"
+  },
+  "homepage": "https://github.com/lharries/whatsapp-mcp",
+  "tags": [
+    "mcp"
+  ]
+}
