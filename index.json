@@ -605,6 +605,26 @@
       ]
     },
     {
+      "id": "stripe",
+      "name": "Stripe",
+      "description": "Stripe MCP server for customers, payments, subscriptions, invoices, refunds, and the Stripe documentation.",
+      "repository": "https://github.com/Kucedr/plugins-registry.git",
+      "path": "plugins/stripe",
+      "ref": "stripe-v1.0.0",
+      "author": {
+        "name": "Harald Bregu"
+      },
+      "homepage": "https://stripe.com",
+      "tags": [
+        "mcp"
+      ],
+      "integrity": "sha512-RGS+EhPDiwBLLheEZuWCXa3mJJrOoPeYCbXNcApxXSzwyXwHsdKTTSG5jgTKk6Ecd9fy5MeslE5yz0igZ4zPHA==",
+      "contains": [
+        "mcp",
+        "providers"
+      ]
+    },
+    {
       "id": "supabase",
       "name": "Supabase",
       "description": "Supabase MCP server for projects, databases, migrations, edge functions, branches, and logs.",

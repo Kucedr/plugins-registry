@@ -1,0 +1,15 @@
+{
+  "$schema": "../plugin.schema.json",
+  "name": "Stripe",
+  "description": "Stripe MCP server for customers, payments, subscriptions, invoices, refunds, and the Stripe documentation.",
+  "repository": "https://github.com/Kucedr/plugins-registry.git",
+  "path": "plugins/stripe",
+  "ref": "stripe-v1.0.0",
+  "author": {
+    "name": "Harald Bregu"
+  },
+  "homepage": "https://stripe.com",
+  "tags": [
+    "mcp"
+  ]
+}
