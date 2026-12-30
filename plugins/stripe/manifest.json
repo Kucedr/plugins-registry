@@ -2,7 +2,7 @@
 	"schemaVersion": 5,
 	"id": "stripe",
 	"title": "Stripe",
-	"version": "1.0.0",
+	"version": "1.1.0",
 	"description": "Stripe MCP server for customers, payments, subscriptions, invoices, refunds, and the Stripe documentation.",
 	"categories": [
 		"MCP"

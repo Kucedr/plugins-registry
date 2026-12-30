@@ -1,10 +1,27 @@
 {
 	"id": "stripe",
 	"name": "Stripe",
-	"description": "Read and manage your Stripe account: customers, payments, subscriptions, invoices, and refunds. Also searches the Stripe documentation.",
-	"authentication": "oauth2",
+	"description": "Read your Stripe account: customers, payments, subscriptions, invoices, and refunds. Also searches the Stripe documentation. What it may read or change is set by the permissions of your key.",
+	"authentication": "api-key",
 	"url": "https://mcp.stripe.com",
-	"scopes": [
-		"mcp"
-	]
+	"scopes": [],
+	"settings": {
+		"inputSchema": {
+			"type": "object",
+			"properties": {
+				"apiKey": {
+					"type": "string",
+					"title": "Agent API key",
+					"description": "A Stripe secret key created for an AI agent (Dashboard › Developers › API keys › Create secret key), sent as a Bearer token. Give it read permissions only if it should not change anything.",
+					"format": "password"
+				}
+			},
+			"required": [
+				"apiKey"
+			]
+		}
+	},
+	"headers": {
+		"Authorization": "Bearer {apiKey}"
+	}
 }
