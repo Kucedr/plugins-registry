@@ -39,7 +39,7 @@ createInterface({ input: process.stdin })
 				result: {
 					protocolVersion: params?.protocolVersion ?? '2025-06-18',
 					capabilities: { tools: {} },
-					serverInfo: { name: 'whatsapp', version: '1.0.0' },
+					serverInfo: { name: 'whatsapp', version: '1.1.0' },
 					instructions: INSTRUCTIONS,
 				},
 			});

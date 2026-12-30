@@ -9,6 +9,7 @@ import { createClient } from './client.mjs';
 import { openPage } from './page.mjs';
 import { unpack } from './record.mjs';
 import { createStore } from './store.mjs';
+import { createWatch } from './watch.mjs';
 
 // Kucedr stops waiting for a tool after 30 seconds.
 const ANSWER_WITHIN = 26000;
@@ -83,9 +84,26 @@ const showMessage = (m) =>
 
 export async function createRunner(home) {
 	const store = createStore(join(home, 'messages.db'));
-	const client = await createClient(home, store);
+	const client = await createClient(home, store, (message) => watch.heard(message));
+	const watch = createWatch(client, pair);
 	const mediaFolder = join(home, 'media');
 	let page;
+	let pairing;
+
+	/** One code at a time: asking for another ends the first, and two channels can ask for the same number. */
+	async function pair(value) {
+		const phone = toJid(value, 'phone_number').split('@')[0];
+		if (pairing?.phone !== phone || client.link.failed || Date.now() > pairing.until) {
+			page?.close();
+			page = undefined;
+			pairing = { phone, code: client.startLink(phone), until: Date.now() + 120_000 };
+		}
+		const code = await pairing.code.catch((error) => {
+			pairing = undefined;
+			throw error;
+		});
+		return `${code.slice(0, 4)}-${code.slice(4)}`;
+	}
 
 	/** Reads work on the saved messages when WhatsApp cannot be reached, and say so. */
 	async function read(work) {
@@ -137,7 +155,7 @@ export async function createRunner(home) {
 		const deadline = Date.now() + ANSWER_WITHIN;
 		const sock = await client.ready();
 		const jid = await recipientOf(sock, recipient);
-		const sending = sock.sendMessage(jid, content).finally(after);
+		const sending = client.send(jid, content).finally(after);
 		sending.catch((error) => console.error('send:', error.message));
 		let timer;
 		const late = new Promise((resolve) => (timer = setTimeout(resolve, deadline - Date.now())));
@@ -182,6 +200,9 @@ export async function createRunner(home) {
 	}
 
 	const tools = {
+		// For the plugin's channel only: these two are not in tools.mjs, so no agent can call them.
+		channel_send: async ({ jid, text: words }) => ({ message_id: (await client.send(jid, { text: words })).key.id }),
+		channel_typing: async ({ jid }) => (await client.ready()).sendPresenceUpdate('composing', jid),
 		async link_device({ phone_number }) {
 			if (client.linked()) {
 				const { id, name } = client.account();
@@ -192,16 +213,17 @@ export async function createRunner(home) {
 				if (client.linked())
 					return { linked: true, account: `+${id.split(/[:@]/)[0]}`, name, state, saved_messages: store.count() };
 			}
-			page?.close();
-			page = undefined;
 			if (phone_number) {
-				const code = await client.startLink(toJid(phone_number, 'phone_number').split('@')[0]);
+				pairing = undefined;
+				const code = await pair(phone_number);
 				return {
 					linked: false,
-					code: `${code.slice(0, 4)}-${code.slice(4)}`,
+					code,
 					next: 'On the phone: WhatsApp > Settings > Linked devices > Link a device > Link with phone number instead, then type this code. It works for a few minutes.',
 				};
 			}
+			page?.close();
+			pairing = undefined;
 			await client.startLink();
 			page = await openPage(client);
 			return {
@@ -213,6 +235,7 @@ export async function createRunner(home) {
 		async unlink_device() {
 			if (client.linked()) await client.ready().catch(() => {});
 			await client.unlink();
+			pairing = undefined;
 			rmSync(mediaFolder, { recursive: true, force: true });
 			return {
 				unlinked: true,
@@ -321,9 +344,11 @@ export async function createRunner(home) {
 	return {
 		async run(name, args) {
 			if (name === 'download_media') return download(args.message_id, args.chat_jid);
-			return [{ type: 'text', text: JSON.stringify(await tools[name](args), null, 2) }];
+			return [{ type: 'text', text: JSON.stringify((await tools[name](args)) ?? null, null, 2) }];
 		},
+		listen: (phone, emit) => watch.add(phone, emit),
 		async close() {
+			watch.close();
 			page?.close();
 			await client.close();
 			store.close();

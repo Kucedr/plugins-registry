@@ -35,7 +35,11 @@ function own() {
 		createInterface({ input: socket }).on('line', async (line) => {
 			let answer;
 			try {
-				const { name, args } = JSON.parse(line);
+				const { name, args, listen: wanted, phone } = JSON.parse(line);
+				if (wanted) {
+					const stop = (await owner).listen(phone, (event) => socket.write(`${JSON.stringify(event)}\n`));
+					return void (socket.destroyed ? stop() : socket.on('close', stop));
+				}
 				answer = { content: await (await owner).run(name, args) };
 			} catch (error) {
 				answer = { error: String(error?.message ?? error) };
@@ -76,6 +80,26 @@ export async function call(name, args) {
 			if (error.connected || attempt === 20) throw error;
 			await new Promise((next) => setTimeout(next, 100));
 		}
+	}
+}
+
+/** Hands on the state of the account and the messages that come in, whichever process holds the connection. */
+export async function listen(phone, emit) {
+	for (;;) {
+		const runner = await own();
+		if (runner) return void runner.listen(phone, emit);
+		await new Promise((ended) => {
+			const socket = createConnection(SOCKET, () => socket.write(`${JSON.stringify({ listen: true, phone })}\n`));
+			socket.on('error', () => {});
+			socket.on('close', ended);
+			createInterface({ input: socket })
+				.on('error', () => {})
+				.on('line', (line) => {
+					const event = JSON.parse(line);
+					if (event.type) emit(event);
+				});
+		});
+		await new Promise((next) => setTimeout(next, 500));
 	}
 }
 

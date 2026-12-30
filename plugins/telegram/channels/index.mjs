@@ -59,6 +59,7 @@ async function poll() {
 					},
 					text: message.text,
 					at: message.date * 1000,
+					...(message.forward_origin ? { forwarded: true } : {}),
 				});
 			}
 		} catch (error) {

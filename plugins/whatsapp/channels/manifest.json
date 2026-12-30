@@ -1,0 +1,22 @@
+{
+	"title": "WhatsApp",
+	"description": "Passes text messages between WhatsApp and your Kucedr agent or bot, through your own WhatsApp account. It reads direct messages and your chat with yourself, never groups, and answers only people you link. Unofficial: not made or approved by WhatsApp.",
+	"version": "1.1.0",
+	"entry": "index.mjs",
+	"hosts": ["web.whatsapp.com", "mmg.whatsapp.net"],
+	"carries": ["text"],
+	"limits": { "text": 4096 },
+	"setup": "https://faq.whatsapp.com/1317564962315842",
+	"settings": {
+		"inputSchema": {
+			"type": "object",
+			"properties": {
+				"phone_number": {
+					"type": "string",
+					"title": "Your WhatsApp number",
+					"description": "With country code, such as +39 123 456 7890. Only needed to link the account the first time: save it, switch the channel on, and type the code that Status shows on your phone. All WhatsApp channels use the same account."
+				}
+			}
+		}
+	}
+}

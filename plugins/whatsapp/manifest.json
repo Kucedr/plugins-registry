@@ -2,12 +2,14 @@
 	"schemaVersion": 5,
 	"id": "whatsapp",
 	"title": "WhatsApp",
-	"version": "1.0.0",
-	"description": "Search and read your WhatsApp chats, and send messages, files and voice messages from your own account. Links to your phone like WhatsApp Web, connects only to WhatsApp, and keeps your messages on this computer. Unofficial: not made or approved by WhatsApp.",
+	"version": "1.1.0",
+	"description": "Search and read your WhatsApp chats, send messages and files from your own account, and let your Kucedr agent or a bot answer the people you link. Links to your phone like WhatsApp Web, connects only to WhatsApp, and keeps your messages on this computer. Unofficial: not made or approved by WhatsApp.",
 	"categories": [
-		"MCP"
+		"MCP",
+		"CHANNELS"
 	],
 	"author": "Harald Bregu",
 	"website": "https://github.com/lharries/whatsapp-mcp",
+	"minAppVersion": "1.2.3",
 	"icon": "icon.svg"
 }

@@ -1,3 +1,4 @@
+import { randomBytes } from 'node:crypto';
 import { rmSync } from 'node:fs';
 import { join } from 'node:path';
 import {
@@ -22,13 +23,16 @@ const within = (promise, ms, message) => {
 	return Promise.race([promise, late]).finally(() => clearTimeout(timer));
 };
 
-/** The WhatsApp connection: keeps the linked device's keys in auth.db and the messages it receives in the store. */
-export async function createClient(home, store) {
+/** The WhatsApp connection: keeps the linked device's keys in auth.db and the messages it receives in the store. heard: gets each new text
+ * others write directly to the account, and what its owner writes in the chat with themselves. */
+export async function createClient(home, store, heard) {
 	const authFile = join(home, 'auth.db');
 	const openAuth = () => useSqliteAuthState({ dbPath: authFile, driver: 'node:sqlite' });
 	let auth = await openAuth();
 	let sock;
 	let caughtUp;
+	// What this program sent, which must never count as something its owner wrote.
+	const sent = new Set();
 	const link = { qr: undefined, failed: undefined, onQr: undefined };
 
 	const linked = () => Boolean(auth.state.creds.account);
@@ -43,7 +47,7 @@ export async function createClient(home, store) {
 
 	const ignored = (jid) => !jid || isJidBroadcast(jid) || isJidNewsletter(jid);
 
-	function saveMessage({ key, message, messageTimestamp, participant, pushName }) {
+	function saveMessage({ key, message, messageTimestamp, participant, pushName }, live) {
 		if (ignored(key?.remoteJid) || !key.id || !message) return;
 		const what = record(message);
 		const chat = person(key.remoteJid, key.remoteJidAlt);
@@ -55,7 +59,8 @@ export async function createClient(home, store) {
 				: chat;
 		if (pushName && !key.fromMe) store.name(sender, { notify: pushName });
 		if (!what) return;
-		store.save({
+		const known = store.message(key.id, chat);
+		const saved = {
 			...what,
 			chat_jid: chat,
 			id: key.id,
@@ -63,7 +68,11 @@ export async function createClient(home, store) {
 			time: Number(messageTimestamp),
 			from_me: key.fromMe ? 1 : 0,
 			raw: pack(key, message),
-		});
+		};
+		store.save(saved);
+		const me = jidNormalizedUser(auth.state.creds.me.id);
+		if (live && !known && !what.media && !sent.has(key.id) && !chat.endsWith('@g.us') && (!key.fromMe || chat === me))
+			heard({ ...saved, name: key.fromMe ? auth.state.creds.me.name : pushName });
 	}
 
 	function saveContact({ id, lid, phoneNumber, name, notify, verifiedName }) {
@@ -81,9 +90,11 @@ export async function createClient(home, store) {
 			for (const { lid, pn } of lidPnMappings) person(lid, pn);
 			contacts.forEach(saveContact);
 			for (const { id, name } of chats) if (id?.endsWith('@g.us')) store.name(id, { name });
-			messages.forEach(saveMessage);
+			for (const message of messages) saveMessage(message, false);
 		},
-		'messages.upsert': ({ messages }) => messages.forEach(saveMessage),
+		'messages.upsert': ({ messages }) => {
+			for (const message of messages) saveMessage(message, true);
+		},
 		'messages.update': (updates) => {
 			for (const { key, update } of updates) {
 				if (ignored(key.remoteJid)) continue;
@@ -195,6 +206,13 @@ export async function createClient(home, store) {
 			ended.catch(() => {});
 			await within(Promise.race([shown, ended]), 20000, 'WhatsApp did not answer in time. Try again.');
 			return phone && current.requestPairingCode(phone);
+		},
+
+		async send(jid, content) {
+			const current = await this.ready();
+			const messageId = `3EB0${randomBytes(9).toString('hex').toUpperCase()}`;
+			sent.add(messageId);
+			return current.sendMessage(jid, content, { messageId });
 		},
 
 		async unlink() {
