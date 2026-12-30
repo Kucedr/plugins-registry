@@ -1,0 +1,10 @@
+{
+	"id": "stripe",
+	"name": "Stripe",
+	"description": "Read and manage your Stripe account: customers, payments, subscriptions, invoices, and refunds. Also searches the Stripe documentation.",
+	"authentication": "oauth2",
+	"url": "https://mcp.stripe.com",
+	"scopes": [
+		"mcp"
+	]
+}
