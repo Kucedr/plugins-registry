@@ -610,7 +610,7 @@
       "description": "Stripe MCP server for customers, payments, subscriptions, invoices, refunds, and the Stripe documentation.",
       "repository": "https://github.com/Kucedr/plugins-registry.git",
       "path": "plugins/stripe",
-      "ref": "stripe-v1.0.0",
+      "ref": "stripe-v1.1.0",
       "author": {
         "name": "Harald Bregu"
       },
@@ -618,7 +618,7 @@
       "tags": [
         "mcp"
       ],
-      "integrity": "sha512-RGS+EhPDiwBLLheEZuWCXa3mJJrOoPeYCbXNcApxXSzwyXwHsdKTTSG5jgTKk6Ecd9fy5MeslE5yz0igZ4zPHA==",
+      "integrity": "sha512-dRZpTjrCirUW53aFG8nQVAvfHjzpI111dwu51o36fHNpps0SAJV5sQpiuWQFXbNAlMDvyWrogMNE5bO4eRAFeg==",
       "contains": [
         "mcp",
         "providers"
